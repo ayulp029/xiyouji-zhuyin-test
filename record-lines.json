@@ -1,0 +1,5132 @@
+[
+ {
+  "id": "r46",
+  "level": 2,
+  "levelName": "五指山",
+  "key": "噢",
+  "read": "噢",
+  "song": false,
+  "big": true,
+  "where": "第 2 關 五指山：ㄛ 例詞（目前遊戲不會念）",
+  "hint": "念「ㄛ」。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/噢.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c2",
+    "src": "review/r46.mp3"
+   },
+   {
+    "label": "候選 c3",
+    "src": "review/r47.mp3"
+   },
+   {
+    "label": "候選 c4",
+    "src": "review/r88.mp3"
+   },
+   {
+    "label": "候選 c5",
+    "src": "review/r89.mp3"
+   },
+   {
+    "label": "候選 c6",
+    "src": "review/r90.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r46",
+   "r47",
+   "r88",
+   "r89",
+   "r90"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r51",
+  "level": 2,
+  "levelName": "五指山",
+  "key": "阿姨",
+  "read": "阿姨",
+  "song": false,
+  "big": true,
+  "where": "第 2 關 五指山：ㄚ 例詞（目前遊戲不會念）",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/阿姨.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/阿姨.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r51"
+  ],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "r86",
+  "level": 2,
+  "levelName": "五指山",
+  "key": "哎呀，你爬好快！",
+  "read": "哎呀，你爬好快！",
+  "song": false,
+  "big": false,
+  "where": "第 2 關 五指山：爬山第 4 格答對",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/哎呀，你爬好快！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/哎呀，你爬好快！.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r86"
+  ],
+  "source": "wired",
+  "reviewStatus": "PASS 勉強"
+ },
+ {
+  "id": "r87",
+  "level": 2,
+  "levelName": "五指山",
+  "key": "我看到符咒了！",
+  "read": "我看到符咒了！",
+  "song": false,
+  "big": false,
+  "where": "第 2 關 五指山：爬山第 6 格答對",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/我看到符咒了！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/我看到符咒了！.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r87"
+  ],
+  "source": "wired",
+  "reviewStatus": "PASS 勉強"
+ },
+ {
+  "id": "r08",
+  "level": 3,
+  "levelName": "鷹愁澗",
+  "key": "ㄌㄌㄌ，老虎吼吼吼",
+  "read": "ㄌㄌㄌ，老虎吼吼吼",
+  "song": true,
+  "big": false,
+  "where": "第 3 關 鷹愁澗：兒歌",
+  "hint": "開頭的「ㄌ」請念三次，停一下，再念後面的句子。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/ㄌㄌㄌ，老虎吼吼吼.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r07.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2",
+    "src": "review/r08.mp3"
+   },
+   {
+    "label": "候選 c3",
+    "src": "review/r09.mp3"
+   },
+   {
+    "label": "候選 c4",
+    "src": "review/r54.mp3"
+   },
+   {
+    "label": "候選 c5",
+    "src": "review/r55.mp3"
+   },
+   {
+    "label": "候選 c6",
+    "src": "review/r56.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r07",
+   "r08",
+   "r09",
+   "r54",
+   "r55",
+   "r56"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r10",
+  "level": 3,
+  "levelName": "鷹愁澗",
+  "key": "到小島了！",
+  "read": "到小島了！",
+  "song": false,
+  "big": false,
+  "where": "第 3 關 鷹愁澗：過河第8格",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/到小島了！.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r10.mp3"
+   },
+   {
+    "label": "候選 c2",
+    "src": "review/r11.mp3"
+   },
+   {
+    "label": "候選 c3",
+    "src": "review/r12.mp3"
+   },
+   {
+    "label": "候選 c4",
+    "src": "review/r57.mp3"
+   },
+   {
+    "label": "候選 c5",
+    "src": "review/r58.mp3"
+   },
+   {
+    "label": "候選 c6",
+    "src": "review/r59.mp3"
+   },
+   {
+    "label": "候選 c7",
+    "src": "review/r60.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r10",
+   "r11",
+   "r12",
+   "r57",
+   "r58",
+   "r59",
+   "r60"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r14",
+  "level": 3,
+  "levelName": "鷹愁澗",
+  "key": "快到小島了！",
+  "read": "快到小島了！",
+  "song": false,
+  "big": false,
+  "where": "第 3 關 鷹愁澗：過河第6格",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/快到小島了！.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r13.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2",
+    "src": "review/r14.mp3"
+   },
+   {
+    "label": "候選 c3",
+    "src": "review/r15.mp3"
+   },
+   {
+    "label": "候選 c4",
+    "src": "review/r61.mp3"
+   },
+   {
+    "label": "候選 c5",
+    "src": "review/r62.mp3"
+   },
+   {
+    "label": "候選 c6",
+    "src": "review/r63.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r13",
+   "r14",
+   "r15",
+   "r61",
+   "r62",
+   "r63"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r18",
+  "level": 3,
+  "levelName": "鷹愁澗",
+  "key": "踩荷葉，跳過去！",
+  "read": "踩荷葉，跳過去！",
+  "song": false,
+  "big": false,
+  "where": "第 3 關 鷹愁澗：過河第2格",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/踩荷葉，跳過去！.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r16.mp3"
+   },
+   {
+    "label": "候選 c2",
+    "src": "review/r17.mp3"
+   },
+   {
+    "label": "★最佳 候選 c3",
+    "src": "review/r18.mp3"
+   },
+   {
+    "label": "候選 c4",
+    "src": "review/r64.mp3"
+   },
+   {
+    "label": "候選 c5",
+    "src": "review/r65.mp3"
+   },
+   {
+    "label": "候選 c6",
+    "src": "review/r66.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r16",
+   "r17",
+   "r18",
+   "r64",
+   "r65",
+   "r66"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r19",
+  "level": 3,
+  "levelName": "鷹愁澗",
+  "key": "嘻嘻，我是鷹愁澗的水水！想過河？先陪我玩注音遊戲！",
+  "read": "嘻嘻，我是鷹愁澗的水水！想過河？先陪我玩注音遊戲！",
+  "song": false,
+  "big": false,
+  "where": "第 3 關 鷹愁澗：對戰開場",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/嘻嘻，我是鷹愁澗的水水！想過河？先陪我玩注音遊戲！.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r19.mp3"
+   },
+   {
+    "label": "候選 c2",
+    "src": "review/r20.mp3"
+   },
+   {
+    "label": "候選 c3",
+    "src": "review/r21.mp3"
+   },
+   {
+    "label": "候選 c4",
+    "src": "review/r67.mp3"
+   },
+   {
+    "label": "候選 c5",
+    "src": "review/r68.mp3"
+   },
+   {
+    "label": "候選 c6",
+    "src": "review/r69.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r19",
+   "r20",
+   "r21",
+   "r67",
+   "r68",
+   "r69"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r72",
+  "level": 3,
+  "levelName": "鷹愁澗",
+  "key": "嘻，我的水花好玩吧！",
+  "read": "嘻，我的水花好玩吧！",
+  "song": false,
+  "big": false,
+  "where": "第 3 關 鷹愁澗：過河第4格",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/嘻，我的水花好玩吧！.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r22.mp3"
+   },
+   {
+    "label": "候選 c2",
+    "src": "review/r23.mp3"
+   },
+   {
+    "label": "候選 c3",
+    "src": "review/r24.mp3"
+   },
+   {
+    "label": "候選 c4",
+    "src": "review/r70.mp3"
+   },
+   {
+    "label": "候選 c5",
+    "src": "review/r71.mp3"
+   },
+   {
+    "label": "★最佳 候選 c6",
+    "src": "review/r72.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r22",
+   "r23",
+   "r24",
+   "r70",
+   "r71",
+   "r72"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r26",
+  "level": 3,
+  "levelName": "鷹愁澗",
+  "key": "大",
+  "read": "大",
+  "song": false,
+  "big": true,
+  "where": "第 3 關 鷹愁澗：拼音 ㄉㄚ",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/大.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r25.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2",
+    "src": "review/r26.mp3"
+   },
+   {
+    "label": "候選 c3",
+    "src": "review/r27.mp3"
+   },
+   {
+    "label": "候選 c5",
+    "src": "review/r73.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r25",
+   "r26",
+   "r27",
+   "r73"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r28",
+  "level": 3,
+  "levelName": "鷹愁澗",
+  "key": "兔",
+  "read": "兔",
+  "song": false,
+  "big": true,
+  "where": "第 3 關 鷹愁澗：拼音 ㄊㄨ",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/兔.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r28.mp3"
+   },
+   {
+    "label": "候選 c2",
+    "src": "review/r29.mp3"
+   },
+   {
+    "label": "候選 c3",
+    "src": "review/r30.mp3"
+   },
+   {
+    "label": "候選 c4",
+    "src": "review/r74.mp3"
+   },
+   {
+    "label": "候選 c5",
+    "src": "review/r75.mp3"
+   },
+   {
+    "label": "候選 c6",
+    "src": "review/r76.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r28",
+   "r29",
+   "r30",
+   "r74",
+   "r75",
+   "r76"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r33",
+  "level": 3,
+  "levelName": "鷹愁澗",
+  "key": "梨",
+  "read": "梨",
+  "song": false,
+  "big": true,
+  "where": "第 3 關 鷹愁澗：拼音 ㄌㄧ",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/梨.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r31.mp3"
+   },
+   {
+    "label": "候選 c2",
+    "src": "review/r32.mp3"
+   },
+   {
+    "label": "★最佳 候選 c3",
+    "src": "review/r33.mp3"
+   },
+   {
+    "label": "候選 c4",
+    "src": "review/r77.mp3"
+   },
+   {
+    "label": "候選 c5",
+    "src": "review/r78.mp3"
+   },
+   {
+    "label": "候選 c6",
+    "src": "review/r79.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r31",
+   "r32",
+   "r33",
+   "r77",
+   "r78",
+   "r79"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r34",
+  "level": 3,
+  "levelName": "鷹愁澗",
+  "key": "拿",
+  "read": "拿",
+  "song": false,
+  "big": true,
+  "where": "第 3 關 鷹愁澗：拼音 ㄋㄚ",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/拿.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r34.mp3"
+   },
+   {
+    "label": "候選 c2",
+    "src": "review/r35.mp3"
+   },
+   {
+    "label": "候選 c3",
+    "src": "review/r36.mp3"
+   },
+   {
+    "label": "候選 c4",
+    "src": "review/r80.mp3"
+   },
+   {
+    "label": "候選 c5",
+    "src": "review/r81.mp3"
+   },
+   {
+    "label": "候選 c6",
+    "src": "review/r82.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r34",
+   "r35",
+   "r36",
+   "r80",
+   "r81",
+   "r82"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r84",
+  "level": 3,
+  "levelName": "鷹愁澗",
+  "key": "泥",
+  "read": "泥",
+  "song": false,
+  "big": true,
+  "where": "第 3 關 鷹愁澗：拼音 ㄋㄧ",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/泥.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r37.mp3"
+   },
+   {
+    "label": "候選 c2",
+    "src": "review/r38.mp3"
+   },
+   {
+    "label": "候選 c3",
+    "src": "review/r39.mp3"
+   },
+   {
+    "label": "候選 c4",
+    "src": "review/r83.mp3"
+   },
+   {
+    "label": "★最佳 候選 c5",
+    "src": "review/r84.mp3"
+   },
+   {
+    "label": "候選 c6",
+    "src": "review/r85.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r37",
+   "r38",
+   "r39",
+   "r83",
+   "r84",
+   "r85"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r48",
+  "level": 3,
+  "levelName": "鷹愁澗",
+  "key": "鷹愁澗過關！",
+  "read": "鷹愁澗過關！",
+  "song": false,
+  "big": false,
+  "where": "第 3 關 鷹愁澗：過關",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/鷹愁澗過關！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/鷹愁澗過關！.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r48"
+  ],
+  "source": "wired",
+  "reviewStatus": "PASS 勉強"
+ },
+ {
+  "id": "r49",
+  "level": 3,
+  "levelName": "鷹愁澗",
+  "key": "哇，好多個悟空！水花都停了！好啦好啦，我認輸了！",
+  "read": "哇，好多個悟空！水花都停了！好啦好啦，我認輸了！",
+  "song": false,
+  "big": false,
+  "where": "第 3 關 鷹愁澗：結局",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/哇，好多個悟空！水花都停了！好啦好啦，我認輸了！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/哇，好多個悟空！水花都停了！好啦好啦，我認輸了！.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r49"
+  ],
+  "source": "wired",
+  "reviewStatus": "PASS 勉強"
+ },
+ {
+  "id": "r50",
+  "level": 3,
+  "levelName": "鷹愁澗",
+  "key": "找一找，大象在哪裡？",
+  "read": "找一找，大象在哪裡？",
+  "song": false,
+  "big": false,
+  "where": "第 3 關 鷹愁澗：教學3",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/找一找，大象在哪裡？.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/找一找，大象在哪裡？.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r50"
+  ],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "r52",
+  "level": 3,
+  "levelName": "鷹愁澗",
+  "key": "ㄉㄉㄉ，大象鼻子長",
+  "read": "ㄉㄉㄉ，大象鼻子長",
+  "song": true,
+  "big": false,
+  "where": "第 3 關 鷹愁澗：兒歌",
+  "hint": "開頭的「ㄉ」請念三次，停一下，再念後面的句子。",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/ㄉㄉㄉ，大象鼻子長.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/ㄉㄉㄉ，大象鼻子長.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r52"
+  ],
+  "source": "wired",
+  "reviewStatus": "PASS 勉強"
+ },
+ {
+  "id": "r53",
+  "level": 3,
+  "levelName": "鷹愁澗",
+  "key": "ㄋㄋㄋ，牛奶白又白",
+  "read": "ㄋㄋㄋ，牛奶白又白",
+  "song": true,
+  "big": false,
+  "where": "第 3 關 鷹愁澗：兒歌",
+  "hint": "開頭的「ㄋ」請念三次，停一下，再念後面的句子。",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/ㄋㄋㄋ，牛奶白又白.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/ㄋㄋㄋ，牛奶白又白.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r53"
+  ],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "r111",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "ㄍㄍㄍ，狗狗汪汪汪",
+  "read": "ㄍㄍㄍ，狗狗汪汪汪",
+  "song": true,
+  "big": false,
+  "where": "第 4 關 高老莊：兒歌",
+  "hint": "開頭的「ㄍ」請念三次，停一下，再念後面的句子。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/ㄍㄍㄍ，狗狗汪汪汪.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r91.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2",
+    "src": "review/r111.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r91",
+   "r111"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）"
+ },
+ {
+  "id": "r112",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "ㄎㄎㄎ，恐龍大聲吼",
+  "read": "ㄎㄎㄎ，恐龍大聲吼",
+  "song": true,
+  "big": false,
+  "where": "第 4 關 高老莊：兒歌",
+  "hint": "開頭的「ㄎ」請念三次，停一下，再念後面的句子。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/ㄎㄎㄎ，恐龍大聲吼.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r92.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2",
+    "src": "review/r112.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r92",
+   "r112"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）"
+ },
+ {
+  "id": "r113",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "ㄐㄐㄐ，雞蛋圓又圓",
+  "read": "ㄐㄐㄐ，雞蛋圓又圓",
+  "song": true,
+  "big": false,
+  "where": "第 4 關 高老莊：兒歌",
+  "hint": "開頭的「ㄐ」請念三次，停一下，再念後面的句子。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/ㄐㄐㄐ，雞蛋圓又圓.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r93.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2",
+    "src": "review/r113.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r93",
+   "r113"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）"
+ },
+ {
+  "id": "r114",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "別跑！",
+  "read": "別跑！",
+  "song": false,
+  "big": true,
+  "where": "第 4 關 高老莊：追趕第 2、4、6、8 格",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/別跑！.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r94.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2",
+    "src": "review/r114.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r94",
+   "r114"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r115",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "別跑，我們玩注音！",
+  "read": "別跑，我們玩注音！",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：對戰開場（悟空）",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/別跑，我們玩注音！.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r95.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2",
+    "src": "review/r115.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r95",
+   "r115"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r116",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "呼",
+  "read": "呼",
+  "song": false,
+  "big": true,
+  "where": "第 4 關 高老莊：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/呼.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r96.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2",
+    "src": "review/r116.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r96",
+   "r116"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r117",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "呼嚕嚕",
+  "read": "呼嚕嚕",
+  "song": false,
+  "big": true,
+  "where": "第 4 關 高老莊：教學 1、找詞",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/呼嚕嚕.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r98.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2",
+    "src": "review/r117.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r98",
+   "r117"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r118",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "呼嚕嚕的呼",
+  "read": "呼嚕嚕的呼",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：教學 4",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/呼嚕嚕的呼.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r99.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2",
+    "src": "review/r118.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r99",
+   "r118"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）"
+ },
+ {
+  "id": "r119",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "哈",
+  "read": "哈",
+  "song": false,
+  "big": true,
+  "where": "第 4 關 高老莊：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/哈.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r100.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2（已裁切）",
+    "src": "review/r119.mp3"
+   },
+   {
+    "label": "候選 c2 完整語境版（未裁切）",
+    "src": "review/r120.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r100",
+   "r119",
+   "r120"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r121",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "哭",
+  "read": "哭",
+  "song": false,
+  "big": true,
+  "where": "第 4 關 高老莊：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/哭.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r102.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2（已裁切）",
+    "src": "review/r121.mp3"
+   },
+   {
+    "label": "候選 c2 完整語境版（未裁切）",
+    "src": "review/r122.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r102",
+   "r121",
+   "r122"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r123",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "我是八戒，包子要給我喔。",
+  "read": "我是八戒，包子要給我喔。",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：結局",
+  "hint": "「戒」念 ㄐㄧㄝˋ。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/我是八戒，包子要給我喔。.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r103.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2",
+    "src": "review/r123.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r103",
+   "r123"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r124",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "橘子",
+  "read": "橘子",
+  "song": false,
+  "big": true,
+  "where": "第 4 關 高老莊：例詞",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/橘子.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r105.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2（已裁切）",
+    "src": "review/r124.mp3"
+   },
+   {
+    "label": "候選 c2 完整語境版（未裁切）",
+    "src": "review/r125.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r105",
+   "r124",
+   "r125"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r126",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "菜園",
+  "read": "菜園",
+  "song": false,
+  "big": true,
+  "where": "第 4 關 高老莊：教學 1、找詞",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/菜園.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r106.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2（已裁切）",
+    "src": "review/r126.mp3"
+   },
+   {
+    "label": "候選 c2 完整語境版（未裁切）",
+    "src": "review/r127.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r106",
+   "r126",
+   "r127"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r128",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "雞",
+  "read": "雞",
+  "song": false,
+  "big": true,
+  "where": "第 4 關 高老莊：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/雞.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r107.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2（已裁切）",
+    "src": "review/r128.mp3"
+   },
+   {
+    "label": "候選 c2 完整語境版（未裁切）",
+    "src": "review/r129.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r107",
+   "r128",
+   "r129"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r130",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "高老莊",
+  "read": "高老莊",
+  "song": false,
+  "big": true,
+  "where": "第 4 關 高老莊：地圖",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/高老莊.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r108.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2",
+    "src": "review/r130.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r108",
+   "r130"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r131",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "鴿子",
+  "read": "鴿子",
+  "song": false,
+  "big": true,
+  "where": "第 4 關 高老莊：例詞",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/鴿子.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r109.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2（已裁切）",
+    "src": "review/r131.mp3"
+   },
+   {
+    "label": "候選 c2 完整語境版（未裁切）",
+    "src": "review/r132.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r109",
+   "r131",
+   "r132"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r133",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "鼓",
+  "read": "鼓",
+  "song": false,
+  "big": true,
+  "where": "第 4 關 高老莊：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/鼓.mp3",
+  "ai": [
+   {
+    "label": "候選 c1",
+    "src": "review/r110.mp3"
+   },
+   {
+    "label": "★最佳 候選 c2（已裁切）",
+    "src": "review/r133.mp3"
+   },
+   {
+    "label": "候選 c2 完整語境版（未裁切）",
+    "src": "review/r134.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r110",
+   "r133",
+   "r134"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "W01",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "ㄏㄏㄏ，蝴蝶飛呀飛",
+  "read": "ㄏㄏㄏ，蝴蝶飛呀飛",
+  "song": true,
+  "big": false,
+  "where": "第 4 關 高老莊：兒歌",
+  "hint": "開頭的「ㄏ」請念三次，停一下，再念後面的句子。",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/ㄏㄏㄏ，蝴蝶飛呀飛.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/ㄏㄏㄏ，蝴蝶飛呀飛.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W02",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "你看，呼嚕嚕在做什麼呀？",
+  "read": "你看，呼嚕嚕在做什麼呀？",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：教學 1",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/你看，呼嚕嚕在做什麼呀？.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/你看，呼嚕嚕在做什麼呀？.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W03",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "卡",
+  "read": "卡",
+  "song": false,
+  "big": true,
+  "where": "第 4 關 高老莊：拼音",
+  "hint": "只念「卡」一個字。",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/卡.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/卡.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W04",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "呼嚕嚕在哪裡？",
+  "read": "呼嚕嚕在哪裡？",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：教學 3",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/呼嚕嚕在哪裡？.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/呼嚕嚕在哪裡？.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W05",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "呼嚕嚕愛睡覺，狗狗叫他快來看。",
+  "read": "呼嚕嚕愛睡覺，狗狗叫他快來看。",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：教學 1、2",
+  "hint": "「覺」念 ㄐㄧㄠˋ。",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/呼嚕嚕愛睡覺，狗狗叫他快來看。.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/呼嚕嚕愛睡覺，狗狗叫他快來看。.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W06",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "呼嚕嚕跑不動了！好啦，有包子我就去。",
+  "read": "呼嚕嚕跑不動了！好啦，有包子我就去。",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：認輸（單一字串一次唸完）",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/呼嚕嚕跑不動了！好啦，有包子我就去。.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/呼嚕嚕跑不動了！好啦，有包子我就去。.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W07",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "呼嚕嚕，等一下！",
+  "read": "呼嚕嚕，等一下！",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：答錯（蘿蔔絆腳）",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/呼嚕嚕，等一下！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/呼嚕嚕，等一下！.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W08",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "哪一個是狗狗的",
+  "read": "哪一個是狗狗的",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：比一比",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/哪一個是狗狗的.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/哪一個是狗狗的.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W09",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "差一點點！再聽一次，你可以的～",
+  "read": "差一點點！再聽一次，你可以的～",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：答錯",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/差一點點！再聽一次，你可以的～.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/差一點點！再聽一次，你可以的～.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W10",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "快追上了！",
+  "read": "快追上了！",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：追趕第 2、4、6、8 格",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/快追上了！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/快追上了！.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W11",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "我看到他的尾巴了！",
+  "read": "我看到他的尾巴了！",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：追趕第 2、4、6、8 格",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/我看到他的尾巴了！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/我看到他的尾巴了！.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W12",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "火車",
+  "read": "火車",
+  "song": false,
+  "big": true,
+  "where": "第 4 關 高老莊：例詞",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/火車.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/火車.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W13",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "狗狗的狗",
+  "read": "狗狗的狗",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：教學 4",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/狗狗的狗.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/狗狗的狗.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W14",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "褲子",
+  "read": "褲子",
+  "song": false,
+  "big": true,
+  "where": "第 4 關 高老莊：例詞",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/褲子.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/褲子.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W15",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "追到了！",
+  "read": "追到了！",
+  "song": false,
+  "big": true,
+  "where": "第 4 關 高老莊：追趕第 2、4、6、8 格",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/追到了！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/追到了！.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W16",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "這一關，你和悟空一起追呼嚕嚕。",
+  "read": "這一關，你和悟空一起追呼嚕嚕。",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：關卡選單開場旁白",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/這一關，你和悟空一起追呼嚕嚕。.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/這一關，你和悟空一起追呼嚕嚕。.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W17",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "高老莊過關！",
+  "read": "高老莊過關！",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：結局",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/高老莊過關！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/高老莊過關！.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W18",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "點一點發亮的高老莊",
+  "read": "點一點發亮的高老莊",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：地圖",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/點一點發亮的高老莊.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/點一點發亮的高老莊.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W19",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "呼——別吵我睡覺！",
+  "read": "呼——別吵我睡覺！",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：對戰開場（呼嚕嚕）",
+  "hint": "「呼——」拉長，像打呼；「覺」念 ㄐㄧㄠˋ。",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/呼——別吵我睡覺！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/呼——別吵我睡覺！.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W20",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "哪一個是蝴蝶的",
+  "read": "哪一個是蝴蝶的",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：T5",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/哪一個是蝴蝶的.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/哪一個是蝴蝶的.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W21",
+  "level": 4,
+  "levelName": "高老莊",
+  "key": "找一找，狗狗在哪裡？",
+  "read": "找一找，狗狗在哪裡？",
+  "song": false,
+  "big": false,
+  "where": "第 4 關 高老莊：教學 3",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/找一找，狗狗在哪裡？.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/找一找，狗狗在哪裡？.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "r135",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "師父，我來幫忙挑東西。",
+  "read": "師父，我來幫忙挑東西。",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：沙悟淨",
+  "hint": "「挑」念第一聲 ㄊㄧㄠ。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/師父，我來幫忙挑東西。.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r135.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r135"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r136",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "流沙河",
+  "read": "流沙河",
+  "song": false,
+  "big": true,
+  "where": "第 5 關 流沙河：地圖站名",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/流沙河.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r136.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r136"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r137",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "點一點發亮的流沙河",
+  "read": "點一點發亮的流沙河",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：地圖提示",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/點一點發亮的流沙河.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r137.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r137"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r138",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "這一關，你和悟空一起搭橋。",
+  "read": "這一關，你和悟空一起搭橋。",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：選單開場旁白",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/這一關，你和悟空一起搭橋。.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r138.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r138"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r139",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "沙沙愛堆沙堡，氣球和西瓜來看。",
+  "read": "沙沙愛堆沙堡，氣球和西瓜來看。",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：句子",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/沙沙愛堆沙堡，氣球和西瓜來看。.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r139.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r139"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r140",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "你們別弄壞我的沙堡。",
+  "read": "你們別弄壞我的沙堡。",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：沙沙開場",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/你們別弄壞我的沙堡。.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r140.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r140"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r141",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "我們來搭橋！",
+  "read": "我們來搭橋！",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：悟空開場",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/我們來搭橋！.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r141.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r141"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）"
+ },
+ {
+  "id": "r142",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "找一找，氣球在哪裡？",
+  "read": "找一找，氣球在哪裡？",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：教學找字",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/找一找，氣球在哪裡？.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r142.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r142"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）"
+ },
+ {
+  "id": "r143",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "氣球的氣",
+  "read": "氣球的氣",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：教學找字",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/氣球的氣.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r143.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r143"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）"
+ },
+ {
+  "id": "r144",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "西瓜的西",
+  "read": "西瓜的西",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：教學找字",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/西瓜的西.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r144.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r144"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r145",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "哪一個是西瓜的",
+  "read": "哪一個是西瓜的",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：教學找字",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/哪一個是西瓜的.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r145.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r145"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r146",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "哪一個是蜘蛛的",
+  "read": "哪一個是蜘蛛的",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：比一比",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/哪一個是蜘蛛的.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r146.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r146"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r147",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "ㄑㄑㄑ，氣球飛呀飛",
+  "read": "ㄑㄑㄑ，氣球飛呀飛",
+  "song": true,
+  "big": false,
+  "where": "第 5 關 流沙河：兒歌",
+  "hint": "開頭的「ㄑ」請念三次，停一下，再念後面的句子。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/ㄑㄑㄑ，氣球飛呀飛.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r147.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r147"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r148",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "ㄒㄒㄒ，西瓜甜又甜",
+  "read": "ㄒㄒㄒ，西瓜甜又甜",
+  "song": true,
+  "big": false,
+  "where": "第 5 關 流沙河：兒歌",
+  "hint": "開頭的「ㄒ」請念三次，停一下，再念後面的句子。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/ㄒㄒㄒ，西瓜甜又甜.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r148.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r148"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r149",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "ㄓㄓㄓ，蜘蛛爬呀爬",
+  "read": "ㄓㄓㄓ，蜘蛛爬呀爬",
+  "song": true,
+  "big": false,
+  "where": "第 5 關 流沙河：兒歌",
+  "hint": "開頭的「ㄓ」請念三次，停一下，再念後面的句子。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/ㄓㄓㄓ，蜘蛛爬呀爬.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r149.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r149"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r150",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "ㄔㄔㄔ，車子跑呀跑",
+  "read": "ㄔㄔㄔ，車子跑呀跑",
+  "song": true,
+  "big": false,
+  "where": "第 5 關 流沙河：兒歌",
+  "hint": "開頭的「ㄔ」請念三次，停一下，再念後面的句子。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/ㄔㄔㄔ，車子跑呀跑.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r150.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r150"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r151",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "沙沙",
+  "read": "沙沙",
+  "song": false,
+  "big": true,
+  "where": "第 5 關 流沙河：句內詞",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/沙沙.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r151.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r151"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r152",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "沙堡",
+  "read": "沙堡",
+  "song": false,
+  "big": true,
+  "where": "第 5 關 流沙河：句內詞",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/沙堡.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r152.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r153.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r152",
+   "r153"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r154",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "企鵝",
+  "read": "企鵝",
+  "song": false,
+  "big": true,
+  "where": "第 5 關 流沙河：例詞",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/企鵝.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r154.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r155.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r154",
+   "r155"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r156",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "竹子",
+  "read": "竹子",
+  "song": false,
+  "big": true,
+  "where": "第 5 關 流沙河：例詞",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/竹子.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r156.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r157.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r156",
+   "r157"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r158",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "翅膀",
+  "read": "翅膀",
+  "song": false,
+  "big": true,
+  "where": "第 5 關 流沙河：例詞",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/翅膀.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r158.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r159.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r158",
+   "r159"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r160",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "七",
+  "read": "七",
+  "song": false,
+  "big": true,
+  "where": "第 5 關 流沙河：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/七.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r160.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r161.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r160",
+   "r161"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r162",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "西",
+  "read": "西",
+  "song": false,
+  "big": true,
+  "where": "第 5 關 流沙河：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/西.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r162.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r163.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r162",
+   "r163"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r164",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "竹",
+  "read": "竹",
+  "song": false,
+  "big": true,
+  "where": "第 5 關 流沙河：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/竹.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r164.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r165.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r164",
+   "r165"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r166",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "茶",
+  "read": "茶",
+  "song": false,
+  "big": true,
+  "where": "第 5 關 流沙河：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/茶.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r166.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r167.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r166",
+   "r167"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r168",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "出",
+  "read": "出",
+  "song": false,
+  "big": true,
+  "where": "第 5 關 流沙河：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/出.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r168.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r169.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r168",
+   "r169"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "W22",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "你看，沙沙在做什麼呀？",
+  "read": "你看，沙沙在做什麼呀？",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：看圖說話",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/你看，沙沙在做什麼呀？.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/你看，沙沙在做什麼呀？.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W23",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "接上一塊了！",
+  "read": "接上一塊了！",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：搭橋第 2／4／6／8 塊",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/接上一塊了！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/接上一塊了！.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W24",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "走過去！",
+  "read": "走過去！",
+  "song": false,
+  "big": true,
+  "where": "第 5 關 流沙河：搭橋第 2／4／6／8 塊",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/走過去！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/走過去！.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W25",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "快到對岸了！",
+  "read": "快到對岸了！",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：搭橋第 2／4／6／8 塊",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/快到對岸了！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/快到對岸了！.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W26",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "到對岸了！",
+  "read": "到對岸了！",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：搭橋第 2／4／6／8 塊",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/到對岸了！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/到對岸了！.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W27",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "慢慢來。",
+  "read": "慢慢來。",
+  "song": false,
+  "big": true,
+  "where": "第 5 關 流沙河：答錯，沙沙小聲",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/慢慢來。.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/慢慢來。.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W28",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "好吧，我跟你們走。",
+  "read": "好吧，我跟你們走。",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：認輸（沙沙）",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/好吧，我跟你們走。.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/好吧，我跟你們走。.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W29",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "流沙河過關！",
+  "read": "流沙河過關！",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：過關",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/流沙河過關！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/流沙河過關！.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W30",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "西瓜在哪裡？",
+  "read": "西瓜在哪裡？",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：教學找字",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/西瓜在哪裡？.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/西瓜在哪裡？.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W31",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "哪一個是氣球的",
+  "read": "哪一個是氣球的",
+  "song": false,
+  "big": false,
+  "where": "第 5 關 流沙河：教學找字",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/哪一個是氣球的.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/哪一個是氣球的.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W32",
+  "level": 5,
+  "levelName": "流沙河",
+  "key": "香蕉",
+  "read": "香蕉",
+  "song": false,
+  "big": true,
+  "where": "第 5 關 流沙河：例詞",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/香蕉.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/香蕉.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "r170",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "參參",
+  "read": "參參",
+  "song": false,
+  "big": true,
+  "where": "第 6 關 五莊觀：單詞",
+  "hint": "名字「參參」念「深深」（ㄕㄣ ㄕㄣ）。 只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/參參.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r170.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r170"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r171",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "你看，參參在做什麼呀？",
+  "read": "你看，參參在做什麼呀？",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：教學 1",
+  "hint": "名字「參參」念「深深」（ㄕㄣ ㄕㄣ）。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/你看，參參在做什麼呀？.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r171.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r171"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）"
+ },
+ {
+  "id": "r172",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "參參愛玩躲貓貓，獅子和草莓來看。",
+  "read": "參參愛玩躲貓貓，獅子和草莓來看。",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：教學 1–2",
+  "hint": "名字「參參」念「深深」（ㄕㄣ ㄕㄣ）。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/參參愛玩躲貓貓，獅子和草莓來看。.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r172.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r172"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r173",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "嘻嘻，來抓我呀！我是五莊觀的參參！",
+  "read": "嘻嘻，來抓我呀！我是五莊觀的參參！",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：對戰開場（參參）",
+  "hint": "名字「參參」念「深深」（ㄕㄣ ㄕㄣ）。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/嘻嘻，來抓我呀！我是五莊觀的參參！.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r173.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r173"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r174",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "這一關，你和悟空一起接果子。",
+  "read": "這一關，你和悟空一起接果子。",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：選單開場旁白",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/這一關，你和悟空一起接果子。.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r174.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r174"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）"
+ },
+ {
+  "id": "r175",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "找一找，獅子在哪裡？",
+  "read": "找一找，獅子在哪裡？",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：教學 3",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/找一找，獅子在哪裡？.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r175.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r175"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r176",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "獅子的獅",
+  "read": "獅子的獅",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：教學 3",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/獅子的獅.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r176.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r176"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r177",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "草莓的草",
+  "read": "草莓的草",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：教學 3",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/草莓的草.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r177.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r177"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r178",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "哪一個是熱狗的",
+  "read": "哪一個是熱狗的",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：比一比、T5",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/哪一個是熱狗的.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r178.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r178"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）"
+ },
+ {
+  "id": "r179",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "我們來接果子！",
+  "read": "我們來接果子！",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：對戰開場（悟空）",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/我們來接果子！.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r179.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r179"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r180",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "接住！",
+  "read": "接住！",
+  "song": false,
+  "big": true,
+  "where": "第 6 關 五莊觀：接果第 2、4、6、8 顆",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/接住！.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r180.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r180"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r181",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "籃子快滿了！",
+  "read": "籃子快滿了！",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：接果第 2、4、6、8 顆",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/籃子快滿了！.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r181.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r181"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r182",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "八顆都接到了！",
+  "read": "八顆都接到了！",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：接果第 2、4、6、8 顆",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/八顆都接到了！.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r182.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r182"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r183",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "撿起來，再接一次。",
+  "read": "撿起來，再接一次。",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：答錯（悟空）",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/撿起來，再接一次。.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r183.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r183"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r184",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "哇，好多個悟空！果子都停住了！好吧，請你們吃。",
+  "read": "哇，好多個悟空！果子都停住了！好吧，請你們吃。",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：認輸",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/哇，好多個悟空！果子都停住了！好吧，請你們吃。.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r184.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r184"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r185",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "謝謝你們陪我玩，我想去水簾洞！",
+  "read": "謝謝你們陪我玩，我想去水簾洞！",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：結局",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/謝謝你們陪我玩，我想去水簾洞！.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r185.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r185"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r186",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "五莊觀過關！",
+  "read": "五莊觀過關！",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：結局",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/五莊觀過關！.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r186.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r186"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r187",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "ㄕㄕㄕ，獅子跑得快",
+  "read": "ㄕㄕㄕ，獅子跑得快",
+  "song": true,
+  "big": false,
+  "where": "第 6 關 五莊觀：兒歌",
+  "hint": "開頭的「ㄕ」請念三次，停一下，再念後面的句子。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/ㄕㄕㄕ，獅子跑得快.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r187.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r187"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）"
+ },
+ {
+  "id": "r188",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "ㄖㄖㄖ，熱狗香噴噴",
+  "read": "ㄖㄖㄖ，熱狗香噴噴",
+  "song": true,
+  "big": false,
+  "where": "第 6 關 五莊觀：兒歌",
+  "hint": "開頭的「ㄖ」請念三次，停一下，再念後面的句子。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/ㄖㄖㄖ，熱狗香噴噴.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r188.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r188"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）"
+ },
+ {
+  "id": "r189",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "ㄗㄗㄗ，嘴巴張開來",
+  "read": "ㄗㄗㄗ，嘴巴張開來",
+  "song": true,
+  "big": false,
+  "where": "第 6 關 五莊觀：兒歌",
+  "hint": "開頭的「ㄗ」請念三次，停一下，再念後面的句子。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/ㄗㄗㄗ，嘴巴張開來.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r189.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r189"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r190",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "ㄘㄘㄘ，草莓紅又紅",
+  "read": "ㄘㄘㄘ，草莓紅又紅",
+  "song": true,
+  "big": false,
+  "where": "第 6 關 五莊觀：兒歌",
+  "hint": "開頭的「ㄘ」請念三次，停一下，再念後面的句子。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/ㄘㄘㄘ，草莓紅又紅.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r190.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r190"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r191",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "躲貓貓",
+  "read": "躲貓貓",
+  "song": false,
+  "big": true,
+  "where": "第 6 關 五莊觀：單詞",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/躲貓貓.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r191.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r191"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r192",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "手套",
+  "read": "手套",
+  "song": false,
+  "big": true,
+  "where": "第 6 關 五莊觀：例詞／記憶圖",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/手套.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r192.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r193.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r192",
+   "r193"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r194",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "肉圓",
+  "read": "肉圓",
+  "song": false,
+  "big": true,
+  "where": "第 6 關 五莊觀：例詞／記憶圖",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/肉圓.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r194.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r195.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r194",
+   "r195"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r196",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "棕熊",
+  "read": "棕熊",
+  "song": false,
+  "big": true,
+  "where": "第 6 關 五莊觀：例詞／記憶圖",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/棕熊.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r196.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r197.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r196",
+   "r197"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r198",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "刺蝟",
+  "read": "刺蝟",
+  "song": false,
+  "big": true,
+  "where": "第 6 關 五莊觀：例詞／記憶圖",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/刺蝟.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r198.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r199.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r198",
+   "r199"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r200",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "書",
+  "read": "書",
+  "song": false,
+  "big": true,
+  "where": "第 6 關 五莊觀：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/書.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r200.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r201.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r200",
+   "r201"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r202",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "沙",
+  "read": "沙",
+  "song": false,
+  "big": true,
+  "where": "第 6 關 五莊觀：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/沙.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r202.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r203.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r202",
+   "r203"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r204",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "乳",
+  "read": "乳",
+  "song": false,
+  "big": true,
+  "where": "第 6 關 五莊觀：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/乳.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r204.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r205.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r204",
+   "r205"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r206",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "擦",
+  "read": "擦",
+  "song": false,
+  "big": true,
+  "where": "第 6 關 五莊觀：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/擦.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r206.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r207.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r206",
+   "r207"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r208",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "醋",
+  "read": "醋",
+  "song": false,
+  "big": true,
+  "where": "第 6 關 五莊觀：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/醋.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r208.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r209.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r208",
+   "r209"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r210",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "雜",
+  "read": "雜",
+  "song": false,
+  "big": true,
+  "where": "第 6 關 五莊觀：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/雜.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r210.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r211.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r210",
+   "r211"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "W33",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "五莊觀",
+  "read": "五莊觀",
+  "song": false,
+  "big": true,
+  "where": "第 6 關 五莊觀：地圖",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/五莊觀.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/五莊觀.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W34",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "點一點發亮的五莊觀",
+  "read": "點一點發亮的五莊觀",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：地圖",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/點一點發亮的五莊觀.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/點一點發亮的五莊觀.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W35",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "草莓在哪裡？",
+  "read": "草莓在哪裡？",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：教學 3",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/草莓在哪裡？.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/草莓在哪裡？.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W36",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "哪一個是嘴巴的",
+  "read": "哪一個是嘴巴的",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：比一比、T5",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/哪一個是嘴巴的.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/哪一個是嘴巴的.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W37",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "穩穩的，接到了！",
+  "read": "穩穩的，接到了！",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：接果第 2、4、6、8 顆",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/穩穩的，接到了！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/穩穩的，接到了！.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W38",
+  "level": 6,
+  "levelName": "五莊觀",
+  "key": "來抓我呀！",
+  "read": "來抓我呀！",
+  "song": false,
+  "big": false,
+  "where": "第 6 關 五莊觀：後 3 題參參",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/來抓我呀！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/來抓我呀！.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "r212",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "白虎嶺",
+  "read": "白虎嶺",
+  "song": false,
+  "big": true,
+  "where": "第 7 關 白虎嶺：地圖",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/白虎嶺.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r212.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r212"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r213",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "點一點發亮的白虎嶺",
+  "read": "點一點發亮的白虎嶺",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：地圖",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/點一點發亮的白虎嶺.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r213.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r213"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r214",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "你看，變變在做什麼呀？",
+  "read": "你看，變變在做什麼呀？",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：教學 1",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/你看，變變在做什麼呀？.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r214.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r214"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r215",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "變變愛變裝，雨傘和椰子來看。",
+  "read": "變變愛變裝，雨傘和椰子來看。",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：教學 1–2",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/變變愛變裝，雨傘和椰子來看。.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r215.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r215"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r216",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "變變",
+  "read": "變變",
+  "song": false,
+  "big": true,
+  "where": "第 7 關 白虎嶺：單詞",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/變變.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r216.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r216"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r217",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "找一找，雨傘在哪裡？",
+  "read": "找一找，雨傘在哪裡？",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：教學 3",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/找一找，雨傘在哪裡？.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r217.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r217"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）"
+ },
+ {
+  "id": "r218",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "椰子在哪裡？",
+  "read": "椰子在哪裡？",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：教學 3",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/椰子在哪裡？.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r218.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r218"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r219",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "雨傘的雨",
+  "read": "雨傘的雨",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：教學 3",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/雨傘的雨.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r219.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r219"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r220",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "椰子的椰",
+  "read": "椰子的椰",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：教學 3",
+  "hint": "「椰」念 ㄧㄝˊ。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/椰子的椰.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r220.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r220"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r221",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "哪一個是鵝的",
+  "read": "哪一個是鵝的",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：比一比、T5",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/哪一個是鵝的.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r221.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r221"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）"
+ },
+ {
+  "id": "r222",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "哪一個是雨傘的",
+  "read": "哪一個是雨傘的",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：比一比、T5",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/哪一個是雨傘的.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r222.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r222"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r223",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "嘻嘻，你認得出我嗎？我是白虎嶺的變變！",
+  "read": "嘻嘻，你認得出我嗎？我是白虎嶺的變變！",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：對戰開場（變變）",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/嘻嘻，你認得出我嗎？我是白虎嶺的變變！.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r223.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r223"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r224",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "我認得你！",
+  "read": "我認得你！",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：掉第 2、4、6、8 件",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/我認得你！.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r224.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r224"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r225",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "快認出來了！",
+  "read": "快認出來了！",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：掉第 2、4、6、8 件",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/快認出來了！.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r225.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r225"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r226",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "嘻，你認不出來！",
+  "read": "嘻，你認不出來！",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：答錯（變變）",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/嘻，你認不出來！.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r226.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r226"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r227",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "哇，好多個悟空！我被看穿了啦！好啦，我不騙人了。",
+  "read": "哇，好多個悟空！我被看穿了啦！好啦，我不騙人了。",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：認輸",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/哇，好多個悟空！我被看穿了啦！好啦，我不騙人了。.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r227.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r227"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）"
+ },
+ {
+  "id": "r228",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "謝謝你們陪我玩，我想去水簾洞玩變裝！",
+  "read": "謝謝你們陪我玩，我想去水簾洞玩變裝！",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：結局",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/謝謝你們陪我玩，我想去水簾洞玩變裝！.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r228.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r228"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）"
+ },
+ {
+  "id": "r229",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "白虎嶺過關！",
+  "read": "白虎嶺過關！",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：結局",
+  "hint": "",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/白虎嶺過關！.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r229.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r229"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r230",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "ㄙㄙㄙ，小傘轉圈圈",
+  "read": "ㄙㄙㄙ，小傘轉圈圈",
+  "song": true,
+  "big": false,
+  "where": "第 7 關 白虎嶺：兒歌",
+  "hint": "開頭的「ㄙ」請念三次，停一下，再念後面的句子。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/ㄙㄙㄙ，小傘轉圈圈.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r230.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r230"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r231",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "ㄩㄩㄩ，小魚游游游",
+  "read": "ㄩㄩㄩ，小魚游游游",
+  "song": true,
+  "big": false,
+  "where": "第 7 關 白虎嶺：兒歌",
+  "hint": "開頭的「ㄩ」請念三次，停一下，再念後面的句子。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/ㄩㄩㄩ，小魚游游游.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r231.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r231"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r232",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "ㄜㄜㄜ，白鵝游過來",
+  "read": "ㄜㄜㄜ，白鵝游過來",
+  "song": true,
+  "big": false,
+  "where": "第 7 關 白虎嶺：兒歌",
+  "hint": "開頭的「ㄜ」請念三次，停一下，再念後面的句子。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/ㄜㄜㄜ，白鵝游過來.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r232.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r232"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r233",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "ㄝㄝㄝ，椰子圓又圓",
+  "read": "ㄝㄝㄝ，椰子圓又圓",
+  "song": true,
+  "big": false,
+  "where": "第 7 關 白虎嶺：兒歌",
+  "hint": "開頭的「ㄝ」請念三次，停一下，再念後面的句子。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/ㄝㄝㄝ，椰子圓又圓.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1",
+    "src": "review/r233.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r233"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r234",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "絲瓜",
+  "read": "絲瓜",
+  "song": false,
+  "big": true,
+  "where": "第 7 關 白虎嶺：例詞／記憶圖",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/絲瓜.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r234.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r235.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r234",
+   "r235"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r236",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "魚",
+  "read": "魚",
+  "song": false,
+  "big": true,
+  "where": "第 7 關 白虎嶺：例詞／記憶圖",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/魚.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r236.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r237.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r236",
+   "r237"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r238",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "蛾",
+  "read": "蛾",
+  "song": false,
+  "big": true,
+  "where": "第 7 關 白虎嶺：例詞／記憶圖",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/蛾.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r238.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r239.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r238",
+   "r239"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r240",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "葉子",
+  "read": "葉子",
+  "song": false,
+  "big": true,
+  "where": "第 7 關 白虎嶺：例詞／記憶圖",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/葉子.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r240.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r241.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r240",
+   "r241"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r242",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "蘇",
+  "read": "蘇",
+  "song": false,
+  "big": true,
+  "where": "第 7 關 白虎嶺：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/蘇.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r242.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r243.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r242",
+   "r243"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r244",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "撒",
+  "read": "撒",
+  "song": false,
+  "big": true,
+  "where": "第 7 關 白虎嶺：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/撒.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r244.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r245.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r244",
+   "r245"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r246",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "哥",
+  "read": "哥",
+  "song": false,
+  "big": true,
+  "where": "第 7 關 白虎嶺：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/哥.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r246.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r247.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r246",
+   "r247"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r248",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "河",
+  "read": "河",
+  "song": false,
+  "big": true,
+  "where": "第 7 關 白虎嶺：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/河.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r248.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r249.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r248",
+   "r249"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "r250",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "女",
+  "read": "女",
+  "song": false,
+  "big": true,
+  "where": "第 7 關 白虎嶺：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/女.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r250.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r251.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r250",
+   "r251"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "FAIL"
+ },
+ {
+  "id": "r252",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "樂",
+  "read": "樂",
+  "song": false,
+  "big": true,
+  "where": "第 7 關 白虎嶺：拼音",
+  "hint": "「樂」念 ㄌㄜˋ（快樂的樂）。",
+  "state": "尚未接入遊戲（AI 版待確認）",
+  "target": "audio/樂.mp3",
+  "ai": [
+   {
+    "label": "★最佳 候選 c1（已裁切）",
+    "src": "review/r252.mp3"
+   },
+   {
+    "label": "候選 c1 完整語境版（未裁切）",
+    "src": "review/r253.mp3"
+   }
+  ],
+  "reviewCodes": [
+   "r252",
+   "r253"
+  ],
+  "source": "unfiled",
+  "reviewStatus": "SUSPECT"
+ },
+ {
+  "id": "W39",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "這一關，你和悟空一起認出變變。",
+  "read": "這一關，你和悟空一起認出變變。",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：選單開場旁白",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/這一關，你和悟空一起認出變變。.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/這一關，你和悟空一起認出變變。.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W40",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "我能認出你！",
+  "read": "我能認出你！",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：對戰開場（悟空）",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/我能認出你！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/我能認出你！.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W41",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "再一件！",
+  "read": "再一件！",
+  "song": false,
+  "big": true,
+  "where": "第 7 關 白虎嶺：掉第 2、4、6、8 件",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/再一件！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/再一件！.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "W42",
+  "level": 7,
+  "levelName": "白虎嶺",
+  "key": "哎呀，被看穿了！",
+  "read": "哎呀，被看穿了！",
+  "song": false,
+  "big": false,
+  "where": "第 7 關 白虎嶺：掉第 2、4、6、8 件",
+  "hint": "",
+  "state": "已在遊戲裡（建議再聽）",
+  "target": "audio/哎呀，被看穿了！.mp3",
+  "ai": [
+   {
+    "label": "目前遊戲用的音",
+    "src": "audio/哎呀，被看穿了！.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "wired",
+  "reviewStatus": "PASS"
+ },
+ {
+  "id": "L8-01",
+  "level": 8,
+  "levelName": "號山",
+  "key": "這一關，你和悟空一起熄火花。",
+  "read": "這一關，你和悟空一起熄火花。",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：選單開場旁白",
+  "hint": "",
+  "state": "第 8 關尚未配音（AI 候選已錄，未檢查）",
+  "target": "audio/這一關，你和悟空一起熄火花。.mp3",
+  "ai": [
+   {
+    "label": "AI 候選（未檢查）",
+    "src": "review/l8/L8-01.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-02",
+  "level": 8,
+  "levelName": "號山",
+  "key": "號山",
+  "read": "號山",
+  "song": false,
+  "big": true,
+  "where": "第 8 關 號山：地圖站名",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "第 8 關尚未配音（AI 候選已錄，未檢查）",
+  "target": "audio/號山.mp3",
+  "ai": [
+   {
+    "label": "AI 候選（未檢查）",
+    "src": "review/l8/L8-02.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-03",
+  "level": 8,
+  "levelName": "號山",
+  "key": "點一點發亮的號山",
+  "read": "點一點發亮的號山",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：地圖提示",
+  "hint": "",
+  "state": "第 8 關尚未配音（AI 候選已錄，未檢查）",
+  "target": "audio/點一點發亮的號山.mp3",
+  "ai": [
+   {
+    "label": "AI 候選（未檢查）",
+    "src": "review/l8/L8-03.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-04",
+  "level": 8,
+  "levelName": "號山",
+  "key": "你看，火火在做什麼呀？",
+  "read": "你看，火火在做什麼呀？",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：看圖說話",
+  "hint": "",
+  "state": "第 8 關尚未配音（AI 候選已錄，未檢查）",
+  "target": "audio/你看，火火在做什麼呀？.mp3",
+  "ai": [
+   {
+    "label": "AI 候選（未檢查）",
+    "src": "review/l8/L8-04.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-05",
+  "level": 8,
+  "levelName": "號山",
+  "key": "火火愛玩小火花，杯子和桃子來看。",
+  "read": "火火愛玩小火花，杯子和桃子來看。",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：看圖說話／認句子",
+  "hint": "",
+  "state": "第 8 關尚未配音（AI 候選已錄，未檢查）",
+  "target": "audio/火火愛玩小火花，杯子和桃子來看。.mp3",
+  "ai": [
+   {
+    "label": "AI 候選（未檢查）",
+    "src": "review/l8/L8-05.mp3"
+   }
+  ],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-06",
+  "level": 8,
+  "levelName": "號山",
+  "key": "火火",
+  "read": "火火",
+  "song": false,
+  "big": true,
+  "where": "第 8 關 號山：看圖說話，點角色",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "第 8 關尚未配音",
+  "target": "audio/火火.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-07",
+  "level": 8,
+  "levelName": "號山",
+  "key": "找一找，杯子在哪裡？",
+  "read": "找一找，杯子在哪裡？",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：教學找字",
+  "hint": "",
+  "state": "第 8 關尚未配音",
+  "target": "audio/找一找，杯子在哪裡？.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-08",
+  "level": 8,
+  "levelName": "號山",
+  "key": "桃子在哪裡？",
+  "read": "桃子在哪裡？",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：教學找字",
+  "hint": "",
+  "state": "第 8 關尚未配音",
+  "target": "audio/桃子在哪裡？.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-09",
+  "level": 8,
+  "levelName": "號山",
+  "key": "杯子的杯",
+  "read": "杯子的杯",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：教學找字",
+  "hint": "",
+  "state": "第 8 關尚未配音",
+  "target": "audio/杯子的杯.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-10",
+  "level": 8,
+  "levelName": "號山",
+  "key": "桃子的桃",
+  "read": "桃子的桃",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：教學找字",
+  "hint": "",
+  "state": "第 8 關尚未配音",
+  "target": "audio/桃子的桃.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-11",
+  "level": 8,
+  "levelName": "號山",
+  "key": "哪一個是愛心的",
+  "read": "哪一個是愛心的",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：比一比",
+  "hint": "",
+  "state": "第 8 關尚未配音",
+  "target": "audio/哪一個是愛心的.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-12",
+  "level": 8,
+  "levelName": "號山",
+  "key": "哪一個是桃子的",
+  "read": "哪一個是桃子的",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：T5 題幹",
+  "hint": "",
+  "state": "第 8 關尚未配音",
+  "target": "audio/哪一個是桃子的.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-13",
+  "level": 8,
+  "levelName": "號山",
+  "key": "看我的小火花！",
+  "read": "看我的小火花！",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：對戰開場（火火）",
+  "hint": "",
+  "state": "第 8 關尚未配音",
+  "target": "audio/看我的小火花！.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-14",
+  "level": 8,
+  "levelName": "號山",
+  "key": "嘩，好亮！可是我要看路。",
+  "read": "嘩，好亮！可是我要看路。",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：對戰開場（悟空）",
+  "hint": "",
+  "state": "第 8 關尚未配音",
+  "target": "audio/嘩，好亮！可是我要看路。.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-15",
+  "level": 8,
+  "levelName": "號山",
+  "key": "再潑一次。",
+  "read": "再潑一次。",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：答錯",
+  "hint": "",
+  "state": "第 8 關尚未配音",
+  "target": "audio/再潑一次。.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-16",
+  "level": 8,
+  "levelName": "號山",
+  "key": "再潑一桶！",
+  "read": "再潑一桶！",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：熄火花第 2 顆",
+  "hint": "",
+  "state": "第 8 關尚未配音",
+  "target": "audio/再潑一桶！.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-17",
+  "level": 8,
+  "levelName": "號山",
+  "key": "路變亮了！",
+  "read": "路變亮了！",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：熄火花第 4 顆",
+  "hint": "",
+  "state": "第 8 關尚未配音",
+  "target": "audio/路變亮了！.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-18",
+  "level": 8,
+  "levelName": "號山",
+  "key": "快熄完了！",
+  "read": "快熄完了！",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：熄火花第 6 顆",
+  "hint": "",
+  "state": "第 8 關尚未配音",
+  "target": "audio/快熄完了！.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-19",
+  "level": 8,
+  "levelName": "號山",
+  "key": "火花都熄了！",
+  "read": "火花都熄了！",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：熄火花第 8 顆",
+  "hint": "",
+  "state": "第 8 關尚未配音",
+  "target": "audio/火花都熄了！.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-20",
+  "level": 8,
+  "levelName": "號山",
+  "key": "哇，好多個悟空！好啦，我不玩火花了。",
+  "read": "哇，好多個悟空！好啦，我不玩火花了。",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：認輸",
+  "hint": "",
+  "state": "第 8 關尚未配音",
+  "target": "audio/哇，好多個悟空！好啦，我不玩火花了。.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-21",
+  "level": 8,
+  "levelName": "號山",
+  "key": "我搬去水簾洞，在洞口玩小燈！",
+  "read": "我搬去水簾洞，在洞口玩小燈！",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：結局",
+  "hint": "",
+  "state": "第 8 關尚未配音",
+  "target": "audio/我搬去水簾洞，在洞口玩小燈！.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-22",
+  "level": 8,
+  "levelName": "號山",
+  "key": "號山過關！",
+  "read": "號山過關！",
+  "song": false,
+  "big": false,
+  "where": "第 8 關 號山：過關",
+  "hint": "",
+  "state": "第 8 關尚未配音",
+  "target": "audio/號山過關！.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-23",
+  "level": 8,
+  "levelName": "號山",
+  "key": "ㄞㄞㄞ，愛心紅通通",
+  "read": "ㄞㄞㄞ，愛心紅通通",
+  "song": true,
+  "big": false,
+  "where": "第 8 關 號山：兒歌",
+  "hint": "開頭的「ㄞ」請念三次，停一下，再念後面的句子。",
+  "state": "第 8 關尚未配音",
+  "target": "audio/ㄞㄞㄞ，愛心紅通通.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-24",
+  "level": 8,
+  "levelName": "號山",
+  "key": "ㄟㄟㄟ，杯子裝水水",
+  "read": "ㄟㄟㄟ，杯子裝水水",
+  "song": true,
+  "big": false,
+  "where": "第 8 關 號山：兒歌",
+  "hint": "開頭的「ㄟ」請念三次，停一下，再念後面的句子。",
+  "state": "第 8 關尚未配音",
+  "target": "audio/ㄟㄟㄟ，杯子裝水水.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-25",
+  "level": 8,
+  "levelName": "號山",
+  "key": "ㄠㄠㄠ，桃子圓又圓",
+  "read": "ㄠㄠㄠ，桃子圓又圓",
+  "song": true,
+  "big": false,
+  "where": "第 8 關 號山：兒歌",
+  "hint": "開頭的「ㄠ」請念三次，停一下，再念後面的句子。",
+  "state": "第 8 關尚未配音",
+  "target": "audio/ㄠㄠㄠ，桃子圓又圓.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-26",
+  "level": 8,
+  "levelName": "號山",
+  "key": "ㄡㄡㄡ，玩偶抱抱你",
+  "read": "ㄡㄡㄡ，玩偶抱抱你",
+  "song": true,
+  "big": false,
+  "where": "第 8 關 號山：兒歌",
+  "hint": "開頭的「ㄡ」請念三次，停一下，再念後面的句子。",
+  "state": "第 8 關尚未配音",
+  "target": "audio/ㄡㄡㄡ，玩偶抱抱你.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-27",
+  "level": 8,
+  "levelName": "號山",
+  "key": "海",
+  "read": "海",
+  "song": false,
+  "big": true,
+  "where": "第 8 關 號山：例詞",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "第 8 關尚未配音",
+  "target": "audio/海.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-28",
+  "level": 8,
+  "levelName": "號山",
+  "key": "黑",
+  "read": "黑",
+  "song": false,
+  "big": true,
+  "where": "第 8 關 號山：例詞／拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "第 8 關尚未配音",
+  "target": "audio/黑.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-29",
+  "level": 8,
+  "levelName": "號山",
+  "key": "豆子",
+  "read": "豆子",
+  "song": false,
+  "big": true,
+  "where": "第 8 關 號山：例詞",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "第 8 關尚未配音",
+  "target": "audio/豆子.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-30",
+  "level": 8,
+  "levelName": "號山",
+  "key": "貓",
+  "read": "貓",
+  "song": false,
+  "big": true,
+  "where": "第 8 關 號山：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "第 8 關尚未配音",
+  "target": "audio/貓.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-31",
+  "level": 8,
+  "levelName": "號山",
+  "key": "豆",
+  "read": "豆",
+  "song": false,
+  "big": true,
+  "where": "第 8 關 號山：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "第 8 關尚未配音",
+  "target": "audio/豆.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-32",
+  "level": 8,
+  "levelName": "號山",
+  "key": "來",
+  "read": "來",
+  "song": false,
+  "big": true,
+  "where": "第 8 關 號山：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "第 8 關尚未配音",
+  "target": "audio/來.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-33",
+  "level": 8,
+  "levelName": "號山",
+  "key": "杯",
+  "read": "杯",
+  "song": false,
+  "big": true,
+  "where": "第 8 關 號山：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "第 8 關尚未配音",
+  "target": "audio/杯.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ },
+ {
+  "id": "L8-34",
+  "level": 8,
+  "levelName": "號山",
+  "key": "桃",
+  "read": "桃",
+  "song": false,
+  "big": true,
+  "where": "第 8 關 號山：拼音",
+  "hint": "只念這個詞，念清楚、自然就好。",
+  "state": "第 8 關尚未配音",
+  "target": "audio/桃.mp3",
+  "ai": [],
+  "reviewCodes": [],
+  "source": "level8",
+  "reviewStatus": ""
+ }
+]

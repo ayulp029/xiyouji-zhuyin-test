@@ -14,6 +14,7 @@
 - `img/rock-{normal,laugh,cheeky,tame}.png`：岩岩定稿第三版（Freddy 通過；灰色石頭怪，頭頂有五座小山峰）。四張同高 512、寬度不同，CSS 以高度對齊（`.mon-img` 用 `height` + `width:auto`），身體大小才會一致。換圖只要覆蓋這 4 個檔。不要用 v1/、v2/ 舊圖。
 
 - 測試站有 `/review.html` 語音試聽頁（候選檔在 `review/`，獨立頁、不影響遊戲版本號）。
+- 測試站有 `/record.html` 錄音頁（v1.4.32-test）：Freddy 逐條自己錄音，取代 AI 版音調怪怪的句子。清單 `record-lines.json`（203 條：review.html 的 169 條＋第 8 關 34 條；id 沿用 review 編號，沒有 r 編號的已接入句用 W01–W42，第 8 關用 L8-01–L8-34）。錄音存在瀏覽器 IndexedDB；「全部下載」輸出 zip，內含 `<key>.wav`（16-bit PCM 單聲道，可自動去前後靜音）與 `manifest.json`（id → 檔名／文字／target `audio/<key>.mp3`）。第 8 關已錄的 5 個 AI 候選放在 `review/l8/`。review.html 上方有連結。
 
 ## 怎麼測
 `node tests/e2e.mjs`（需 playwright；約 2.5 分鐘）。截圖在 `screenshots/`（已 gitignore）。
