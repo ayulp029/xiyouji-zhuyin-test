@@ -55,7 +55,7 @@ a.lnk{font-size:18px}
 <div class="top">
   <h1>錄音頁：請逐條錄音</h1>
   <div class="prog" id="prog">還需要錄 0 條，已錄 0 條</div>
-  <div class="sub">第 2–4 關共 58 條已完成並放進遊戲</div>
+  <div class="sub" id="sub"></div>
   <div class="bar"><i id="barfill"></i></div>
   <div class="tools">
     <label><input type="checkbox" id="showall"> 顯示全部（含已完成與 OK）</label>
@@ -204,6 +204,8 @@ function refreshItem(id){const it=itemEls[id];if(!it)return;const has=!!recs[id]
   it.root.classList.toggle('done',has);it.play.disabled=!has;it.re.disabled=!has;it.del.disabled=!has}
 function updateProgress(){const need=needL(),got=need.filter(l=>recs[l.id]).length;
   $('#prog').textContent='還需要錄 '+need.length+' 條，已錄 '+got+' 條';
+  const dn=LINES.filter(l=>l.status==='done').length,rr=LINES.filter(l=>l.level<=4&&l.status==='need').map(l=>l.read);
+  $('#sub').textContent='第 2–4 關已完成 '+dn+' 條'+(rr.length?'（'+rr.join('、')+'需要重錄）':'');
   $('#barfill').style.width=(need.length?100*got/need.length:0)+'%';
   const levels=[...new Set(LINES.map(l=>l.level))];
   levels.forEach(lv=>{const ls=LINES.filter(l=>l.level===lv);const ne=ls.filter(l=>l.status==='need');
@@ -241,7 +243,7 @@ function renderItem(l){const root=el('div','item'+(l.status==='done'?' fin':''))
   del.onclick=async()=>{if(!recs[l.id])return;if(!confirm('要刪除「'+l.read+'」的錄音嗎？'))return;stopPlay();delete recs[l.id];await dbDel(l.id);refreshItem(l.id);updateProgress();msg.textContent='已刪除。'};
   btns.append(rec,play,re);
   if(l.status!=='done'){
-    if(l.ai&&l.ai.length){l.ai.forEach(a=>{const b=el('button','ai','聽原本 AI 版'+(l.ai.length>1?'：'+a.label:''));b.dataset.l=b.textContent;
+    if(l.ai&&l.ai.length){l.ai.forEach(a=>{const game=a.src.indexOf('audio/')===0;const b=el('button','ai',game?(a.label.charAt(0)==='聽'?a.label:'聽'+a.label):'聽原本 AI 版'+(l.ai.length>1?'：'+a.label:''));b.dataset.l=b.textContent;
         b.onclick=async()=>{if(recording)return;playUrl(b,encPath(a.src),false)};btns.appendChild(b)})}
     else btns.appendChild(el('span','noai','沒有 AI 版'))}
   btns.appendChild(del);

@@ -115,3 +115,5 @@
 ## Freddy 自錄語音（v1.4.33-test）
 - Freddy 本人錄的第 2–4 關 58 條（record.html 錄、wav 在 `/workspace/recordings/freddy-l2-4-wav/`）已覆蓋／新增為 `audio/<key>.mp3`（含原本退回 TTS 的 噢、阿姨、到小島了！、菜園 等）；`audio/lines.json` 的 note 為「v1.4.33：Freddy 本人錄音」。真人聲，不因發音拒收，不要重生成。
 - 匯入腳本（可重跑）：`tools/pron-check/.venv/bin/python tools/import-freddy-recordings.py`（loudnorm 兩段式 −19 LUFS／TP −2；<0.6 秒用 RMS 增益；句尾補 0.1 秒；64 kbps 單聲道 44.1k；順便跑兩家 ASR）。報告 `/tmp/xiyouji-level3/record-l24-check.md`（＋`.json`）。原始 wav 不進 repo。
+
+- **v1.4.35 語音（本機 commit，尚未推）**：record-lines 的 16 條 OK 中，最後 2 條 AI 版已接入遊戲（椰子在哪裡？、你看，火火在做什麼呀？；兩家 ASR 皆 1.0 PASS；L8-04 已後處理）；其餘 14 條原本就在遊戲裡。W15「追到了！」因 Freddy 上次錄的檔開頭被切掉，改回 need（需重錄）。現況：need 130、done 57、ok 16；record.html 的「已完成」小字用計算值。

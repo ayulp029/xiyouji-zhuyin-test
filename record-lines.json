@@ -1666,18 +1666,20 @@
   "big": true,
   "where": "第 4 關 高老莊：追趕第 2、4、6、8 格",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "已在遊戲裡（建議再聽）",
+  "state": "遊戲裡目前是 Freddy 上次錄的版本，開頭被切掉，需要重錄",
   "target": "audio/追到了！.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（上次錄的，開頭被切掉）",
     "src": "audio/追到了！.mp3"
    }
   ],
   "reviewCodes": [],
   "source": "wired",
   "reviewStatus": "PASS",
-  "status": "done"
+  "status": "need",
+  "verdict": "BAD",
+  "reason": "開頭被切掉"
  },
  {
   "id": "W16",
@@ -4075,19 +4077,19 @@
   "big": false,
   "where": "第 7 關 白虎嶺：教學 3",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "已在遊戲裡（AI 版，兩家語音辨識乾淨 PASS）",
   "target": "audio/椰子在哪裡？.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r218.mp3"
+    "label": "目前遊戲用的音",
+    "src": "audio/椰子在哪裡？.mp3"
    }
   ],
   "reviewCodes": [
    "r218"
   ],
-  "source": "unfiled",
-  "reviewStatus": "SUSPECT",
+  "source": "wired",
+  "reviewStatus": "PASS",
   "verdict": "OK",
   "reason": "兩個語音辨識都唸對，每個字的聲調都相符，沒有異常",
   "status": "ok"
@@ -5002,17 +5004,17 @@
   "big": false,
   "where": "第 8 關 號山：看圖說話",
   "hint": "",
-  "state": "第 8 關尚未配音（AI 候選已錄，未檢查）",
+  "state": "已在遊戲裡（AI 版，兩家語音辨識乾淨 PASS）",
   "target": "audio/你看，火火在做什麼呀？.mp3",
   "ai": [
    {
-    "label": "AI 候選（未檢查）",
-    "src": "review/l8/L8-04.mp3"
+    "label": "目前遊戲用的音",
+    "src": "audio/你看，火火在做什麼呀？.mp3"
    }
   ],
   "reviewCodes": [],
-  "source": "level8",
-  "reviewStatus": "",
+  "source": "wired",
+  "reviewStatus": "PASS",
   "verdict": "OK",
   "reason": "兩個語音辨識都唸對，每個字的聲調都相符，沒有異常",
   "status": "ok"

@@ -1454,7 +1454,7 @@
  "r218": {
   "verdict": "OK",
   "reason": "兩個語音辨識都唸對，每個字的聲調都相符，沒有異常",
-  "chosen": "review/r218.mp3",
+  "chosen": "audio/椰子在哪裡？.mp3",
   "asr_whisper": "椰子在哪里?",
   "asr_breeze": "椰子在哪裡",
   "tone_mismatch": [],
@@ -2105,7 +2105,7 @@
  "L8-04": {
   "verdict": "OK",
   "reason": "兩個語音辨識都唸對，每個字的聲調都相符，沒有異常",
-  "chosen": "review/l8/L8-04.mp3",
+  "chosen": "audio/你看，火火在做什麼呀？.mp3",
   "asr_whisper": "你看火火在做什么呀",
   "asr_breeze": "你看火火在做什麼呀",
   "tone_mismatch": [],
@@ -2447,6 +2447,14 @@
   "tone_mismatch": [],
   "flags": [
    "no_audio"
+  ]
+ },
+ "W15": {
+  "verdict": "BAD",
+  "reason": "開頭被切掉",
+  "chosen": null,
+  "flags": [
+   "手動：Freddy 自錄檔開頭被切掉，需要重錄"
   ]
  }
 }

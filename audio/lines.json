@@ -2345,8 +2345,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.35：AI 音檔（兩家語音辨識乾淨 PASS，篩選 OK）"
     },
     {
       "key": "雨傘的雨",
@@ -2596,6 +2595,14 @@
       "level": 7,
       "no_mp3": true,
       "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+    },
+    {
+      "key": "你看，火火在做什麼呀？",
+      "tts_text": "你看，火火在做什麼呀？",
+      "used_as": "第8關（見 design/level8-voice-list.md）",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.35：AI 音檔（兩家語音辨識乾淨 PASS，篩選 OK）"
     }
   ]
 }

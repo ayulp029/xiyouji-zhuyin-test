@@ -7,6 +7,7 @@ AUDIO_FILES.push(...["高老莊","點一點發亮的高老莊","這一關，你�
 AUDIO_FILES.push(...["你看，沙沙在做什麼呀？","接上一塊了！","走過去！","快到對岸了！","到對岸了！","慢慢來。","好吧，我跟你們走。","流沙河過關！","西瓜在哪裡？","哪一個是氣球的","香蕉"]);
 AUDIO_FILES.push(...["這一關，你和悟空一起認出變變。", "我能認出你！", "再一件！", "哎呀，被看穿了！"]);
 AUDIO_FILES.push(...["噢"]);
+AUDIO_FILES.push(...["椰子在哪裡？","你看，火火在做什麼呀？"]);
 // 圖檔對照表：美術交新圖時，放進 img/ 並改這裡的檔名即可（null = 先用 emoji/CSS 代替）
 const IMG = {
   bg:'img/bg-huaguoshan.jpg', bgBattle:'img/bg-battle.jpg', map:'img/map-10.svg', // 10 站 SVG 大地圖底圖（占位美術，tools-l3/make_placeholders.py 產生）；舊的 map.jpg 是 11 站，已不用
