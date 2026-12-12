@@ -516,3 +516,5 @@ body.spark-bg{background-color:#f1dfb8}
 @keyframes spWater{0%{opacity:0;margin-top:-40px}30%{opacity:1}100%{opacity:0;margin-top:10px}}
 .spark{filter:brightness(calc(.82 + var(--k,0)*.18))}
 @media (prefers-reduced-motion:reduce){ .sp-spark,.sp-spark.wob,.sp-wand{transition:none;animation:none}.sp-water.on{animation:none;opacity:1} }
+
+.testbanner{position:fixed;top:4px;left:50%;transform:translateX(-50%);z-index:5;background:#fff3b0;border:2px solid #e0a800;color:#5a3300;font-size:.8rem;padding:2px 10px;border-radius:12px;pointer-events:none}

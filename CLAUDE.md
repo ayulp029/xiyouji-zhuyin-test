@@ -123,3 +123,5 @@
 - **v1.4.36-test 第二批 Freddy 自錄語音**：第 5–8 關 128 條（`/workspace/recordings/freddy-batch2-wav/`）已用 `tools/import-freddy-recordings.py --src … --report record-batch2-check` 轉成 `audio/<key>.mp3`（真人聲，不因發音拒收，不要重生成；報告 /tmp/xiyouji-level3/record-batch2-check.md）。record-lines 現況：done 185、ok 16、need 2（W15「追到了！」開頭被切掉、r171「你看，參參在做什麼呀？」還沒錄）。record.html 預設只顯示這 2 條；done 條目的按鈕「聽目前遊戲用的音（Freddy 錄的）」播的是遊戲現用檔。
 
 - **v1.4.37-test 美術貼合小修正**：第 7 關裝扮道具改放進 `.mon-float`（隨變變搖擺一起動；原本在搖擺層外，臉一晃就對不上）。量測 `bian-normal.png`（421×512）：兩眼中心 (143,153)、(243,156.7)→臉中線 x≈46%、眼線 y≈30.3%（身體中線 50%）。`DRESS_POS` 新值：hat 48,6／flower 72,9／glasses 46,30.3／moustache 45,40.5／scarf 49,56／bow 24,14（bag、gloves 不變）。第 6 關樹上參參 `scale(.62)`→`.82`。`bian-dress-girl/grandma/grandpa.png` 仍不接入。
+
+- **v1.4.38-test 測試版全關卡解鎖**：`game.js` 的 `TEST_UNLOCK_ALL = /-test$/.test(meta app-version)`；為真時 `isOpen` 對所有「有 LEVELS 資料」的站（第 1–8 關）回傳 true，第 9、10 站仍鎖。地圖頂端顯示「測試模式：全部關卡已解鎖」（`.testbanner`，pointer-events:none）；關卡選單的「對戰場」在測試模式也直接顯示。正式版（版本不以 -test 結尾）行為不變。不動存檔與錄音資料。合併正式版時版本號不帶 -test 即自動恢復鎖關。

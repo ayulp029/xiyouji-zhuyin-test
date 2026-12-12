@@ -116,14 +116,16 @@ function startScreen(){
 
 // ===== 取經地圖 =====
 // 第 i 站：第 1 站一直開；其他站要「有資料」且前一關過關才開
-const isOpen=i=>!!LEVELS[i] && (i===0 || levelState(LEVELS[i-1].id).cleared);
+// 測試版（app-version 以 -test 結尾）：有資料的關卡全部開放，方便直接試玩；正式版不變
+const TEST_UNLOCK_ALL = /-test$/.test((document.querySelector('meta[name="app-version"]')||{}).content||'');
+const isOpen=i=>!!LEVELS[i] && (TEST_UNLOCK_ALL || i===0 || levelState(LEVELS[i-1].id).cleared);
 function mapScreen(){
   stopAll(); setBg(IMG.bg);
   const target=LEVELS.findIndex((lv,i)=>isOpen(i) && !levelState(lv.id).cleared); // 下一個該去的站
   const btns=STATIONS.map((n,i)=>{ const open=isOpen(i), st=open?levelState(LEVELS[i].id):{};
     return `<button class="station ${open?'open':''} ${i===target?'target':''}" data-i="${i}" ${IMG.map?`style="left:${MAP_POS[i][0]}%;top:${MAP_POS[i][1]}%"`:''}>
     ${IMG.mapStation&&IMG.mapStation[i]?`<img class="st-ico" src="${IMG.mapStation[i]}" alt="" draggable="false"><br>`:''}${open?'🐵':'🔒'} ${n}${open?`<br><small>${st.learned?'📖 已學':''}${st.cleared?' 🏅':''}</small><span class="peaches" data-n="${st.peaches||0}">${peachesHTML(st.peaches||0)}</span>`:''}</button>`; }).join('');
-  el(`<h1>取經地圖</h1>`+(IMG.map?`<div class="mapimg" style="background-image:url(${IMG.map})">${btns}${mapExtras()}</div>`:`<div class="map">${btns}</div>`)+caveButton());
+  el(`<h1>取經地圖</h1>`+(TEST_UNLOCK_ALL?`<div class="testbanner">測試模式：全部關卡已解鎖</div>`:'')+(IMG.map?`<div class="mapimg" style="background-image:url(${IMG.map})">${btns}${mapExtras()}</div>`:`<div class="map">${btns}</div>`)+caveButton());
   setPhase('map'); wireImgFb(); wireCaveButton();
   $$('.station.open').forEach(b=>b.onclick=()=>{ const lv=LEVELS[+b.dataset.i]; pickLevel(lv); say(lv.name); levelMenu(); });
   if(target>=0){ later(()=>say('點一點發亮的'+LEVELS[target].name), 500);
@@ -133,13 +135,13 @@ function levelMenu(){
   const st=levelState(L.id);
   el(`<h1>第 ${L.id} 關｜${L.name}</h1>${monHTML('normal','solo')}${L.intro?`<div class="say" id="intro">${L.intro}</div>`:''}
   <div class="row"><button class="btn blue big" id="learn">📖 教學場</button>
-  ${st.learned?'<button class="btn red big" id="fight">🐒 對戰場</button>':''}</div>
+  ${(st.learned||TEST_UNLOCK_ALL)?'<button class="btn red big" id="fight">🐒 對戰場</button>':''}</div>
   <button class="btn gray" id="back">◀ 地圖</button>`);
   setPhase('menu'); monIdle($('#mon'));
   if(!st.learned) $('#learn').classList.add('nudge');
   later(()=>say([...(L.intro?[L.intro]:[]), st.learned?'想再學一次，還是去打妖怪？':'點一點，我們一起來學注音']), 400); // 開場旁白排在選單台詞前，同一個 say 不互相打斷
   $('#learn').onclick=()=>tutorial(0);
-  if(st.learned) $('#fight').onclick=battleStart;
+  if(st.learned||TEST_UNLOCK_ALL) $('#fight').onclick=battleStart;
   $('#back').onclick=mapScreen;
 }
 
