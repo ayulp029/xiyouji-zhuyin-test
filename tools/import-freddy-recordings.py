@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """把 Freddy 自錄的 wav 轉成遊戲用 mp3（audio/<key>.mp3），並做技術檢查＋ASR 比對。可重跑。
 用法（用 pron-check 的 venv 才有 ASR）：
-  tools/pron-check/.venv/bin/python tools/import-freddy-recordings.py [--src DIR] [--report-dir DIR] [--no-asr] [--no-write]
+  tools/pron-check/.venv/bin/python tools/import-freddy-recordings.py [--src DIR] [--report-dir DIR] [--report NAME] [--title TITLE] [--no-asr] [--no-write]
 只標記、不拒收（真人錄音）。不呼叫 ElevenLabs；原始 wav 不進 repo。"""
 import argparse, json, re, subprocess, sys, statistics
 from pathlib import Path
@@ -113,6 +113,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--src", default="/workspace/recordings/freddy-l2-4-wav")
     ap.add_argument("--report-dir", default="/tmp/xiyouji-level3")
+    ap.add_argument("--report", default="record-l24-check", help="報告檔名（不含副檔名）")
+    ap.add_argument("--title", default="Freddy 自錄第 2–4 關 58 條")
     ap.add_argument("--no-asr", action="store_true")
     ap.add_argument("--no-write", action="store_true")
     a = ap.parse_args()
@@ -143,7 +145,7 @@ def main():
         print(it["id"], it["key"], method, row["flags"])
     if not a.no_asr:
         asr_check(rows)
-    write_report(rows, Path(a.report_dir))
+    write_report(rows, Path(a.report_dir), a.report, a.title)
 
 
 def asr_check(rows):
@@ -170,21 +172,24 @@ def asr_check(rows):
         r["asr"] = {"whisper": w.get("text"), "breeze": b.get("text"),
                     "whisper_score": w.get("score"), "breeze_score": b.get("score"), "verdict": x["verdict"]}
         r["asr_judged"] = meta[r["id"]]
+        if "參參" in r["key"]:
+            blob = (w.get("text") or "") + (b.get("text") or "")
+            r["note"] = "念成「深深」(ㄕㄣ)" if re.search("深|身|神|绅|紳|申", blob) else ("念成「參」(ㄘㄣ)" if re.search("參|参|餐|蠶", blob) else "參／深 不確定")
         if meta[r["id"]] and w and b and w["score"] < 0.4 and b["score"] < 0.4:
             r["flags"].append("疑似別句")
 
 
-def write_report(rows, outdir):
+def write_report(rows, outdir, name="record-l24-check", title="Freddy 自錄第 2–4 關 58 條"):
     outdir.mkdir(parents=True, exist_ok=True)
-    (outdir / "record-l24-check.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1))
-    L = ["# Freddy 自錄第 2–4 關 58 條：技術檢查（自動產生）", "",
+    (outdir / f"{name}.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1))
+    L = [f"# {title}：技術檢查（自動產生）", "",
          "只標記、不拒收。旗標：削波／無聲／被切／疑似別句／太小聲／太大聲。ASR 不可靠的單字／單符號只記逐字稿、不判定（判定欄「—」）。", "",
          "| id | key | 時長 s | 峰值 dBFS | LUFS 前→後 | 轉後峰值 | 旗標 | whisper | breeze | 分數(w/b) |", "|---|---|---|---|---|---|---|---|---|---|"]
     for r in rows:
         t = r["tech"]; a = r.get("asr", {})
         sc = f"{a.get('whisper_score')}/{a.get('breeze_score')}" if r.get("asr_judged") else "—"
         L.append(f"| {r['id']} | {r['key']} | {t['dur']} | {t['peak_db']} | {r['lufs_before']}→{r['lufs_after']} | {r['peak_after_db']} | "
-                 f"{'、'.join(r['flags']) or '無'} | {a.get('whisper') or ''} | {a.get('breeze') or ''} | {sc} |")
+                 f"{'、'.join(r['flags']) or '無'}{('；'+r['note']) if r.get('note') else ''} | {a.get('whisper') or ''} | {a.get('breeze') or ''} | {sc} |")
     L += ["", "## 有旗標的", ""]
     fl = [r for r in rows if r["flags"]]
     for r in fl:
@@ -193,7 +198,7 @@ def write_report(rows, outdir):
     if not fl: L.append("（無）")
     fail = [r for r in rows if not r["converted"]]
     L += ["", f"轉檔：{len(rows)-len(fail)}/{len(rows)} 成功。"]
-    (outdir / "record-l24-check.md").write_text("\n".join(L))
+    (outdir / f"{name}.md").write_text("\n".join(L))
     print("\n".join(L[-(len(fl) + 6):]))
 
 

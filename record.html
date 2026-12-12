@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW" data-version="1.4.35-test"><head><meta charset="utf-8">
+<html lang="zh-Hant-TW" data-version="1.4.36-test"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>錄音頁｜西遊記注音遊戲</title>
 <style>
@@ -71,7 +71,7 @@ a.lnk{font-size:18px}
 <div id="list"></div>
 
 <script>
-const PAGE_V='1.4.35-test';
+const PAGE_V='1.4.36-test';
 const DB_NAME='xiyou-record', STORE='recs';
 let LINES=[], recs={}, db=null;
 let curAudio=null, curBtn=null;
@@ -205,7 +205,7 @@ function refreshItem(id){const it=itemEls[id];if(!it)return;const has=!!recs[id]
 function updateProgress(){const need=needL(),got=need.filter(l=>recs[l.id]).length;
   $('#prog').textContent='還需要錄 '+need.length+' 條，已錄 '+got+' 條';
   const dn=LINES.filter(l=>l.status==='done').length,rr=LINES.filter(l=>l.level<=4&&l.status==='need').map(l=>l.read);
-  $('#sub').textContent='第 2–4 關已完成 '+dn+' 條'+(rr.length?'（'+rr.join('、')+'需要重錄）':'');
+  $('#sub').textContent='已完成 '+dn+' 條並放進遊戲';
   $('#barfill').style.width=(need.length?100*got/need.length:0)+'%';
   const levels=[...new Set(LINES.map(l=>l.level))];
   levels.forEach(lv=>{const ls=LINES.filter(l=>l.level===lv);const ne=ls.filter(l=>l.status==='need');
@@ -242,7 +242,7 @@ function renderItem(l){const root=el('div','item'+(l.status==='done'?' fin':''))
   re.onclick=async()=>{if(recording)await stopRec();await startRec(l,rec,msg)};
   del.onclick=async()=>{if(!recs[l.id])return;if(!confirm('要刪除「'+l.read+'」的錄音嗎？'))return;stopPlay();delete recs[l.id];await dbDel(l.id);refreshItem(l.id);updateProgress();msg.textContent='已刪除。'};
   btns.append(rec,play,re);
-  if(l.status!=='done'){
+  {
     if(l.ai&&l.ai.length){l.ai.forEach(a=>{const game=a.src.indexOf('audio/')===0;const b=el('button','ai',game?(a.label.charAt(0)==='聽'?a.label:'聽'+a.label):'聽原本 AI 版'+(l.ai.length>1?'：'+a.label:''));b.dataset.l=b.textContent;
         b.onclick=async()=>{if(recording)return;playUrl(b,encPath(a.src),false)};btns.appendChild(b)})}
     else btns.appendChild(el('span','noai','沒有 AI 版'))}

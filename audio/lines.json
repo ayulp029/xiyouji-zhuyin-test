@@ -1625,8 +1625,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "流沙河",
@@ -1634,8 +1633,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "點一點發亮的流沙河",
@@ -1643,8 +1641,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "這一關，你和悟空一起搭橋。",
@@ -1652,8 +1649,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "你看，沙沙在做什麼呀？",
@@ -1661,7 +1657,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "note": "v1.4.26：Yui c1，pron-check 兩家 ASR PASS"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "沙沙愛堆沙堡，氣球和西瓜來看。",
@@ -1669,8 +1665,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "你們別弄壞我的沙堡。",
@@ -1678,8 +1673,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "我們來搭橋！",
@@ -1687,8 +1681,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "接上一塊了！",
@@ -1704,7 +1697,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "note": "v1.4.26：Yui c1，pron-check 兩家 ASR PASS"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "快到對岸了！",
@@ -1752,8 +1745,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "西瓜在哪裡？",
@@ -1769,8 +1761,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "西瓜的西",
@@ -1778,8 +1769,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "哪一個是氣球的",
@@ -1787,7 +1777,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "note": "v1.4.26：Yui c1，pron-check 兩家 ASR PASS"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "哪一個是西瓜的",
@@ -1795,8 +1785,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "哪一個是蜘蛛的",
@@ -1804,8 +1793,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "ㄑㄑㄑ，氣球飛呀飛",
@@ -1813,8 +1801,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "ㄒㄒㄒ，西瓜甜又甜",
@@ -1822,8 +1809,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "ㄓㄓㄓ，蜘蛛爬呀爬",
@@ -1831,8 +1817,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "ㄔㄔㄔ，車子跑呀跑",
@@ -1840,8 +1825,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "沙沙",
@@ -1849,8 +1833,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "沙堡",
@@ -1858,8 +1841,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "企鵝",
@@ -1867,8 +1849,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "香蕉",
@@ -1884,8 +1865,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "翅膀",
@@ -1893,8 +1873,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "七",
@@ -1902,8 +1881,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "西",
@@ -1911,8 +1889,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "竹",
@@ -1920,8 +1897,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "茶",
@@ -1929,8 +1905,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "出",
@@ -1938,8 +1913,7 @@
       "used_as": "第5關（見 design/level5-voice-list.md）",
       "kind": "sentence",
       "level": 5,
-      "no_mp3": true,
-      "note": "v1.4.26：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "參參",
@@ -1947,8 +1921,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "你看，參參在做什麼呀？",
@@ -1965,8 +1938,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "嘻嘻，來抓我呀！我是五莊觀的參參！",
@@ -1974,8 +1946,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "這一關，你和悟空一起接果子。",
@@ -1983,8 +1954,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "五莊觀",
@@ -2008,8 +1978,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "草莓在哪裡？",
@@ -2017,7 +1986,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "note": "v1.4.28：Yui c1，pron-check 兩家 ASR PASS"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "獅子的獅",
@@ -2025,8 +1994,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "草莓的草",
@@ -2034,8 +2002,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "哪一個是嘴巴的",
@@ -2043,7 +2010,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "note": "v1.4.28：Yui c1，pron-check 兩家 ASR PASS"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "哪一個是熱狗的",
@@ -2051,8 +2018,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "我們來接果子！",
@@ -2060,8 +2026,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "接住！",
@@ -2069,8 +2034,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "穩穩的，接到了！",
@@ -2086,8 +2050,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "八顆都接到了！",
@@ -2095,8 +2058,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "撿起來，再接一次。",
@@ -2104,8 +2066,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "來抓我呀！",
@@ -2121,8 +2082,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "謝謝你們陪我玩，我想去水簾洞！",
@@ -2130,8 +2090,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "五莊觀過關！",
@@ -2139,8 +2098,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "ㄕㄕㄕ，獅子跑得快",
@@ -2148,8 +2106,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "ㄖㄖㄖ，熱狗香噴噴",
@@ -2157,8 +2114,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "ㄗㄗㄗ，嘴巴張開來",
@@ -2166,8 +2122,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "ㄘㄘㄘ，草莓紅又紅",
@@ -2175,8 +2130,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "躲貓貓",
@@ -2184,8 +2138,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "手套",
@@ -2193,8 +2146,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "肉圓",
@@ -2202,8 +2154,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "棕熊",
@@ -2211,8 +2162,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "刺蝟",
@@ -2220,8 +2170,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "書",
@@ -2229,8 +2178,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "沙",
@@ -2238,8 +2186,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "乳",
@@ -2247,8 +2194,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "擦",
@@ -2256,8 +2202,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "醋",
@@ -2265,8 +2210,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "雜",
@@ -2274,8 +2218,7 @@
       "used_as": "第6關（見 design/level6-voice-list.md）",
       "kind": "sentence",
       "level": 6,
-      "no_mp3": true,
-      "note": "v1.4.28：c1 未達明確 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "這一關，你和悟空一起認出變變。",
@@ -2283,7 +2226,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "note": "v1.4.30：Yui c1，pron-check 兩家 ASR 乾淨 PASS"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "白虎嶺",
@@ -2291,8 +2234,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "點一點發亮的白虎嶺",
@@ -2300,8 +2242,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "你看，變變在做什麼呀？",
@@ -2309,8 +2250,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "變變愛變裝，雨傘和椰子來看。",
@@ -2318,8 +2258,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "變變",
@@ -2327,8 +2266,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "word",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "找一找，雨傘在哪裡？",
@@ -2336,8 +2274,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 PASS，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "椰子在哪裡？",
@@ -2353,8 +2290,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "椰子的椰",
@@ -2362,8 +2298,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "哪一個是鵝的",
@@ -2371,8 +2306,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 PASS，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "哪一個是雨傘的",
@@ -2380,8 +2314,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "嘻嘻，你認得出我嗎？我是白虎嶺的變變！",
@@ -2389,8 +2322,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "我能認出你！",
@@ -2406,8 +2338,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "再一件！",
@@ -2423,8 +2354,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "哎呀，被看穿了！",
@@ -2432,7 +2362,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "note": "v1.4.30：Yui c1，pron-check 兩家 ASR 乾淨 PASS"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "嘻，你認不出來！",
@@ -2440,8 +2370,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "哇，好多個悟空！我被看穿了啦！好啦，我不騙人了。",
@@ -2449,8 +2378,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 PASS，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "謝謝你們陪我玩，我想去水簾洞玩變裝！",
@@ -2458,8 +2386,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 PASS，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "白虎嶺過關！",
@@ -2467,8 +2394,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "ㄙㄙㄙ，小傘轉圈圈",
@@ -2476,8 +2402,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "ㄩㄩㄩ，小魚游游游",
@@ -2485,8 +2410,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "ㄜㄜㄜ，白鵝游過來",
@@ -2494,8 +2418,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "ㄝㄝㄝ，椰子圓又圓",
@@ -2503,8 +2426,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "sentence",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "絲瓜",
@@ -2512,8 +2434,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "word",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 FAIL，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "魚",
@@ -2521,8 +2442,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "word",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 FAIL，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "蛾",
@@ -2530,8 +2450,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "word",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 FAIL，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "葉子",
@@ -2539,8 +2458,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "word",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "蘇",
@@ -2548,8 +2466,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "word",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "撒",
@@ -2557,8 +2474,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "word",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 FAIL，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "哥",
@@ -2566,8 +2482,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "word",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 FAIL，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "河",
@@ -2575,8 +2490,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "word",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "女",
@@ -2584,8 +2498,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "word",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 FAIL，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "樂",
@@ -2593,8 +2506,7 @@
       "used_as": "第7關（見 design/level7-voice-list.md）",
       "kind": "word",
       "level": 7,
-      "no_mp3": true,
-      "note": "v1.4.30：c1 判 SUSPECT，未達雙 ASR 乾淨 PASS，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.36：Freddy 本人錄音"
     },
     {
       "key": "你看，火火在做什麼呀？",
@@ -2603,6 +2515,270 @@
       "kind": "sentence",
       "level": 8,
       "note": "v1.4.35：AI 音檔（兩家語音辨識乾淨 PASS，篩選 OK）"
+    },
+    {
+      "key": "這一關，你和悟空一起熄火花。",
+      "tts_text": "這一關，你和悟空一起熄火花。",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "號山",
+      "tts_text": "號山",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "點一點發亮的號山",
+      "tts_text": "點一點發亮的號山",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "火火愛玩小火花，杯子和桃子來看。",
+      "tts_text": "火火愛玩小火花，杯子和桃子來看。",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "火火",
+      "tts_text": "火火",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "找一找，杯子在哪裡？",
+      "tts_text": "找一找，杯子在哪裡？",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "桃子在哪裡？",
+      "tts_text": "桃子在哪裡？",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "杯子的杯",
+      "tts_text": "杯子的杯",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "桃子的桃",
+      "tts_text": "桃子的桃",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "哪一個是愛心的",
+      "tts_text": "哪一個是愛心的",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "哪一個是桃子的",
+      "tts_text": "哪一個是桃子的",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "看我的小火花！",
+      "tts_text": "看我的小火花！",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "嘩，好亮！可是我要看路。",
+      "tts_text": "嘩，好亮！可是我要看路。",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "再潑一次。",
+      "tts_text": "再潑一次。",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "再潑一桶！",
+      "tts_text": "再潑一桶！",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "路變亮了！",
+      "tts_text": "路變亮了！",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "快熄完了！",
+      "tts_text": "快熄完了！",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "火花都熄了！",
+      "tts_text": "火花都熄了！",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "哇，好多個悟空！好啦，我不玩火花了。",
+      "tts_text": "哇，好多個悟空！好啦，我不玩火花了。",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "我搬去水簾洞，在洞口玩小燈！",
+      "tts_text": "我搬去水簾洞，在洞口玩小燈！",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "號山過關！",
+      "tts_text": "號山過關！",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "ㄞㄞㄞ，愛心紅通通",
+      "tts_text": "ㄞㄞㄞ，愛心紅通通",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "ㄟㄟㄟ，杯子裝水水",
+      "tts_text": "ㄟㄟㄟ，杯子裝水水",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "ㄠㄠㄠ，桃子圓又圓",
+      "tts_text": "ㄠㄠㄠ，桃子圓又圓",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "ㄡㄡㄡ，玩偶抱抱你",
+      "tts_text": "ㄡㄡㄡ，玩偶抱抱你",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "海",
+      "tts_text": "海",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "黑",
+      "tts_text": "黑",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "豆子",
+      "tts_text": "豆子",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "貓",
+      "tts_text": "貓",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "豆",
+      "tts_text": "豆",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "來",
+      "tts_text": "來",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "杯",
+      "tts_text": "杯",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
+    },
+    {
+      "key": "桃",
+      "tts_text": "桃",
+      "used_as": "第8關",
+      "kind": "sentence",
+      "level": 8,
+      "note": "v1.4.36：Freddy 本人錄音"
     }
   ]
 }

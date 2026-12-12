@@ -13,24 +13,8 @@
   "target": "audio/噢.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c2",
-    "src": "review/r46.mp3"
-   },
-   {
-    "label": "候選 c3",
-    "src": "review/r47.mp3"
-   },
-   {
-    "label": "候選 c4",
-    "src": "review/r88.mp3"
-   },
-   {
-    "label": "候選 c5",
-    "src": "review/r89.mp3"
-   },
-   {
-    "label": "候選 c6",
-    "src": "review/r90.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/噢.mp3"
    }
   ],
   "reviewCodes": [
@@ -58,7 +42,7 @@
   "target": "audio/阿姨.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/阿姨.mp3"
    }
   ],
@@ -83,7 +67,7 @@
   "target": "audio/哎呀，你爬好快！.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/哎呀，你爬好快！.mp3"
    }
   ],
@@ -108,7 +92,7 @@
   "target": "audio/我看到符咒了！.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/我看到符咒了！.mp3"
    }
   ],
@@ -133,28 +117,8 @@
   "target": "audio/ㄌㄌㄌ，老虎吼吼吼.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r07.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2",
-    "src": "review/r08.mp3"
-   },
-   {
-    "label": "候選 c3",
-    "src": "review/r09.mp3"
-   },
-   {
-    "label": "候選 c4",
-    "src": "review/r54.mp3"
-   },
-   {
-    "label": "候選 c5",
-    "src": "review/r55.mp3"
-   },
-   {
-    "label": "候選 c6",
-    "src": "review/r56.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄌㄌㄌ，老虎吼吼吼.mp3"
    }
   ],
   "reviewCodes": [
@@ -183,32 +147,8 @@
   "target": "audio/到小島了！.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r10.mp3"
-   },
-   {
-    "label": "候選 c2",
-    "src": "review/r11.mp3"
-   },
-   {
-    "label": "候選 c3",
-    "src": "review/r12.mp3"
-   },
-   {
-    "label": "候選 c4",
-    "src": "review/r57.mp3"
-   },
-   {
-    "label": "候選 c5",
-    "src": "review/r58.mp3"
-   },
-   {
-    "label": "候選 c6",
-    "src": "review/r59.mp3"
-   },
-   {
-    "label": "候選 c7",
-    "src": "review/r60.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/到小島了！.mp3"
    }
   ],
   "reviewCodes": [
@@ -238,28 +178,8 @@
   "target": "audio/快到小島了！.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r13.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2",
-    "src": "review/r14.mp3"
-   },
-   {
-    "label": "候選 c3",
-    "src": "review/r15.mp3"
-   },
-   {
-    "label": "候選 c4",
-    "src": "review/r61.mp3"
-   },
-   {
-    "label": "候選 c5",
-    "src": "review/r62.mp3"
-   },
-   {
-    "label": "候選 c6",
-    "src": "review/r63.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/快到小島了！.mp3"
    }
   ],
   "reviewCodes": [
@@ -288,28 +208,8 @@
   "target": "audio/踩荷葉，跳過去！.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r16.mp3"
-   },
-   {
-    "label": "候選 c2",
-    "src": "review/r17.mp3"
-   },
-   {
-    "label": "★最佳 候選 c3",
-    "src": "review/r18.mp3"
-   },
-   {
-    "label": "候選 c4",
-    "src": "review/r64.mp3"
-   },
-   {
-    "label": "候選 c5",
-    "src": "review/r65.mp3"
-   },
-   {
-    "label": "候選 c6",
-    "src": "review/r66.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/踩荷葉，跳過去！.mp3"
    }
   ],
   "reviewCodes": [
@@ -338,28 +238,8 @@
   "target": "audio/嘻嘻，我是鷹愁澗的水水！想過河？先陪我玩注音遊戲！.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r19.mp3"
-   },
-   {
-    "label": "候選 c2",
-    "src": "review/r20.mp3"
-   },
-   {
-    "label": "候選 c3",
-    "src": "review/r21.mp3"
-   },
-   {
-    "label": "候選 c4",
-    "src": "review/r67.mp3"
-   },
-   {
-    "label": "候選 c5",
-    "src": "review/r68.mp3"
-   },
-   {
-    "label": "候選 c6",
-    "src": "review/r69.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/嘻嘻，我是鷹愁澗的水水！想過河？先陪我玩注音遊戲！.mp3"
    }
   ],
   "reviewCodes": [
@@ -388,28 +268,8 @@
   "target": "audio/嘻，我的水花好玩吧！.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r22.mp3"
-   },
-   {
-    "label": "候選 c2",
-    "src": "review/r23.mp3"
-   },
-   {
-    "label": "候選 c3",
-    "src": "review/r24.mp3"
-   },
-   {
-    "label": "候選 c4",
-    "src": "review/r70.mp3"
-   },
-   {
-    "label": "候選 c5",
-    "src": "review/r71.mp3"
-   },
-   {
-    "label": "★最佳 候選 c6",
-    "src": "review/r72.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/嘻，我的水花好玩吧！.mp3"
    }
   ],
   "reviewCodes": [
@@ -438,20 +298,8 @@
   "target": "audio/大.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r25.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2",
-    "src": "review/r26.mp3"
-   },
-   {
-    "label": "候選 c3",
-    "src": "review/r27.mp3"
-   },
-   {
-    "label": "候選 c5",
-    "src": "review/r73.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/大.mp3"
    }
   ],
   "reviewCodes": [
@@ -478,28 +326,8 @@
   "target": "audio/兔.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r28.mp3"
-   },
-   {
-    "label": "候選 c2",
-    "src": "review/r29.mp3"
-   },
-   {
-    "label": "候選 c3",
-    "src": "review/r30.mp3"
-   },
-   {
-    "label": "候選 c4",
-    "src": "review/r74.mp3"
-   },
-   {
-    "label": "候選 c5",
-    "src": "review/r75.mp3"
-   },
-   {
-    "label": "候選 c6",
-    "src": "review/r76.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/兔.mp3"
    }
   ],
   "reviewCodes": [
@@ -528,28 +356,8 @@
   "target": "audio/梨.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r31.mp3"
-   },
-   {
-    "label": "候選 c2",
-    "src": "review/r32.mp3"
-   },
-   {
-    "label": "★最佳 候選 c3",
-    "src": "review/r33.mp3"
-   },
-   {
-    "label": "候選 c4",
-    "src": "review/r77.mp3"
-   },
-   {
-    "label": "候選 c5",
-    "src": "review/r78.mp3"
-   },
-   {
-    "label": "候選 c6",
-    "src": "review/r79.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/梨.mp3"
    }
   ],
   "reviewCodes": [
@@ -578,28 +386,8 @@
   "target": "audio/拿.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r34.mp3"
-   },
-   {
-    "label": "候選 c2",
-    "src": "review/r35.mp3"
-   },
-   {
-    "label": "候選 c3",
-    "src": "review/r36.mp3"
-   },
-   {
-    "label": "候選 c4",
-    "src": "review/r80.mp3"
-   },
-   {
-    "label": "候選 c5",
-    "src": "review/r81.mp3"
-   },
-   {
-    "label": "候選 c6",
-    "src": "review/r82.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/拿.mp3"
    }
   ],
   "reviewCodes": [
@@ -628,28 +416,8 @@
   "target": "audio/泥.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r37.mp3"
-   },
-   {
-    "label": "候選 c2",
-    "src": "review/r38.mp3"
-   },
-   {
-    "label": "候選 c3",
-    "src": "review/r39.mp3"
-   },
-   {
-    "label": "候選 c4",
-    "src": "review/r83.mp3"
-   },
-   {
-    "label": "★最佳 候選 c5",
-    "src": "review/r84.mp3"
-   },
-   {
-    "label": "候選 c6",
-    "src": "review/r85.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/泥.mp3"
    }
   ],
   "reviewCodes": [
@@ -678,7 +446,7 @@
   "target": "audio/鷹愁澗過關！.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/鷹愁澗過關！.mp3"
    }
   ],
@@ -703,7 +471,7 @@
   "target": "audio/哇，好多個悟空！水花都停了！好啦好啦，我認輸了！.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/哇，好多個悟空！水花都停了！好啦好啦，我認輸了！.mp3"
    }
   ],
@@ -728,7 +496,7 @@
   "target": "audio/找一找，大象在哪裡？.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/找一找，大象在哪裡？.mp3"
    }
   ],
@@ -753,7 +521,7 @@
   "target": "audio/ㄉㄉㄉ，大象鼻子長.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/ㄉㄉㄉ，大象鼻子長.mp3"
    }
   ],
@@ -778,7 +546,7 @@
   "target": "audio/ㄋㄋㄋ，牛奶白又白.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/ㄋㄋㄋ，牛奶白又白.mp3"
    }
   ],
@@ -803,12 +571,8 @@
   "target": "audio/ㄍㄍㄍ，狗狗汪汪汪.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r91.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2",
-    "src": "review/r111.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄍㄍㄍ，狗狗汪汪汪.mp3"
    }
   ],
   "reviewCodes": [
@@ -833,12 +597,8 @@
   "target": "audio/ㄎㄎㄎ，恐龍大聲吼.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r92.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2",
-    "src": "review/r112.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄎㄎㄎ，恐龍大聲吼.mp3"
    }
   ],
   "reviewCodes": [
@@ -863,12 +623,8 @@
   "target": "audio/ㄐㄐㄐ，雞蛋圓又圓.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r93.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2",
-    "src": "review/r113.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄐㄐㄐ，雞蛋圓又圓.mp3"
    }
   ],
   "reviewCodes": [
@@ -893,12 +649,8 @@
   "target": "audio/別跑！.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r94.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2",
-    "src": "review/r114.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/別跑！.mp3"
    }
   ],
   "reviewCodes": [
@@ -923,12 +675,8 @@
   "target": "audio/別跑，我們玩注音！.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r95.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2",
-    "src": "review/r115.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/別跑，我們玩注音！.mp3"
    }
   ],
   "reviewCodes": [
@@ -953,12 +701,8 @@
   "target": "audio/呼.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r96.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2",
-    "src": "review/r116.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/呼.mp3"
    }
   ],
   "reviewCodes": [
@@ -983,12 +727,8 @@
   "target": "audio/呼嚕嚕.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r98.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2",
-    "src": "review/r117.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/呼嚕嚕.mp3"
    }
   ],
   "reviewCodes": [
@@ -1013,12 +753,8 @@
   "target": "audio/呼嚕嚕的呼.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r99.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2",
-    "src": "review/r118.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/呼嚕嚕的呼.mp3"
    }
   ],
   "reviewCodes": [
@@ -1043,16 +779,8 @@
   "target": "audio/哈.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r100.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2（已裁切）",
-    "src": "review/r119.mp3"
-   },
-   {
-    "label": "候選 c2 完整語境版（未裁切）",
-    "src": "review/r120.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/哈.mp3"
    }
   ],
   "reviewCodes": [
@@ -1078,16 +806,8 @@
   "target": "audio/哭.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r102.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2（已裁切）",
-    "src": "review/r121.mp3"
-   },
-   {
-    "label": "候選 c2 完整語境版（未裁切）",
-    "src": "review/r122.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/哭.mp3"
    }
   ],
   "reviewCodes": [
@@ -1113,12 +833,8 @@
   "target": "audio/我是八戒，包子要給我喔。.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r103.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2",
-    "src": "review/r123.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/我是八戒，包子要給我喔。.mp3"
    }
   ],
   "reviewCodes": [
@@ -1143,16 +859,8 @@
   "target": "audio/橘子.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r105.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2（已裁切）",
-    "src": "review/r124.mp3"
-   },
-   {
-    "label": "候選 c2 完整語境版（未裁切）",
-    "src": "review/r125.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/橘子.mp3"
    }
   ],
   "reviewCodes": [
@@ -1178,16 +886,8 @@
   "target": "audio/菜園.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r106.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2（已裁切）",
-    "src": "review/r126.mp3"
-   },
-   {
-    "label": "候選 c2 完整語境版（未裁切）",
-    "src": "review/r127.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/菜園.mp3"
    }
   ],
   "reviewCodes": [
@@ -1213,16 +913,8 @@
   "target": "audio/雞.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r107.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2（已裁切）",
-    "src": "review/r128.mp3"
-   },
-   {
-    "label": "候選 c2 完整語境版（未裁切）",
-    "src": "review/r129.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/雞.mp3"
    }
   ],
   "reviewCodes": [
@@ -1248,12 +940,8 @@
   "target": "audio/高老莊.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r108.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2",
-    "src": "review/r130.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/高老莊.mp3"
    }
   ],
   "reviewCodes": [
@@ -1278,16 +966,8 @@
   "target": "audio/鴿子.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r109.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2（已裁切）",
-    "src": "review/r131.mp3"
-   },
-   {
-    "label": "候選 c2 完整語境版（未裁切）",
-    "src": "review/r132.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/鴿子.mp3"
    }
   ],
   "reviewCodes": [
@@ -1313,16 +993,8 @@
   "target": "audio/鼓.mp3",
   "ai": [
    {
-    "label": "候選 c1",
-    "src": "review/r110.mp3"
-   },
-   {
-    "label": "★最佳 候選 c2（已裁切）",
-    "src": "review/r133.mp3"
-   },
-   {
-    "label": "候選 c2 完整語境版（未裁切）",
-    "src": "review/r134.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/鼓.mp3"
    }
   ],
   "reviewCodes": [
@@ -1348,7 +1020,7 @@
   "target": "audio/ㄏㄏㄏ，蝴蝶飛呀飛.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/ㄏㄏㄏ，蝴蝶飛呀飛.mp3"
    }
   ],
@@ -1371,7 +1043,7 @@
   "target": "audio/你看，呼嚕嚕在做什麼呀？.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/你看，呼嚕嚕在做什麼呀？.mp3"
    }
   ],
@@ -1394,7 +1066,7 @@
   "target": "audio/卡.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/卡.mp3"
    }
   ],
@@ -1417,7 +1089,7 @@
   "target": "audio/呼嚕嚕在哪裡？.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/呼嚕嚕在哪裡？.mp3"
    }
   ],
@@ -1440,7 +1112,7 @@
   "target": "audio/呼嚕嚕愛睡覺，狗狗叫他快來看。.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/呼嚕嚕愛睡覺，狗狗叫他快來看。.mp3"
    }
   ],
@@ -1463,7 +1135,7 @@
   "target": "audio/呼嚕嚕跑不動了！好啦，有包子我就去。.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/呼嚕嚕跑不動了！好啦，有包子我就去。.mp3"
    }
   ],
@@ -1486,7 +1158,7 @@
   "target": "audio/呼嚕嚕，等一下！.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/呼嚕嚕，等一下！.mp3"
    }
   ],
@@ -1509,7 +1181,7 @@
   "target": "audio/哪一個是狗狗的.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/哪一個是狗狗的.mp3"
    }
   ],
@@ -1532,7 +1204,7 @@
   "target": "audio/差一點點！再聽一次，你可以的～.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/差一點點！再聽一次，你可以的～.mp3"
    }
   ],
@@ -1555,7 +1227,7 @@
   "target": "audio/快追上了！.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/快追上了！.mp3"
    }
   ],
@@ -1578,7 +1250,7 @@
   "target": "audio/我看到他的尾巴了！.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/我看到他的尾巴了！.mp3"
    }
   ],
@@ -1601,7 +1273,7 @@
   "target": "audio/火車.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/火車.mp3"
    }
   ],
@@ -1624,7 +1296,7 @@
   "target": "audio/狗狗的狗.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/狗狗的狗.mp3"
    }
   ],
@@ -1647,7 +1319,7 @@
   "target": "audio/褲子.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/褲子.mp3"
    }
   ],
@@ -1695,7 +1367,7 @@
   "target": "audio/這一關，你和悟空一起追呼嚕嚕。.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/這一關，你和悟空一起追呼嚕嚕。.mp3"
    }
   ],
@@ -1718,7 +1390,7 @@
   "target": "audio/高老莊過關！.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/高老莊過關！.mp3"
    }
   ],
@@ -1741,7 +1413,7 @@
   "target": "audio/點一點發亮的高老莊.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/點一點發亮的高老莊.mp3"
    }
   ],
@@ -1764,7 +1436,7 @@
   "target": "audio/呼——別吵我睡覺！.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/呼——別吵我睡覺！.mp3"
    }
   ],
@@ -1787,7 +1459,7 @@
   "target": "audio/哪一個是蝴蝶的.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/哪一個是蝴蝶的.mp3"
    }
   ],
@@ -1810,7 +1482,7 @@
   "target": "audio/找一找，狗狗在哪裡？.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/找一找，狗狗在哪裡？.mp3"
    }
   ],
@@ -1829,12 +1501,12 @@
   "big": false,
   "where": "第 5 關 流沙河：沙悟淨",
   "hint": "「挑」念第一聲 ㄊㄧㄠ。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/師父，我來幫忙挑東西。.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r135.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/師父，我來幫忙挑東西。.mp3"
    }
   ],
   "reviewCodes": [
@@ -1842,9 +1514,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「挑」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r136",
@@ -1856,12 +1526,12 @@
   "big": true,
   "where": "第 5 關 流沙河：地圖站名",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/流沙河.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r136.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/流沙河.mp3"
    }
   ],
   "reviewCodes": [
@@ -1869,9 +1539,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「流」聽成不同聲調；語音辨識把「流河」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r137",
@@ -1883,12 +1551,12 @@
   "big": false,
   "where": "第 5 關 流沙河：地圖提示",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/點一點發亮的流沙河.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r137.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/點一點發亮的流沙河.mp3"
    }
   ],
   "reviewCodes": [
@@ -1896,9 +1564,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「亮」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r138",
@@ -1910,12 +1576,12 @@
   "big": false,
   "where": "第 5 關 流沙河：選單開場旁白",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/這一關，你和悟空一起搭橋。.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r138.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/這一關，你和悟空一起搭橋。.mp3"
    }
   ],
   "reviewCodes": [
@@ -1923,9 +1589,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「搭」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r139",
@@ -1937,12 +1601,12 @@
   "big": false,
   "where": "第 5 關 流沙河：句子",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/沙沙愛堆沙堡，氣球和西瓜來看。.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r139.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/沙沙愛堆沙堡，氣球和西瓜來看。.mp3"
    }
   ],
   "reviewCodes": [
@@ -1950,9 +1614,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「堆堡氣」聽成不同聲調；語音辨識把「堆堡」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r140",
@@ -1964,12 +1626,12 @@
   "big": false,
   "where": "第 5 關 流沙河：沙沙開場",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/你們別弄壞我的沙堡。.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r140.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/你們別弄壞我的沙堡。.mp3"
    }
   ],
   "reviewCodes": [
@@ -1977,9 +1639,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「堡」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r141",
@@ -1991,12 +1651,12 @@
   "big": false,
   "where": "第 5 關 流沙河：悟空開場",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/我們來搭橋！.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r141.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/我們來搭橋！.mp3"
    }
   ],
   "reviewCodes": [
@@ -2004,9 +1664,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「搭」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r142",
@@ -2018,12 +1676,12 @@
   "big": false,
   "where": "第 5 關 流沙河：教學找字",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/找一找，氣球在哪裡？.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r142.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/找一找，氣球在哪裡？.mp3"
    }
   ],
   "reviewCodes": [
@@ -2031,9 +1689,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「找」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r143",
@@ -2045,12 +1701,12 @@
   "big": false,
   "where": "第 5 關 流沙河：教學找字",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/氣球的氣.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r143.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/氣球的氣.mp3"
    }
   ],
   "reviewCodes": [
@@ -2058,9 +1714,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「氣」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r144",
@@ -2072,12 +1726,12 @@
   "big": false,
   "where": "第 5 關 流沙河：教學找字",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/西瓜的西.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r144.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/西瓜的西.mp3"
    }
   ],
   "reviewCodes": [
@@ -2085,9 +1739,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「西」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r145",
@@ -2099,12 +1751,12 @@
   "big": false,
   "where": "第 5 關 流沙河：教學找字",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/哪一個是西瓜的.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r145.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/哪一個是西瓜的.mp3"
    }
   ],
   "reviewCodes": [
@@ -2112,9 +1764,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「一個是西瓜」；只有 1／5 個字能量到聲調，其餘切分不確定",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r146",
@@ -2126,12 +1776,12 @@
   "big": false,
   "where": "第 5 關 流沙河：比一比",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/哪一個是蜘蛛的.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r146.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/哪一個是蜘蛛的.mp3"
    }
   ],
   "reviewCodes": [
@@ -2139,9 +1789,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「蛛」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r147",
@@ -2153,12 +1801,12 @@
   "big": false,
   "where": "第 5 關 流沙河：兒歌",
   "hint": "開頭的「ㄑ」請念三次，停一下，再念後面的句子。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/ㄑㄑㄑ，氣球飛呀飛.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r147.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄑㄑㄑ，氣球飛呀飛.mp3"
    }
   ],
   "reviewCodes": [
@@ -2166,9 +1814,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「氣」聽成不同聲調；語音辨識把「氣飛」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r148",
@@ -2180,12 +1826,12 @@
   "big": false,
   "where": "第 5 關 流沙河：兒歌",
   "hint": "開頭的「ㄒ」請念三次，停一下，再念後面的句子。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/ㄒㄒㄒ，西瓜甜又甜.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r148.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄒㄒㄒ，西瓜甜又甜.mp3"
    }
   ],
   "reviewCodes": [
@@ -2193,9 +1839,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「又」聽成不同聲調；語音辨識把「瓜甜又」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r149",
@@ -2207,12 +1851,12 @@
   "big": false,
   "where": "第 5 關 流沙河：兒歌",
   "hint": "開頭的「ㄓ」請念三次，停一下，再念後面的句子。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/ㄓㄓㄓ，蜘蛛爬呀爬.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r149.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄓㄓㄓ，蜘蛛爬呀爬.mp3"
    }
   ],
   "reviewCodes": [
@@ -2220,9 +1864,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「蛛爬爬」聽成不同聲調；語音辨識把「爬爬」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r150",
@@ -2234,12 +1876,12 @@
   "big": false,
   "where": "第 5 關 流沙河：兒歌",
   "hint": "開頭的「ㄔ」請念三次，停一下，再念後面的句子。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/ㄔㄔㄔ，車子跑呀跑.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r150.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄔㄔㄔ，車子跑呀跑.mp3"
    }
   ],
   "reviewCodes": [
@@ -2247,9 +1889,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「跑跑」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r151",
@@ -2261,12 +1901,12 @@
   "big": true,
   "where": "第 5 關 流沙河：句內詞",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/沙沙.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r151.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/沙沙.mp3"
    }
   ],
   "reviewCodes": [
@@ -2274,9 +1914,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「沙沙」聽成不同聲調；只有 1／2 個字能量到聲調，其餘切分不確定",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r152",
@@ -2288,16 +1926,12 @@
   "big": true,
   "where": "第 5 關 流沙河：句內詞",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/沙堡.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r152.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r153.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/沙堡.mp3"
    }
   ],
   "reviewCodes": [
@@ -2306,9 +1940,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "BAD",
-  "reason": "開頭像被切掉了",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r154",
@@ -2320,16 +1952,12 @@
   "big": true,
   "where": "第 5 關 流沙河：例詞",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/企鵝.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r154.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r155.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/企鵝.mp3"
    }
   ],
   "reviewCodes": [
@@ -2338,9 +1966,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "音檔幾乎沒有聲音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r156",
@@ -2352,16 +1978,12 @@
   "big": true,
   "where": "第 5 關 流沙河：例詞",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/竹子.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r156.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r157.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/竹子.mp3"
    }
   ],
   "reviewCodes": [
@@ -2370,9 +1992,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「竹」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r158",
@@ -2384,16 +2004,12 @@
   "big": true,
   "where": "第 5 關 流沙河：例詞",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/翅膀.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r158.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r159.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/翅膀.mp3"
    }
   ],
   "reviewCodes": [
@@ -2402,9 +2018,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "兩個語音辨識都聽不懂這句，可能念錯",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r160",
@@ -2416,16 +2030,12 @@
   "big": true,
   "where": "第 5 關 流沙河：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/七.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r160.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r161.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/七.mp3"
    }
   ],
   "reviewCodes": [
@@ -2434,9 +2044,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "音檔幾乎沒有聲音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r162",
@@ -2448,16 +2056,12 @@
   "big": true,
   "where": "第 5 關 流沙河：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/西.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r162.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r163.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/西.mp3"
    }
   ],
   "reviewCodes": [
@@ -2466,9 +2070,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「西」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r164",
@@ -2480,16 +2082,12 @@
   "big": true,
   "where": "第 5 關 流沙河：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/竹.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r164.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r165.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/竹.mp3"
    }
   ],
   "reviewCodes": [
@@ -2498,9 +2096,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「竹」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r166",
@@ -2512,16 +2108,12 @@
   "big": true,
   "where": "第 5 關 流沙河：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/茶.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r166.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r167.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/茶.mp3"
    }
   ],
   "reviewCodes": [
@@ -2530,9 +2122,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「茶」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r168",
@@ -2544,16 +2134,12 @@
   "big": true,
   "where": "第 5 關 流沙河：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/出.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r168.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r169.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/出.mp3"
    }
   ],
   "reviewCodes": [
@@ -2562,9 +2148,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「出」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "W22",
@@ -2576,20 +2160,18 @@
   "big": false,
   "where": "第 5 關 流沙河：看圖說話",
   "hint": "",
-  "state": "已在遊戲裡（建議再聽）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/你看，沙沙在做什麼呀？.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/你看，沙沙在做什麼呀？.mp3"
    }
   ],
   "reviewCodes": [],
   "source": "wired",
   "reviewStatus": "PASS",
-  "verdict": "SUSPECT",
-  "reason": "聲調有疑慮：「看」的音高走向像第二聲（上升），應該是第四聲（下降）",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "W23",
@@ -2626,20 +2208,18 @@
   "big": true,
   "where": "第 5 關 流沙河：搭橋第 2／4／6／8 塊",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "已在遊戲裡（建議再聽）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/走過去！.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/走過去！.mp3"
    }
   ],
   "reviewCodes": [],
   "source": "wired",
   "reviewStatus": "PASS",
-  "verdict": "SUSPECT",
-  "reason": "聲調有疑慮：「去」的音高走向像第二聲（上升），應該是第四聲（下降）",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "W25",
@@ -2801,20 +2381,18 @@
   "big": false,
   "where": "第 5 關 流沙河：教學找字",
   "hint": "",
-  "state": "已在遊戲裡（建議再聽）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/哪一個是氣球的.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/哪一個是氣球的.mp3"
    }
   ],
   "reviewCodes": [],
   "source": "wired",
   "reviewStatus": "PASS",
-  "verdict": "SUSPECT",
-  "reason": "只有 2／5 個字能量到聲調，其餘切分不確定",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "W32",
@@ -2851,12 +2429,12 @@
   "big": true,
   "where": "第 6 關 五莊觀：單詞",
   "hint": "名字「參參」念「深深」（ㄕㄣ ㄕㄣ）。 只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/參參.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r170.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/參參.mp3"
    }
   ],
   "reviewCodes": [
@@ -2864,9 +2442,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「深深」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r171",
@@ -2892,7 +2468,7 @@
   "source": "unfiled",
   "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）",
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「深」聽成不同聲調",
+  "reason": "還沒錄",
   "status": "need"
  },
  {
@@ -2905,12 +2481,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：教學 1–2",
   "hint": "名字「參參」念「深深」（ㄕㄣ ㄕㄣ）。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/參參愛玩躲貓貓，獅子和草莓來看。.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r172.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/參參愛玩躲貓貓，獅子和草莓來看。.mp3"
    }
   ],
   "reviewCodes": [
@@ -2918,9 +2494,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「躲貓貓」聽成不同聲調；語音辨識把「躲貓貓獅草莓」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r173",
@@ -2932,12 +2506,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：對戰開場（參參）",
   "hint": "名字「參參」念「深深」（ㄕㄣ ㄕㄣ）。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/嘻嘻，來抓我呀！我是五莊觀的參參！.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r173.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/嘻嘻，來抓我呀！我是五莊觀的參參！.mp3"
    }
   ],
   "reviewCodes": [
@@ -2945,9 +2519,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「五」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r174",
@@ -2959,12 +2531,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：選單開場旁白",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/這一關，你和悟空一起接果子。.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r174.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/這一關，你和悟空一起接果子。.mp3"
    }
   ],
   "reviewCodes": [
@@ -2972,9 +2544,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「接」聽成不同聲調；語音辨識把「果」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r175",
@@ -2986,12 +2556,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：教學 3",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/找一找，獅子在哪裡？.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r175.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/找一找，獅子在哪裡？.mp3"
    }
   ],
   "reviewCodes": [
@@ -2999,9 +2569,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「獅」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r176",
@@ -3013,12 +2581,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：教學 3",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/獅子的獅.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r176.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/獅子的獅.mp3"
    }
   ],
   "reviewCodes": [
@@ -3026,9 +2594,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "BAD",
-  "reason": "開頭像被切掉了",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r177",
@@ -3040,12 +2606,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：教學 3",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/草莓的草.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r177.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/草莓的草.mp3"
    }
   ],
   "reviewCodes": [
@@ -3053,9 +2619,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「草莓」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r178",
@@ -3067,12 +2631,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：比一比、T5",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/哪一個是熱狗的.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r178.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/哪一個是熱狗的.mp3"
    }
   ],
   "reviewCodes": [
@@ -3080,9 +2644,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「熱」聽成不同聲調；聲調有疑慮：「狗」的音高走向像第二聲（上升），應該是第三聲（低）",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r179",
@@ -3094,12 +2656,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：對戰開場（悟空）",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/我們來接果子！.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r179.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/我們來接果子！.mp3"
    }
   ],
   "reviewCodes": [
@@ -3107,9 +2669,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「果」；語音辨識把「果」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r180",
@@ -3121,12 +2681,12 @@
   "big": true,
   "where": "第 6 關 五莊觀：接果第 2、4、6、8 顆",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/接住！.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r180.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/接住！.mp3"
    }
   ],
   "reviewCodes": [
@@ -3134,9 +2694,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「住」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r181",
@@ -3148,12 +2706,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：接果第 2、4、6、8 顆",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/籃子快滿了！.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r181.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/籃子快滿了！.mp3"
    }
   ],
   "reviewCodes": [
@@ -3161,9 +2719,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「籃滿」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r182",
@@ -3175,12 +2731,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：接果第 2、4、6、8 顆",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/八顆都接到了！.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r182.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/八顆都接到了！.mp3"
    }
   ],
   "reviewCodes": [
@@ -3188,9 +2744,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「八顆」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r183",
@@ -3202,12 +2756,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：答錯（悟空）",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/撿起來，再接一次。.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r183.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/撿起來，再接一次。.mp3"
    }
   ],
   "reviewCodes": [
@@ -3215,9 +2769,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「接」；語音辨識把「撿接」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r184",
@@ -3229,12 +2781,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：認輸",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/哇，好多個悟空！果子都停住了！好吧，請你們吃。.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r184.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/哇，好多個悟空！果子都停住了！好吧，請你們吃。.mp3"
    }
   ],
   "reviewCodes": [
@@ -3242,9 +2794,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「好多個」；Breeze 語音辨識聽不出「哇」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r185",
@@ -3256,12 +2806,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：結局",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/謝謝你們陪我玩，我想去水簾洞！.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r185.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/謝謝你們陪我玩，我想去水簾洞！.mp3"
    }
   ],
   "reviewCodes": [
@@ -3269,9 +2819,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「水」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r186",
@@ -3283,12 +2831,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：結局",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/五莊觀過關！.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r186.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/五莊觀過關！.mp3"
    }
   ],
   "reviewCodes": [
@@ -3296,9 +2844,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「莊」；Breeze 語音辨識聽不出「五」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r187",
@@ -3310,12 +2856,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：兒歌",
   "hint": "開頭的「ㄕ」請念三次，停一下，再念後面的句子。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/ㄕㄕㄕ，獅子跑得快.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r187.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄕㄕㄕ，獅子跑得快.mp3"
    }
   ],
   "reviewCodes": [
@@ -3323,9 +2869,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「跑」聽成不同聲調；Breeze 語音辨識聽不出「子」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r188",
@@ -3337,12 +2881,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：兒歌",
   "hint": "開頭的「ㄖ」請念三次，停一下，再念後面的句子。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/ㄖㄖㄖ，熱狗香噴噴.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r188.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄖㄖㄖ，熱狗香噴噴.mp3"
    }
   ],
   "reviewCodes": [
@@ -3350,9 +2894,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「香」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r189",
@@ -3364,12 +2906,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：兒歌",
   "hint": "開頭的「ㄗ」請念三次，停一下，再念後面的句子。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/ㄗㄗㄗ，嘴巴張開來.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r189.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄗㄗㄗ，嘴巴張開來.mp3"
    }
   ],
   "reviewCodes": [
@@ -3377,9 +2919,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「嘴巴張開來」；Breeze 語音辨識聽不出「張來」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r190",
@@ -3391,12 +2931,12 @@
   "big": false,
   "where": "第 6 關 五莊觀：兒歌",
   "hint": "開頭的「ㄘ」請念三次，停一下，再念後面的句子。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/ㄘㄘㄘ，草莓紅又紅.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r190.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄘㄘㄘ，草莓紅又紅.mp3"
    }
   ],
   "reviewCodes": [
@@ -3404,9 +2944,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「又」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r191",
@@ -3418,12 +2956,12 @@
   "big": true,
   "where": "第 6 關 五莊觀：單詞",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/躲貓貓.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r191.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/躲貓貓.mp3"
    }
   ],
   "reviewCodes": [
@@ -3431,9 +2969,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「躲貓貓」；語音辨識把「躲貓貓」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r192",
@@ -3445,16 +2981,12 @@
   "big": true,
   "where": "第 6 關 五莊觀：例詞／記憶圖",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/手套.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r192.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r193.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/手套.mp3"
    }
   ],
   "reviewCodes": [
@@ -3463,9 +2995,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "音檔幾乎沒有聲音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r194",
@@ -3477,16 +3007,12 @@
   "big": true,
   "where": "第 6 關 五莊觀：例詞／記憶圖",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/肉圓.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r194.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r195.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/肉圓.mp3"
    }
   ],
   "reviewCodes": [
@@ -3495,9 +3021,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「肉」；只有 1／2 個字能量到聲調，其餘切分不確定",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r196",
@@ -3509,16 +3033,12 @@
   "big": true,
   "where": "第 6 關 五莊觀：例詞／記憶圖",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/棕熊.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r196.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r197.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/棕熊.mp3"
    }
   ],
   "reviewCodes": [
@@ -3527,9 +3047,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "BAD",
-  "reason": "開頭像被切掉了",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r198",
@@ -3541,16 +3059,12 @@
   "big": true,
   "where": "第 6 關 五莊觀：例詞／記憶圖",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/刺蝟.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r198.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r199.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/刺蝟.mp3"
    }
   ],
   "reviewCodes": [
@@ -3559,9 +3073,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「刺」；只有 1／2 個字能量到聲調，其餘切分不確定",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r200",
@@ -3573,16 +3085,12 @@
   "big": true,
   "where": "第 6 關 五莊觀：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/書.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r200.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r201.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/書.mp3"
    }
   ],
   "reviewCodes": [
@@ -3591,9 +3099,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「書」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r202",
@@ -3605,16 +3111,12 @@
   "big": true,
   "where": "第 6 關 五莊觀：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/沙.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r202.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r203.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/沙.mp3"
    }
   ],
   "reviewCodes": [
@@ -3623,9 +3125,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「沙」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r204",
@@ -3637,16 +3137,12 @@
   "big": true,
   "where": "第 6 關 五莊觀：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/乳.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r204.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r205.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/乳.mp3"
    }
   ],
   "reviewCodes": [
@@ -3655,9 +3151,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「乳」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r206",
@@ -3669,16 +3163,12 @@
   "big": true,
   "where": "第 6 關 五莊觀：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/擦.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r206.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r207.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/擦.mp3"
    }
   ],
   "reviewCodes": [
@@ -3687,9 +3177,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「擦」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r208",
@@ -3701,16 +3189,12 @@
   "big": true,
   "where": "第 6 關 五莊觀：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/醋.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r208.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r209.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/醋.mp3"
    }
   ],
   "reviewCodes": [
@@ -3719,9 +3203,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「醋」；開頭像被切掉了",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r210",
@@ -3733,16 +3215,12 @@
   "big": true,
   "where": "第 6 關 五莊觀：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/雜.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r210.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r211.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/雜.mp3"
    }
   ],
   "reviewCodes": [
@@ -3751,9 +3229,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「雜」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "W33",
@@ -3815,20 +3291,18 @@
   "big": false,
   "where": "第 6 關 五莊觀：教學 3",
   "hint": "",
-  "state": "已在遊戲裡（建議再聽）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/草莓在哪裡？.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/草莓在哪裡？.mp3"
    }
   ],
   "reviewCodes": [],
   "source": "wired",
   "reviewStatus": "PASS",
-  "verdict": "BAD",
-  "reason": "多個字聲調不對：「草」的音高走向是平的，應該是第三聲（低）；「莓」的音高走向像第四聲（下降），應該是第二聲（上升）",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "W36",
@@ -3840,20 +3314,18 @@
   "big": false,
   "where": "第 6 關 五莊觀：比一比、T5",
   "hint": "",
-  "state": "已在遊戲裡（建議再聽）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/哪一個是嘴巴的.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/哪一個是嘴巴的.mp3"
    }
   ],
   "reviewCodes": [],
   "source": "wired",
   "reviewStatus": "PASS",
-  "verdict": "SUSPECT",
-  "reason": "聲調有疑慮：「巴」的音高走向是平的，應該是第一聲（高平）",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "W37",
@@ -3915,12 +3387,12 @@
   "big": true,
   "where": "第 7 關 白虎嶺：地圖",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/白虎嶺.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r212.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/白虎嶺.mp3"
    }
   ],
   "reviewCodes": [
@@ -3928,9 +3400,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「嶺」；語音辨識把「嶺」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r213",
@@ -3942,12 +3412,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：地圖",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/點一點發亮的白虎嶺.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r213.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/點一點發亮的白虎嶺.mp3"
    }
   ],
   "reviewCodes": [
@@ -3955,9 +3425,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「虎」；語音辨識把「白虎」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r214",
@@ -3969,12 +3437,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：教學 1",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/你看，變變在做什麼呀？.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r214.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/你看，變變在做什麼呀？.mp3"
    }
   ],
   "reviewCodes": [
@@ -3982,9 +3450,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「變變」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r215",
@@ -3996,12 +3462,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：教學 1–2",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/變變愛變裝，雨傘和椰子來看。.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r215.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/變變愛變裝，雨傘和椰子來看。.mp3"
    }
   ],
   "reviewCodes": [
@@ -4009,9 +3475,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「變椰」聽成不同聲調；語音辨識把「椰」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r216",
@@ -4023,12 +3487,12 @@
   "big": true,
   "where": "第 7 關 白虎嶺：單詞",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/變變.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r216.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/變變.mp3"
    }
   ],
   "reviewCodes": [
@@ -4036,9 +3500,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識結果有疑慮；聲調有疑慮：「變」的音高走向像第二聲（上升），應該是第四聲（下降）",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r217",
@@ -4050,12 +3512,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：教學 3",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/找一找，雨傘在哪裡？.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r217.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/找一找，雨傘在哪裡？.mp3"
    }
   ],
   "reviewCodes": [
@@ -4063,9 +3525,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「傘」聽成不同聲調；聲調有疑慮：「傘」的音高走向是平的，應該是第三聲（低）",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r218",
@@ -4104,12 +3564,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：教學 3",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/雨傘的雨.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r219.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/雨傘的雨.mp3"
    }
   ],
   "reviewCodes": [
@@ -4117,9 +3577,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「傘雨」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r220",
@@ -4131,12 +3589,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：教學 3",
   "hint": "「椰」念 ㄧㄝˊ。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/椰子的椰.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r220.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/椰子的椰.mp3"
    }
   ],
   "reviewCodes": [
@@ -4144,9 +3602,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「椰」；語音辨識把「椰椰」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r221",
@@ -4158,12 +3614,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：比一比、T5",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/哪一個是鵝的.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r221.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/哪一個是鵝的.mp3"
    }
   ],
   "reviewCodes": [
@@ -4171,9 +3627,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）",
-  "verdict": "SUSPECT",
-  "reason": "Breeze 語音辨識聽不出「鵝」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r222",
@@ -4185,12 +3639,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：比一比、T5",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/哪一個是雨傘的.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r222.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/哪一個是雨傘的.mp3"
    }
   ],
   "reviewCodes": [
@@ -4198,9 +3652,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「傘」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r223",
@@ -4212,12 +3664,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：對戰開場（變變）",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/嘻嘻，你認得出我嗎？我是白虎嶺的變變！.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r223.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/嘻嘻，你認得出我嗎？我是白虎嶺的變變！.mp3"
    }
   ],
   "reviewCodes": [
@@ -4225,9 +3677,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「嘻嘻出」；Breeze 語音辨識聽不出「嘻嘻」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r224",
@@ -4239,12 +3689,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：掉第 2、4、6、8 件",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/我認得你！.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r224.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/我認得你！.mp3"
    }
   ],
   "reviewCodes": [
@@ -4252,9 +3702,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「你」；Breeze 語音辨識聽不出「你」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r225",
@@ -4266,12 +3714,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：掉第 2、4、6、8 件",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/快認出來了！.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r225.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/快認出來了！.mp3"
    }
   ],
   "reviewCodes": [
@@ -4279,9 +3727,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「認」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r226",
@@ -4293,12 +3739,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：答錯（變變）",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/嘻，你認不出來！.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r226.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/嘻，你認不出來！.mp3"
    }
   ],
   "reviewCodes": [
@@ -4306,9 +3752,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「嘻」；Breeze 語音辨識聽不出「嘻」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r227",
@@ -4320,12 +3764,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：認輸",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/哇，好多個悟空！我被看穿了啦！好啦，我不騙人了。.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r227.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/哇，好多個悟空！我被看穿了啦！好啦，我不騙人了。.mp3"
    }
   ],
   "reviewCodes": [
@@ -4333,9 +3777,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）",
-  "verdict": "BAD",
-  "reason": "多個字聲調不對：「被」的音高走向像第二聲（上升），應該是第四聲（下降）；「人」的音高走向像第四聲（下降），應該是第二聲（上升）",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r228",
@@ -4347,12 +3789,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：結局",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/謝謝你們陪我玩，我想去水簾洞玩變裝！.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r228.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/謝謝你們陪我玩，我想去水簾洞玩變裝！.mp3"
    }
   ],
   "reviewCodes": [
@@ -4360,9 +3802,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "PASS（勉強，一家 ASR 有疑慮）",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「水」聽成不同聲調；聲調有疑慮：「去」的音高走向像第二聲（上升），應該是第四聲（下降）",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r229",
@@ -4374,12 +3814,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：結局",
   "hint": "",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/白虎嶺過關！.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r229.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/白虎嶺過關！.mp3"
    }
   ],
   "reviewCodes": [
@@ -4387,9 +3827,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「白虎嶺過」聽成不同聲調；語音辨識把「嶺過關」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r230",
@@ -4401,12 +3839,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：兒歌",
   "hint": "開頭的「ㄙ」請念三次，停一下，再念後面的句子。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/ㄙㄙㄙ，小傘轉圈圈.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r230.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄙㄙㄙ，小傘轉圈圈.mp3"
    }
   ],
   "reviewCodes": [
@@ -4414,9 +3852,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「傘轉」聽成不同聲調；語音辨識把「傘」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r231",
@@ -4428,12 +3864,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：兒歌",
   "hint": "開頭的「ㄩ」請念三次，停一下，再念後面的句子。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/ㄩㄩㄩ，小魚游游游.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r231.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄩㄩㄩ，小魚游游游.mp3"
    }
   ],
   "reviewCodes": [
@@ -4441,9 +3877,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「小游游游」；語音辨識把「魚游游游」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r232",
@@ -4455,12 +3889,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：兒歌",
   "hint": "開頭的「ㄜ」請念三次，停一下，再念後面的句子。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/ㄜㄜㄜ，白鵝游過來.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r232.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄜㄜㄜ，白鵝游過來.mp3"
    }
   ],
   "reviewCodes": [
@@ -4468,9 +3902,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「游」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r233",
@@ -4482,12 +3914,12 @@
   "big": false,
   "where": "第 7 關 白虎嶺：兒歌",
   "hint": "開頭的「ㄝ」請念三次，停一下，再念後面的句子。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/ㄝㄝㄝ，椰子圓又圓.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1",
-    "src": "review/r233.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄝㄝㄝ，椰子圓又圓.mp3"
    }
   ],
   "reviewCodes": [
@@ -4495,9 +3927,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「椰」聽成不同聲調；Breeze 語音辨識聽不出「圓」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r234",
@@ -4509,16 +3939,12 @@
   "big": true,
   "where": "第 7 關 白虎嶺：例詞／記憶圖",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/絲瓜.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r234.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r235.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/絲瓜.mp3"
    }
   ],
   "reviewCodes": [
@@ -4527,9 +3953,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "兩個語音辨識都聽不懂這句，可能念錯",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r236",
@@ -4541,16 +3965,12 @@
   "big": true,
   "where": "第 7 關 白虎嶺：例詞／記憶圖",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/魚.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r236.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r237.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/魚.mp3"
    }
   ],
   "reviewCodes": [
@@ -4559,9 +3979,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「魚」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r238",
@@ -4573,16 +3991,12 @@
   "big": true,
   "where": "第 7 關 白虎嶺：例詞／記憶圖",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/蛾.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r238.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r239.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/蛾.mp3"
    }
   ],
   "reviewCodes": [
@@ -4591,9 +4005,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「蛾」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r240",
@@ -4605,16 +4017,12 @@
   "big": true,
   "where": "第 7 關 白虎嶺：例詞／記憶圖",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/葉子.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r240.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r241.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/葉子.mp3"
    }
   ],
   "reviewCodes": [
@@ -4623,9 +4031,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「葉」；Breeze 語音辨識聽不出「葉子」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r242",
@@ -4637,16 +4043,12 @@
   "big": true,
   "where": "第 7 關 白虎嶺：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/蘇.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r242.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r243.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/蘇.mp3"
    }
   ],
   "reviewCodes": [
@@ -4655,9 +4057,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "BAD",
-  "reason": "開頭像被切掉了",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r244",
@@ -4669,16 +4069,12 @@
   "big": true,
   "where": "第 7 關 白虎嶺：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/撒.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r244.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r245.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/撒.mp3"
    }
   ],
   "reviewCodes": [
@@ -4687,9 +4083,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "兩個語音辨識都聽不懂這句，可能念錯",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r246",
@@ -4701,16 +4095,12 @@
   "big": true,
   "where": "第 7 關 白虎嶺：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/哥.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r246.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r247.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/哥.mp3"
    }
   ],
   "reviewCodes": [
@@ -4719,9 +4109,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "兩個語音辨識都聽不懂這句，可能念錯",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r248",
@@ -4733,16 +4121,12 @@
   "big": true,
   "where": "第 7 關 白虎嶺：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/河.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r248.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r249.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/河.mp3"
    }
   ],
   "reviewCodes": [
@@ -4751,9 +4135,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識結果有疑慮",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r250",
@@ -4765,16 +4147,12 @@
   "big": true,
   "where": "第 7 關 白虎嶺：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/女.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r250.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r251.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/女.mp3"
    }
   ],
   "reviewCodes": [
@@ -4783,9 +4161,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "FAIL",
-  "verdict": "BAD",
-  "reason": "音檔幾乎沒有聲音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "r252",
@@ -4797,16 +4173,12 @@
   "big": true,
   "where": "第 7 關 白虎嶺：拼音",
   "hint": "「樂」念 ㄌㄜˋ（快樂的樂）。",
-  "state": "尚未接入遊戲（AI 版待確認）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/樂.mp3",
   "ai": [
    {
-    "label": "★最佳 候選 c1（已裁切）",
-    "src": "review/r252.mp3"
-   },
-   {
-    "label": "候選 c1 完整語境版（未裁切）",
-    "src": "review/r253.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/樂.mp3"
    }
   ],
   "reviewCodes": [
@@ -4815,9 +4187,7 @@
   ],
   "source": "unfiled",
   "reviewStatus": "SUSPECT",
-  "verdict": "SUSPECT",
-  "reason": "Breeze 語音辨識聽不出「樂」；只有一個字，語音辨識和聲調都不夠可靠",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "W39",
@@ -4829,20 +4199,18 @@
   "big": false,
   "where": "第 7 關 白虎嶺：選單開場旁白",
   "hint": "",
-  "state": "已在遊戲裡（建議再聽）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/這一關，你和悟空一起認出變變。.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/這一關，你和悟空一起認出變變。.mp3"
    }
   ],
   "reviewCodes": [],
   "source": "wired",
   "reviewStatus": "PASS",
-  "verdict": "SUSPECT",
-  "reason": "聲調有疑慮：「變」的音高走向像第二聲（上升），應該是第四聲（下降）",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "W40",
@@ -4904,20 +4272,18 @@
   "big": false,
   "where": "第 7 關 白虎嶺：掉第 2、4、6、8 件",
   "hint": "",
-  "state": "已在遊戲裡（建議再聽）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/哎呀，被看穿了！.mp3",
   "ai": [
    {
-    "label": "目前遊戲用的音",
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
     "src": "audio/哎呀，被看穿了！.mp3"
    }
   ],
   "reviewCodes": [],
   "source": "wired",
   "reviewStatus": "PASS",
-  "verdict": "SUSPECT",
-  "reason": "開頭可能被切到",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-01",
@@ -4929,20 +4295,18 @@
   "big": false,
   "where": "第 8 關 號山：選單開場旁白",
   "hint": "",
-  "state": "第 8 關尚未配音（AI 候選已錄，未檢查）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/這一關，你和悟空一起熄火花。.mp3",
   "ai": [
    {
-    "label": "AI 候選（未檢查）",
-    "src": "review/l8/L8-01.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/這一關，你和悟空一起熄火花。.mp3"
    }
   ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「熄花」聽成不同聲調；語音辨識把「熄」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-02",
@@ -4954,20 +4318,18 @@
   "big": true,
   "where": "第 8 關 號山：地圖站名",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "第 8 關尚未配音（AI 候選已錄，未檢查）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/號山.mp3",
   "ai": [
    {
-    "label": "AI 候選（未檢查）",
-    "src": "review/l8/L8-02.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/號山.mp3"
    }
   ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「號」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-03",
@@ -4979,20 +4341,18 @@
   "big": false,
   "where": "第 8 關 號山：地圖提示",
   "hint": "",
-  "state": "第 8 關尚未配音（AI 候選已錄，未檢查）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/點一點發亮的號山.mp3",
   "ai": [
    {
-    "label": "AI 候選（未檢查）",
-    "src": "review/l8/L8-03.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/點一點發亮的號山.mp3"
    }
   ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「號山」聽成不同聲調",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-04",
@@ -5029,20 +4389,18 @@
   "big": false,
   "where": "第 8 關 號山：看圖說話／認句子",
   "hint": "",
-  "state": "第 8 關尚未配音（AI 候選已錄，未檢查）",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/火火愛玩小火花，杯子和桃子來看。.mp3",
   "ai": [
    {
-    "label": "AI 候選（未檢查）",
-    "src": "review/l8/L8-05.mp3"
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/火火愛玩小火花，杯子和桃子來看。.mp3"
    }
   ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "SUSPECT",
-  "reason": "語音辨識把「火火小杯桃」聽成不同聲調；Breeze 語音辨識聽不出「火火」",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-06",
@@ -5054,15 +4412,18 @@
   "big": true,
   "where": "第 8 關 號山：看圖說話，點角色",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/火火.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/火火.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-07",
@@ -5074,15 +4435,18 @@
   "big": false,
   "where": "第 8 關 號山：教學找字",
   "hint": "",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/找一找，杯子在哪裡？.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/找一找，杯子在哪裡？.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-08",
@@ -5094,15 +4458,18 @@
   "big": false,
   "where": "第 8 關 號山：教學找字",
   "hint": "",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/桃子在哪裡？.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/桃子在哪裡？.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-09",
@@ -5114,15 +4481,18 @@
   "big": false,
   "where": "第 8 關 號山：教學找字",
   "hint": "",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/杯子的杯.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/杯子的杯.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-10",
@@ -5134,15 +4504,18 @@
   "big": false,
   "where": "第 8 關 號山：教學找字",
   "hint": "",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/桃子的桃.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/桃子的桃.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-11",
@@ -5154,15 +4527,18 @@
   "big": false,
   "where": "第 8 關 號山：比一比",
   "hint": "",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/哪一個是愛心的.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/哪一個是愛心的.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-12",
@@ -5174,15 +4550,18 @@
   "big": false,
   "where": "第 8 關 號山：T5 題幹",
   "hint": "",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/哪一個是桃子的.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/哪一個是桃子的.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-13",
@@ -5194,15 +4573,18 @@
   "big": false,
   "where": "第 8 關 號山：對戰開場（火火）",
   "hint": "",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/看我的小火花！.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/看我的小火花！.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-14",
@@ -5214,15 +4596,18 @@
   "big": false,
   "where": "第 8 關 號山：對戰開場（悟空）",
   "hint": "",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/嘩，好亮！可是我要看路。.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/嘩，好亮！可是我要看路。.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-15",
@@ -5234,15 +4619,18 @@
   "big": false,
   "where": "第 8 關 號山：答錯",
   "hint": "",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/再潑一次。.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/再潑一次。.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-16",
@@ -5254,15 +4642,18 @@
   "big": false,
   "where": "第 8 關 號山：熄火花第 2 顆",
   "hint": "",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/再潑一桶！.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/再潑一桶！.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-17",
@@ -5274,15 +4665,18 @@
   "big": false,
   "where": "第 8 關 號山：熄火花第 4 顆",
   "hint": "",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/路變亮了！.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/路變亮了！.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-18",
@@ -5294,15 +4688,18 @@
   "big": false,
   "where": "第 8 關 號山：熄火花第 6 顆",
   "hint": "",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/快熄完了！.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/快熄完了！.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-19",
@@ -5314,15 +4711,18 @@
   "big": false,
   "where": "第 8 關 號山：熄火花第 8 顆",
   "hint": "",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/火花都熄了！.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/火花都熄了！.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-20",
@@ -5334,15 +4734,18 @@
   "big": false,
   "where": "第 8 關 號山：認輸",
   "hint": "",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/哇，好多個悟空！好啦，我不玩火花了。.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/哇，好多個悟空！好啦，我不玩火花了。.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-21",
@@ -5354,15 +4757,18 @@
   "big": false,
   "where": "第 8 關 號山：結局",
   "hint": "",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/我搬去水簾洞，在洞口玩小燈！.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/我搬去水簾洞，在洞口玩小燈！.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-22",
@@ -5374,15 +4780,18 @@
   "big": false,
   "where": "第 8 關 號山：過關",
   "hint": "",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/號山過關！.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/號山過關！.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-23",
@@ -5394,15 +4803,18 @@
   "big": false,
   "where": "第 8 關 號山：兒歌",
   "hint": "開頭的「ㄞ」請念三次，停一下，再念後面的句子。",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/ㄞㄞㄞ，愛心紅通通.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄞㄞㄞ，愛心紅通通.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-24",
@@ -5414,15 +4826,18 @@
   "big": false,
   "where": "第 8 關 號山：兒歌",
   "hint": "開頭的「ㄟ」請念三次，停一下，再念後面的句子。",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/ㄟㄟㄟ，杯子裝水水.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄟㄟㄟ，杯子裝水水.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-25",
@@ -5434,15 +4849,18 @@
   "big": false,
   "where": "第 8 關 號山：兒歌",
   "hint": "開頭的「ㄠ」請念三次，停一下，再念後面的句子。",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/ㄠㄠㄠ，桃子圓又圓.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄠㄠㄠ，桃子圓又圓.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-26",
@@ -5454,15 +4872,18 @@
   "big": false,
   "where": "第 8 關 號山：兒歌",
   "hint": "開頭的「ㄡ」請念三次，停一下，再念後面的句子。",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/ㄡㄡㄡ，玩偶抱抱你.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/ㄡㄡㄡ，玩偶抱抱你.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-27",
@@ -5474,15 +4895,18 @@
   "big": true,
   "where": "第 8 關 號山：例詞",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/海.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/海.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-28",
@@ -5494,15 +4918,18 @@
   "big": true,
   "where": "第 8 關 號山：例詞／拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/黑.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/黑.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-29",
@@ -5514,15 +4941,18 @@
   "big": true,
   "where": "第 8 關 號山：例詞",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/豆子.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/豆子.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-30",
@@ -5534,15 +4964,18 @@
   "big": true,
   "where": "第 8 關 號山：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/貓.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/貓.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-31",
@@ -5554,15 +4987,18 @@
   "big": true,
   "where": "第 8 關 號山：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/豆.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/豆.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-32",
@@ -5574,15 +5010,18 @@
   "big": true,
   "where": "第 8 關 號山：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/來.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/來.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-33",
@@ -5594,15 +5033,18 @@
   "big": true,
   "where": "第 8 關 號山：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/杯.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/杯.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  },
  {
   "id": "L8-34",
@@ -5614,14 +5056,17 @@
   "big": true,
   "where": "第 8 關 號山：拼音",
   "hint": "只念這個詞，念清楚、自然就好。",
-  "state": "第 8 關尚未配音",
+  "state": "Freddy 本人錄音（第二批），已放進遊戲",
   "target": "audio/桃.mp3",
-  "ai": [],
+  "ai": [
+   {
+    "label": "聽目前遊戲用的音（Freddy 錄的）",
+    "src": "audio/桃.mp3"
+   }
+  ],
   "reviewCodes": [],
   "source": "level8",
   "reviewStatus": "",
-  "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
-  "status": "need"
+  "status": "done"
  }
 ]

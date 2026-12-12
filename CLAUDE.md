@@ -119,3 +119,5 @@
 - **v1.4.35 語音（本機 commit，尚未推）**：record-lines 的 16 條 OK 中，最後 2 條 AI 版已接入遊戲（椰子在哪裡？、你看，火火在做什麼呀？；兩家 ASR 皆 1.0 PASS；L8-04 已後處理）；其餘 14 條原本就在遊戲裡。W15「追到了！」因 Freddy 上次錄的檔開頭被切掉，改回 need（需重錄）。現況：need 130、done 57、ok 16；record.html 的「已完成」小字用計算值。
 
 - **v1.4.35-test 第 5–8 關角色美術**：沙沙 4 表情＋沙悟淨、參參 4 表情＋新 `sticker-level6.png`、變變 4 表情、火火 4 表情已接入 `img/`（變變三個裝扮圖 `bian-dress-*.png` 也已複製但遊戲未用）。`DRESS_POS` 改成相對「變變圖」的 %（`x/y/w`，道具放在 `.rv-mon.ds-mon` 裡，隨變變縮放；新頭約占身高 60%，眼 0.30、嘴 0.37–0.40、下巴 0.47、手 0.6）。火火收服畫面（`huoEnding`）不再放占位小燈（huo-tame 自己拿燈）。`.bridge .mon`、`.spark .rv-mon.ds-mon` 縮小並下移，避免沙沙／火火的頭超出場景框。
+
+- **v1.4.36-test 第二批 Freddy 自錄語音**：第 5–8 關 128 條（`/workspace/recordings/freddy-batch2-wav/`）已用 `tools/import-freddy-recordings.py --src … --report record-batch2-check` 轉成 `audio/<key>.mp3`（真人聲，不因發音拒收，不要重生成；報告 /tmp/xiyouji-level3/record-batch2-check.md）。record-lines 現況：done 185、ok 16、need 2（W15「追到了！」開頭被切掉、r171「你看，參參在做什麼呀？」還沒錄）。record.html 預設只顯示這 2 條；done 條目的按鈕「聽目前遊戲用的音（Freddy 錄的）」播的是遊戲現用檔。

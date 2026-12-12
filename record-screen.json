@@ -1,35 +1,41 @@
 {
  "r135": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「挑」聽成不同聲調",
+  "reason": "語音辨識把「挑」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r135.mp3",
   "asr_whisper": "師傅,我來幫忙跳東西",
   "asr_breeze": "師傅 我來幫忙跳東西",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.78,
   "all_reasons": [
    "語音辨識把「挑」聽成不同聲調",
    "語音辨識把「挑」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r136": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「流」聽成不同聲調；語音辨識把「流河」聽成不同聲調",
+  "reason": "語音辨識把「流」聽成不同聲調；語音辨識把「流河」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r136.mp3",
   "asr_whisper": "溜沙河",
   "asr_breeze": "6 沙喝",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「流」聽成不同聲調",
    "語音辨識把「流河」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r137": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「亮」聽成不同聲調",
+  "reason": "語音辨識把「亮」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r137.mp3",
   "asr_whisper": "點一點發涼的流沙盒",
   "asr_breeze": "點一點發涼的流沙盒",
@@ -46,31 +52,37 @@
     "level": -1.5
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「亮」聽成不同聲調",
    "語音辨識把「亮」聽成不同聲調",
    "聲調有疑慮：「亮」的音高走向像第二聲（上升），應該是第四聲（下降）"
-  ]
+  ],
+  "status": "done"
  },
  "r138": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「搭」聽成不同聲調",
+  "reason": "語音辨識把「搭」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r138.mp3",
   "asr_whisper": "這一關你和悟空一起打橋",
   "asr_breeze": "這一關 你和 悟空 一起打橋",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.73,
   "all_reasons": [
    "語音辨識把「搭」聽成不同聲調",
    "語音辨識把「搭」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r139": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「堆堡氣」聽成不同聲調；語音辨識把「堆堡」聽成不同聲調",
+  "reason": "語音辨識把「堆堡氣」聽成不同聲調；語音辨識把「堆堡」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r139.mp3",
   "asr_whisper": "莎莎 愛對沙包 起球和西瓜來看",
   "asr_breeze": "莎莎愛對沙包氣球和西瓜來看",
@@ -87,99 +99,120 @@
     "level": -1.5
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.92,
   "all_reasons": [
    "語音辨識把「堆堡氣」聽成不同聲調",
    "語音辨識把「堆堡」聽成不同聲調",
    "聲調有疑慮：「看」的音高走向像第二聲（上升），應該是第四聲（下降）"
-  ]
+  ],
+  "status": "done"
  },
  "r140": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「堡」聽成不同聲調",
+  "reason": "語音辨識把「堡」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r140.mp3",
   "asr_whisper": "你們別弄壞我的沙包",
   "asr_breeze": "你們別弄壞我的沙包",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.43,
   "all_reasons": [
    "語音辨識把「堡」聽成不同聲調",
    "語音辨識把「堡」聽成不同聲調",
    "只有 3／7 個字能量到聲調，其餘切分不確定"
-  ]
+  ],
+  "status": "done"
  },
  "r141": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「搭」聽成不同聲調",
+  "reason": "語音辨識把「搭」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r141.mp3",
   "asr_whisper": "我们来大桥",
   "asr_breeze": "我們來搭橋",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.75,
   "all_reasons": [
    "語音辨識把「搭」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r142": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「找」聽成不同聲調",
+  "reason": "語音辨識把「找」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r142.mp3",
   "asr_whisper": "找一招 氣球在那裡",
   "asr_breeze": "找一找 氣球在那裡",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.88,
   "all_reasons": [
    "語音辨識把「找」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r143": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「氣」聽成不同聲調",
+  "reason": "語音辨識把「氣」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r143.mp3",
   "asr_whisper": "氣球的起",
   "asr_breeze": "氣球的氣",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「氣」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r144": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「西」聽成不同聲調",
+  "reason": "語音辨識把「西」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r144.mp3",
   "asr_whisper": "西瓜的戏",
   "asr_breeze": "西瓜的細",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「西」聽成不同聲調",
    "語音辨識把「西」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r145": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「一個是西瓜」；只有 1／5 個字能量到聲調，其餘切分不確定",
+  "reason": "Whisper 語音辨識聽不出「一個是西瓜」；只有 1／5 個字能量到聲調，其餘切分不確定（Freddy 本人錄音（第二批））",
   "chosen": "review/r145.mp3",
   "asr_whisper": "那我的",
   "asr_breeze": "那一個是西瓜的",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.2,
   "all_reasons": [
    "Whisper 語音辨識聽不出「一個是西瓜」",
    "只有 1／5 個字能量到聲調，其餘切分不確定"
-  ]
+  ],
+  "status": "done"
  },
  "r146": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「蛛」聽成不同聲調",
+  "reason": "語音辨識把「蛛」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r146.mp3",
   "asr_whisper": "哪一個是知足的",
   "asr_breeze": "哪一個是支柱的",
@@ -196,31 +229,37 @@
     "level": -3.8
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「蛛」聽成不同聲調",
    "語音辨識把「蛛」聽成不同聲調",
    "聲調有疑慮：「蛛」的音高走向像第四聲（下降），應該是第一聲（高平）"
-  ]
+  ],
+  "status": "done"
  },
  "r147": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「氣」聽成不同聲調；語音辨識把「氣飛」聽成不同聲調",
+  "reason": "語音辨識把「氣」聽成不同聲調；語音辨識把「氣飛」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r147.mp3",
   "asr_whisper": "七 七 七 七球飞亚飞",
   "asr_breeze": "7祈求非亞肥",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.75,
   "all_reasons": [
    "語音辨識把「氣」聽成不同聲調",
    "語音辨識把「氣飛」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r148": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「又」聽成不同聲調；語音辨識把「瓜甜又」聽成不同聲調",
+  "reason": "語音辨識把「又」聽成不同聲調；語音辨識把「瓜甜又」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r148.mp3",
   "asr_whisper": "稀稀稀西瓜田有田",
   "asr_breeze": "西西西西掛天有田",
@@ -237,38 +276,45 @@
     "level": -4.2
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.8,
   "all_reasons": [
    "語音辨識把「又」聽成不同聲調",
    "語音辨識把「瓜甜又」聽成不同聲調",
    "聲調有疑慮：「又」的音高走向像第二聲（上升），應該是第四聲（下降）"
-  ]
+  ],
+  "status": "done"
  },
  "r149": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「蛛爬爬」聽成不同聲調；語音辨識把「爬爬」聽成不同聲調",
+  "reason": "語音辨識把「蛛爬爬」聽成不同聲調；語音辨識把「爬爬」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r149.mp3",
   "asr_whisper": "支 支 支 支柱啪呀啪",
   "asr_breeze": "知蜘蛛怕牙怕",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.25,
   "all_reasons": [
    "語音辨識把「蛛爬爬」聽成不同聲調",
    "語音辨識把「爬爬」聽成不同聲調",
    "只有 1／4 個字能量到聲調，其餘切分不確定"
-  ]
+  ],
+  "status": "done"
  },
  "r150": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「跑跑」聽成不同聲調",
+  "reason": "語音辨識把「跑跑」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r150.mp3",
   "asr_whisper": "吃吃吃车子泡牙泡",
   "asr_breeze": "吃吃吃車子泡芽泡",
   "tone_mismatch": [],
   "flags": [
-   "flat"
+   "flat",
+   "Freddy 本人錄音（第二批）"
   ],
   "coverage": 0.33,
   "all_reasons": [
@@ -276,117 +322,139 @@
    "語音辨識把「跑跑」聽成不同聲調",
    "只有 1／3 個字能量到聲調，其餘切分不確定",
    "整句音高起伏太小，聽起來可能很平板"
-  ]
+  ],
+  "status": "done"
  },
  "r151": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「沙沙」聽成不同聲調；只有 1／2 個字能量到聲調，其餘切分不確定",
+  "reason": "語音辨識把「沙沙」聽成不同聲調；只有 1／2 個字能量到聲調，其餘切分不確定（Freddy 本人錄音（第二批））",
   "chosen": "review/r151.mp3",
   "asr_whisper": "傻傻",
   "asr_breeze": "莎莎",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.5,
   "all_reasons": [
    "語音辨識把「沙沙」聽成不同聲調",
    "只有 1／2 個字能量到聲調，其餘切分不確定"
-  ]
+  ],
+  "status": "done"
  },
  "r152": {
   "verdict": "BAD",
-  "reason": "開頭像被切掉了",
+  "reason": "開頭像被切掉了（Freddy 本人錄音（第二批））",
   "chosen": "review/r152.mp3",
   "asr_whisper": "沙包",
   "asr_breeze": "茶包",
   "tone_mismatch": [],
   "flags": [
-   "cut"
+   "cut",
+   "Freddy 本人錄音（第二批）"
   ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「堡」聽成不同聲調",
    "Breeze 語音辨識聽不出「沙」",
    "開頭像被切掉了"
-  ]
+  ],
+  "status": "done"
  },
  "r154": {
   "verdict": "BAD",
-  "reason": "音檔幾乎沒有聲音",
+  "reason": "音檔幾乎沒有聲音（Freddy 本人錄音（第二批））",
   "chosen": "review/r154.mp3",
   "asr_whisper": "TR",
   "asr_breeze": "See ya.",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": null,
   "all_reasons": [
    "音檔幾乎沒有聲音"
-  ]
+  ],
+  "status": "done"
  },
  "r156": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「竹」聽成不同聲調",
+  "reason": "語音辨識把「竹」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r156.mp3",
   "asr_whisper": "珠子",
   "asr_breeze": "珠子",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「竹」聽成不同聲調",
    "語音辨識把「竹」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r158": {
   "verdict": "BAD",
-  "reason": "兩個語音辨識都聽不懂這句，可能念錯",
+  "reason": "兩個語音辨識都聽不懂這句，可能念錯（Freddy 本人錄音（第二批））",
   "chosen": "review/r158.mp3",
   "asr_whisper": "吃飽",
   "asr_breeze": "翅膀",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.5,
   "all_reasons": [
    "兩個語音辨識都聽不懂這句，可能念錯",
    "只有 1／2 個字能量到聲調，其餘切分不確定"
-  ]
+  ],
+  "status": "done"
  },
  "r160": {
   "verdict": "BAD",
-  "reason": "音檔幾乎沒有聲音",
+  "reason": "音檔幾乎沒有聲音（Freddy 本人錄音（第二批））",
   "chosen": "review/r160.mp3",
   "asr_whisper": "謝謝",
   "asr_breeze": "Tea",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": null,
   "all_reasons": [
    "音檔幾乎沒有聲音"
-  ]
+  ],
+  "status": "done"
  },
  "r162": {
   "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「西」",
+  "reason": "兩個語音辨識都沒聽出「西」（Freddy 本人錄音（第二批））",
   "chosen": "review/r162.mp3",
   "asr_whisper": "T",
   "asr_breeze": "G",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.0,
   "all_reasons": [
    "兩個語音辨識都沒聽出「西」",
    "切不出每個字的位置，聲調沒辦法檢查",
    "只有一個字，語音辨識和聲調都不夠可靠"
-  ]
+  ],
+  "status": "done"
  },
  "r164": {
   "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「竹」",
+  "reason": "兩個語音辨識都沒聽出「竹」（Freddy 本人錄音（第二批））",
   "chosen": "review/r164.mp3",
   "asr_whisper": "",
   "asr_breeze": "2",
   "tone_mismatch": [],
   "flags": [
-   "cut"
+   "cut",
+   "Freddy 本人錄音（第二批）"
   ],
   "coverage": 0.0,
   "all_reasons": [
@@ -394,42 +462,48 @@
    "切不出每個字的位置，聲調沒辦法檢查",
    "只有一個字，語音辨識和聲調都不夠可靠",
    "開頭可能被切到"
-  ]
+  ],
+  "status": "done"
  },
  "r166": {
   "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「茶」",
+  "reason": "兩個語音辨識都沒聽出「茶」（Freddy 本人錄音（第二批））",
   "chosen": "review/r166.mp3",
   "asr_whisper": "他",
   "asr_breeze": "他",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "兩個語音辨識都沒聽出「茶」",
    "只有一個字，語音辨識和聲調都不夠可靠"
-  ]
+  ],
+  "status": "done"
  },
  "r168": {
   "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「出」",
+  "reason": "兩個語音辨識都沒聽出「出」（Freddy 本人錄音（第二批））",
   "chosen": "review/r168.mp3",
   "asr_whisper": "谷",
   "asr_breeze": "pool",
   "tone_mismatch": [],
   "flags": [
-   "cut"
+   "cut",
+   "Freddy 本人錄音（第二批）"
   ],
   "coverage": 1.0,
   "all_reasons": [
    "兩個語音辨識都沒聽出「出」",
    "只有一個字，語音辨識和聲調都不夠可靠",
    "開頭可能被切到"
-  ]
+  ],
+  "status": "done"
  },
  "W22": {
   "verdict": "SUSPECT",
-  "reason": "聲調有疑慮：「看」的音高走向像第二聲（上升），應該是第四聲（下降）",
+  "reason": "聲調有疑慮：「看」的音高走向像第二聲（上升），應該是第四聲（下降）（Freddy 本人錄音（第二批））",
   "chosen": "audio/你看，沙沙在做什麼呀？.mp3",
   "asr_whisper": "你看莎莎在做什么呀",
   "asr_breeze": "你看莎莎在做什麼呀",
@@ -446,11 +520,14 @@
     "level": -2.5
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.71,
   "all_reasons": [
    "聲調有疑慮：「看」的音高走向像第二聲（上升），應該是第四聲（下降）"
-  ]
+  ],
+  "status": "done"
  },
  "W23": {
   "verdict": "OK",
@@ -467,7 +544,7 @@
  },
  "W24": {
   "verdict": "SUSPECT",
-  "reason": "聲調有疑慮：「去」的音高走向像第二聲（上升），應該是第四聲（下降）",
+  "reason": "聲調有疑慮：「去」的音高走向像第二聲（上升），應該是第四聲（下降）（Freddy 本人錄音（第二批））",
   "chosen": "audio/走過去！.mp3",
   "asr_whisper": "走過去",
   "asr_breeze": "走過去",
@@ -484,11 +561,14 @@
     "level": -0.6
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "聲調有疑慮：「去」的音高走向像第二聲（上升），應該是第四聲（下降）"
-  ]
+  ],
+  "status": "done"
  },
  "W25": {
   "verdict": "OK",
@@ -570,16 +650,19 @@
  },
  "W31": {
   "verdict": "SUSPECT",
-  "reason": "只有 2／5 個字能量到聲調，其餘切分不確定",
+  "reason": "只有 2／5 個字能量到聲調，其餘切分不確定（Freddy 本人錄音（第二批））",
   "chosen": "audio/哪一個是氣球的.mp3",
   "asr_whisper": "那一個是氣球的",
   "asr_breeze": "那一個是氣球的",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.4,
   "all_reasons": [
    "只有 2／5 個字能量到聲調，其餘切分不確定"
-  ]
+  ],
+  "status": "done"
  },
  "W32": {
   "verdict": "OK",
@@ -596,21 +679,24 @@
  },
  "r170": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「深深」聽成不同聲調",
+  "reason": "語音辨識把「深深」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r170.mp3",
   "asr_whisper": "神神",
   "asr_breeze": "神神",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「深深」聽成不同聲調",
    "語音辨識把「深深」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r171": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「深」聽成不同聲調",
+  "reason": "還沒錄",
   "chosen": "review/r171.mp3",
   "asr_whisper": "你看 绅绅在做什么呀",
   "asr_breeze": "你看 神聲在做什麼呀",
@@ -623,7 +709,7 @@
  },
  "r172": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「躲貓貓」聽成不同聲調；語音辨識把「躲貓貓獅草莓」聽成不同聲調",
+  "reason": "語音辨識把「躲貓貓」聽成不同聲調；語音辨識把「躲貓貓獅草莓」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r172.mp3",
   "asr_whisper": "深深愛玩多毛毛 獅子和草莓來看",
   "asr_breeze": "深深愛玩多毛毛十字和超妹來看",
@@ -662,65 +748,78 @@
     "level": -3.9
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.85,
   "all_reasons": [
    "語音辨識把「躲貓貓」聽成不同聲調",
    "語音辨識把「躲貓貓獅草莓」聽成不同聲調",
    "聲調有疑慮：「貓」的音高走向是平的，應該是第一聲（高平）；「貓」的音高走向像第二聲（上升），應該是第一聲（高平）"
-  ]
+  ],
+  "status": "done"
  },
  "r173": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「五」聽成不同聲調",
+  "reason": "語音辨識把「五」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r173.mp3",
   "asr_whisper": "希希,來抓我呀,我是吳莊官的深深",
   "asr_breeze": "希西來抓我呀我是吳莊官的聲聲",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.83,
   "all_reasons": [
    "語音辨識把「五」聽成不同聲調",
    "語音辨識把「五」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r174": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「接」聽成不同聲調；語音辨識把「果」聽成不同聲調",
+  "reason": "語音辨識把「接」聽成不同聲調；語音辨識把「果」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r174.mp3",
   "asr_whisper": "這一關你和悟空一起結果子",
   "asr_breeze": "這一關你和悟空一起接鍋子",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.91,
   "all_reasons": [
    "語音辨識把「接」聽成不同聲調",
    "語音辨識把「果」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r175": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「獅」聽成不同聲調",
+  "reason": "語音辨識把「獅」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r175.mp3",
   "asr_whisper": "找一找 十字在那裏",
   "asr_breeze": "找一找 十字在哪裡",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.86,
   "all_reasons": [
    "語音辨識把「獅」聽成不同聲調",
    "語音辨識把「獅」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r176": {
   "verdict": "BAD",
-  "reason": "開頭像被切掉了",
+  "reason": "開頭像被切掉了（Freddy 本人錄音（第二批））",
   "chosen": "review/r176.mp3",
   "asr_whisper": "十字的事",
   "asr_breeze": "十字的事",
   "tone_mismatch": [],
   "flags": [
-   "cut"
+   "cut",
+   "Freddy 本人錄音（第二批）"
   ],
   "coverage": 0.5,
   "all_reasons": [
@@ -728,24 +827,28 @@
    "語音辨識把「獅獅」聽成不同聲調",
    "只有 1／2 個字能量到聲調，其餘切分不確定",
    "開頭像被切掉了"
-  ]
+  ],
+  "status": "done"
  },
  "r177": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「草莓」聽成不同聲調",
+  "reason": "語音辨識把「草莓」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r177.mp3",
   "asr_whisper": "超美的草",
   "asr_breeze": "草莓的草",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.67,
   "all_reasons": [
    "語音辨識把「草莓」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r178": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「熱」聽成不同聲調；聲調有疑慮：「狗」的音高走向像第二聲（上升），應該是第三聲（低）",
+  "reason": "語音辨識把「熱」聽成不同聲調；聲調有疑慮：「狗」的音高走向像第二聲（上升），應該是第三聲（低）（Freddy 本人錄音（第二批））",
   "chosen": "review/r178.mp3",
   "asr_whisper": "那一个是热狗的",
   "asr_breeze": "那一個是惹狗的",
@@ -762,57 +865,69 @@
     "level": 2.4
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.8,
   "all_reasons": [
    "語音辨識把「熱」聽成不同聲調",
    "聲調有疑慮：「狗」的音高走向像第二聲（上升），應該是第三聲（低）"
-  ]
+  ],
+  "status": "done"
  },
  "r179": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「果」；語音辨識把「果」聽成不同聲調",
+  "reason": "Whisper 語音辨識聽不出「果」；語音辨識把「果」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r179.mp3",
   "asr_whisper": "我們來接個字",
   "asr_breeze": "我們來接鍋子",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.75,
   "all_reasons": [
    "Whisper 語音辨識聽不出「果」",
    "語音辨識把「果」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r180": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「住」",
+  "reason": "Whisper 語音辨識聽不出「住」（Freddy 本人錄音（第二批））",
   "chosen": "review/r180.mp3",
   "asr_whisper": "接着",
   "asr_breeze": "接著",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "Whisper 語音辨識聽不出「住」"
-  ]
+  ],
+  "status": "done"
  },
  "r181": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「籃滿」聽成不同聲調",
+  "reason": "語音辨識把「籃滿」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r181.mp3",
   "asr_whisper": "烂子快慢了",
   "asr_breeze": "爛子快慢了",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「籃滿」聽成不同聲調",
    "語音辨識把「籃滿」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r182": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「八顆」聽成不同聲調",
+  "reason": "語音辨識把「八顆」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r182.mp3",
   "asr_whisper": "把客都接到了",
   "asr_breeze": "把課都接到了",
@@ -829,17 +944,20 @@
     "level": -4.1
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「八顆」聽成不同聲調",
    "語音辨識把「八顆」聽成不同聲調",
    "聲調有疑慮：「八」的音高走向是平的，應該是第一聲（高平）"
-  ]
+  ],
+  "status": "done"
  },
  "r183": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「接」；語音辨識把「撿接」聽成不同聲調",
+  "reason": "Whisper 語音辨識聽不出「接」；語音辨識把「撿接」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r183.mp3",
   "asr_whisper": "建起來 再建一次",
   "asr_breeze": "建起來再借一次",
@@ -857,17 +975,20 @@
     "level": 2.5
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.57,
   "all_reasons": [
    "Whisper 語音辨識聽不出「接」",
    "語音辨識把「撿接」聽成不同聲調",
    "聲調有疑慮：「撿」的音高走向像第四聲（下降），應該是第二聲（上升）或第三聲（低）"
-  ]
+  ],
+  "status": "done"
  },
  "r184": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「好多個」；Breeze 語音辨識聽不出「哇」",
+  "reason": "Whisper 語音辨識聽不出「好多個」；Breeze 語音辨識聽不出「哇」（Freddy 本人錄音（第二批））",
   "chosen": "review/r184.mp3",
   "asr_whisper": "哇 五孔果子都聽住了好吧 請你們吃",
   "asr_breeze": "好多個悟空果子都聽住了好吧請你們吃",
@@ -884,17 +1005,20 @@
     "level": -8.4
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.67,
   "all_reasons": [
    "Whisper 語音辨識聽不出「好多個」",
    "Breeze 語音辨識聽不出「哇」",
    "聲調有疑慮：「吃」的音高走向像第二聲（上升），應該是第一聲（高平）"
-  ]
+  ],
+  "status": "done"
  },
  "r185": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「水」聽成不同聲調",
+  "reason": "語音辨識把「水」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r185.mp3",
   "asr_whisper": "謝謝你們陪我玩,我想去睡連棟",
   "asr_breeze": "謝謝你們陪我玩我想去睡連棟",
@@ -911,17 +1035,20 @@
     "level": 1.2
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.83,
   "all_reasons": [
    "語音辨識把「水」聽成不同聲調",
    "語音辨識把「水」聽成不同聲調",
    "聲調有疑慮：「去」的音高走向像第二聲（上升），應該是第四聲（下降）"
-  ]
+  ],
+  "status": "done"
  },
  "r186": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「莊」；Breeze 語音辨識聽不出「五」",
+  "reason": "Whisper 語音辨識聽不出「莊」；Breeze 語音辨識聽不出「五」（Freddy 本人錄音（第二批））",
   "chosen": "review/r186.mp3",
   "asr_whisper": "誤轉關過關",
   "asr_breeze": "不壯觀過關",
@@ -938,62 +1065,73 @@
     "level": 3.2
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "Whisper 語音辨識聽不出「莊」",
    "Breeze 語音辨識聽不出「五」",
    "聲調有疑慮：「五」的音高走向像第四聲（下降），應該是第三聲（低）"
-  ]
+  ],
+  "status": "done"
  },
  "r187": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「跑」聽成不同聲調；Breeze 語音辨識聽不出「子」",
+  "reason": "語音辨識把「跑」聽成不同聲調；Breeze 語音辨識聽不出「子」（Freddy 本人錄音（第二批））",
   "chosen": "review/r187.mp3",
   "asr_whisper": "獅 獅 獅十字炮的快",
   "asr_breeze": "獅獅獅獅獅跑得快",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.5,
   "all_reasons": [
    "語音辨識把「跑」聽成不同聲調",
    "Breeze 語音辨識聽不出「子」",
    "只有 2／4 個字能量到聲調，其餘切分不確定"
-  ]
+  ],
+  "status": "done"
  },
  "r188": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「香」聽成不同聲調",
+  "reason": "語音辨識把「香」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r188.mp3",
   "asr_whisper": "咦 咦 咦熱狗香噴噴",
   "asr_breeze": "G熱狗想噴噴",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.8,
   "all_reasons": [
    "語音辨識把「香」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r189": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「嘴巴張開來」；Breeze 語音辨識聽不出「張來」",
+  "reason": "Whisper 語音辨識聽不出「嘴巴張開來」；Breeze 語音辨識聽不出「張來」（Freddy 本人錄音（第二批））",
   "chosen": "review/r189.mp3",
   "asr_whisper": "ㄓㄓㄓㄓㄓㄓㄓㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔㄔ�",
   "asr_breeze": "滋滋滋嘴巴敲開 right",
   "tone_mismatch": [],
   "flags": [
-   "flat"
+   "flat",
+   "Freddy 本人錄音（第二批）"
   ],
   "coverage": 0.8,
   "all_reasons": [
    "Whisper 語音辨識聽不出「嘴巴張開來」",
    "Breeze 語音辨識聽不出「張來」",
    "整句音高起伏太小，聽起來可能很平板"
-  ]
+  ],
+  "status": "done"
  },
  "r190": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「又」聽成不同聲調",
+  "reason": "語音辨識把「又」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r190.mp3",
   "asr_whisper": "吃 吃 吃 草莓紅有紅",
   "asr_breeze": "吃吃吃草莓紅有紅",
@@ -1010,17 +1148,20 @@
     "level": 2.7
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.6,
   "all_reasons": [
    "語音辨識把「又」聽成不同聲調",
    "語音辨識把「又」聽成不同聲調",
    "聲調有疑慮：「莓」的音高走向像第四聲（下降），應該是第二聲（上升）"
-  ]
+  ],
+  "status": "done"
  },
  "r191": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「躲貓貓」；語音辨識把「躲貓貓」聽成不同聲調",
+  "reason": "Whisper 語音辨識聽不出「躲貓貓」；語音辨識把「躲貓貓」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r191.mp3",
   "asr_whisper": "字 PLAYING我和你一起去玩我和你一起去玩我和你一起去玩我和你一起去玩",
   "asr_breeze": "多毛毛",
@@ -1037,161 +1178,192 @@
     "level": 2.5
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "Whisper 語音辨識聽不出「躲貓貓」",
    "語音辨識把「躲貓貓」聽成不同聲調",
    "語音辨識出現重複幻覺，可能多唸或有雜音",
    "聲調有疑慮：「躲」的音高走向是平的，應該是第三聲（低）"
-  ]
+  ],
+  "status": "done"
  },
  "r192": {
   "verdict": "BAD",
-  "reason": "音檔幾乎沒有聲音",
+  "reason": "音檔幾乎沒有聲音（Freddy 本人錄音（第二批））",
   "chosen": "review/r192.mp3",
   "asr_whisper": "受討",
   "asr_breeze": "手套",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": null,
   "all_reasons": [
    "音檔幾乎沒有聲音"
-  ]
+  ],
+  "status": "done"
  },
  "r194": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「肉」；只有 1／2 個字能量到聲調，其餘切分不確定",
+  "reason": "Whisper 語音辨識聽不出「肉」；只有 1／2 個字能量到聲調，其餘切分不確定（Freddy 本人錄音（第二批））",
   "chosen": "review/r194.mp3",
   "asr_whisper": "周圓",
   "asr_breeze": "肉圓",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.5,
   "all_reasons": [
    "Whisper 語音辨識聽不出「肉」",
    "只有 1／2 個字能量到聲調，其餘切分不確定"
-  ]
+  ],
+  "status": "done"
  },
  "r196": {
   "verdict": "BAD",
-  "reason": "開頭像被切掉了",
+  "reason": "開頭像被切掉了（Freddy 本人錄音（第二批））",
   "chosen": "review/r196.mp3",
   "asr_whisper": "中雄",
   "asr_breeze": "忠雄",
   "tone_mismatch": [],
   "flags": [
-   "cut"
+   "cut",
+   "Freddy 本人錄音（第二批）"
   ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「棕」聽成相近的音（捲舌／平舌等），勉強通過",
    "語音辨識把「棕」聽成相近的音（捲舌／平舌等），勉強通過",
    "開頭像被切掉了"
-  ]
+  ],
+  "status": "done"
  },
  "r198": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「刺」；只有 1／2 個字能量到聲調，其餘切分不確定",
+  "reason": "Whisper 語音辨識聽不出「刺」；只有 1／2 個字能量到聲調，其餘切分不確定（Freddy 本人錄音（第二批））",
   "chosen": "review/r198.mp3",
   "asr_whisper": "字尾",
   "asr_breeze": "刺蝟",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.5,
   "all_reasons": [
    "Whisper 語音辨識聽不出「刺」",
    "只有 1／2 個字能量到聲調，其餘切分不確定"
-  ]
+  ],
+  "status": "done"
  },
  "r200": {
   "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「書」",
+  "reason": "兩個語音辨識都沒聽出「書」（Freddy 本人錄音（第二批））",
   "chosen": "review/r200.mp3",
   "asr_whisper": "出",
   "asr_breeze": "豬",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "兩個語音辨識都沒聽出「書」",
    "只有一個字，語音辨識和聲調都不夠可靠"
-  ]
+  ],
+  "status": "done"
  },
  "r202": {
   "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「沙」",
+  "reason": "兩個語音辨識都沒聽出「沙」（Freddy 本人錄音（第二批））",
   "chosen": "review/r202.mp3",
   "asr_whisper": "炸",
   "asr_breeze": "下",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "兩個語音辨識都沒聽出「沙」",
    "只有一個字，語音辨識和聲調都不夠可靠"
-  ]
+  ],
+  "status": "done"
  },
  "r204": {
   "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「乳」",
+  "reason": "兩個語音辨識都沒聽出「乳」（Freddy 本人錄音（第二批））",
   "chosen": "review/r204.mp3",
   "asr_whisper": "",
   "asr_breeze": "rule",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.0,
   "all_reasons": [
    "兩個語音辨識都沒聽出「乳」",
    "切不出每個字的位置，聲調沒辦法檢查",
    "只有一個字，語音辨識和聲調都不夠可靠"
-  ]
+  ],
+  "status": "done"
  },
  "r206": {
   "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「擦」",
+  "reason": "兩個語音辨識都沒聽出「擦」（Freddy 本人錄音（第二批））",
   "chosen": "review/r206.mp3",
   "asr_whisper": "他",
   "asr_breeze": "t 만나",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "兩個語音辨識都沒聽出「擦」",
    "只有一個字，語音辨識和聲調都不夠可靠"
-  ]
+  ],
+  "status": "done"
  },
  "r208": {
   "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「醋」；開頭像被切掉了",
+  "reason": "兩個語音辨識都沒聽出「醋」；開頭像被切掉了（Freddy 本人錄音（第二批））",
   "chosen": "review/r208.mp3",
   "asr_whisper": "吐",
   "asr_breeze": "2",
   "tone_mismatch": [],
   "flags": [
-   "cut"
+   "cut",
+   "Freddy 本人錄音（第二批）"
   ],
   "coverage": 1.0,
   "all_reasons": [
    "兩個語音辨識都沒聽出「醋」",
    "只有一個字，語音辨識和聲調都不夠可靠",
    "開頭像被切掉了"
-  ]
+  ],
+  "status": "done"
  },
  "r210": {
   "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「雜」",
+  "reason": "兩個語音辨識都沒聽出「雜」（Freddy 本人錄音（第二批））",
   "chosen": "review/r210.mp3",
   "asr_whisper": "打",
   "asr_breeze": "打",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.0,
   "all_reasons": [
    "兩個語音辨識都沒聽出「雜」",
    "只有 0／1 個字能量到聲調，其餘切分不確定",
    "只有一個字，語音辨識和聲調都不夠可靠"
-  ]
+  ],
+  "status": "done"
  },
  "W33": {
   "verdict": "OK",
@@ -1221,7 +1393,7 @@
  },
  "W35": {
   "verdict": "BAD",
-  "reason": "多個字聲調不對：「草」的音高走向是平的，應該是第三聲（低）；「莓」的音高走向像第四聲（下降），應該是第二聲（上升）",
+  "reason": "多個字聲調不對：「草」的音高走向是平的，應該是第三聲（低）；「莓」的音高走向像第四聲（下降），應該是第二聲（上升）（Freddy 本人錄音（第二批））",
   "chosen": "audio/草莓在哪裡？.mp3",
   "asr_whisper": "草莓在哪里?",
   "asr_breeze": "草莓在哪裡",
@@ -1249,15 +1421,18 @@
     "level": 1.8
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "多個字聲調不對：「草」的音高走向是平的，應該是第三聲（低）；「莓」的音高走向像第四聲（下降），應該是第二聲（上升）"
-  ]
+  ],
+  "status": "done"
  },
  "W36": {
   "verdict": "SUSPECT",
-  "reason": "聲調有疑慮：「巴」的音高走向是平的，應該是第一聲（高平）",
+  "reason": "聲調有疑慮：「巴」的音高走向是平的，應該是第一聲（高平）（Freddy 本人錄音（第二批））",
   "chosen": "audio/哪一個是嘴巴的.mp3",
   "asr_whisper": "那一个是嘴巴的",
   "asr_breeze": "那一個是嘴巴的",
@@ -1274,11 +1449,14 @@
     "level": -3.4
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.8,
   "all_reasons": [
    "聲調有疑慮：「巴」的音高走向是平的，應該是第一聲（高平）"
-  ]
+  ],
+  "status": "done"
  },
  "W37": {
   "verdict": "OK",
@@ -1308,21 +1486,24 @@
  },
  "r212": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「嶺」；語音辨識把「嶺」聽成不同聲調",
+  "reason": "Whisper 語音辨識聽不出「嶺」；語音辨識把「嶺」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r212.mp3",
   "asr_whisper": "白狐狸",
   "asr_breeze": "白胡靈",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "Whisper 語音辨識聽不出「嶺」",
    "語音辨識把「嶺」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r213": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「虎」；語音辨識把「白虎」聽成不同聲調",
+  "reason": "Whisper 語音辨識聽不出「虎」；語音辨識把「白虎」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r213.mp3",
   "asr_whisper": "點一點發涼的百貨零",
   "asr_breeze": "點一點發亮的百戶嶺",
@@ -1350,17 +1531,20 @@
     "level": 2.7
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "Whisper 語音辨識聽不出「虎」",
    "語音辨識把「白虎」聽成不同聲調",
    "聲調有疑慮：「點」的音高走向像第四聲（下降），應該是第三聲（低）；「點」的音高走向像第四聲（下降），應該是第三聲（低）"
-  ]
+  ],
+  "status": "done"
  },
  "r214": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「變變」聽成不同聲調",
+  "reason": "語音辨識把「變變」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r214.mp3",
   "asr_whisper": "你看鞭鞭在做什么呀",
   "asr_breeze": "你看邊邊在做什麼呀",
@@ -1377,31 +1561,37 @@
     "level": -12.5
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「變變」聽成不同聲調",
    "語音辨識把「變變」聽成不同聲調",
    "聲調有疑慮：「什」的音高走向像第四聲（下降），應該是第二聲（上升）"
-  ]
+  ],
+  "status": "done"
  },
  "r215": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「變椰」聽成不同聲調；語音辨識把「椰」聽成不同聲調",
+  "reason": "語音辨識把「變椰」聽成不同聲調；語音辨識把「椰」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r215.mp3",
   "asr_whisper": "便便愛扁莊 與傘和葉子來看",
   "asr_breeze": "便便愛便裝雨傘和葉子來看",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.82,
   "all_reasons": [
    "語音辨識把「變椰」聽成不同聲調",
    "語音辨識把「椰」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r216": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識結果有疑慮；聲調有疑慮：「變」的音高走向像第二聲（上升），應該是第四聲（下降）",
+  "reason": "語音辨識結果有疑慮；聲調有疑慮：「變」的音高走向像第二聲（上升），應該是第四聲（下降）（Freddy 本人錄音（第二批））",
   "chosen": "review/r216.mp3",
   "asr_whisper": "辯辯",
   "asr_breeze": "便便",
@@ -1418,16 +1608,19 @@
     "level": -2.6
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識結果有疑慮",
    "聲調有疑慮：「變」的音高走向像第二聲（上升），應該是第四聲（下降）"
-  ]
+  ],
+  "status": "done"
  },
  "r217": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「傘」聽成不同聲調；聲調有疑慮：「傘」的音高走向是平的，應該是第三聲（低）",
+  "reason": "語音辨識把「傘」聽成不同聲調；聲調有疑慮：「傘」的音高走向是平的，應該是第三聲（低）（Freddy 本人錄音（第二批））",
   "chosen": "review/r217.mp3",
   "asr_whisper": "找一找 余三在哪里",
   "asr_breeze": "找一找 雨傘在哪裡",
@@ -1444,12 +1637,15 @@
     "level": 4.2
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.88,
   "all_reasons": [
    "語音辨識把「傘」聽成不同聲調",
    "聲調有疑慮：「傘」的音高走向是平的，應該是第三聲（低）"
-  ]
+  ],
+  "status": "done"
  },
  "r218": {
   "verdict": "OK",
@@ -1466,7 +1662,7 @@
  },
  "r219": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「傘雨」聽成不同聲調",
+  "reason": "語音辨識把「傘雨」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r219.mp3",
   "asr_whisper": "余三德遇",
   "asr_breeze": "雨杉得玉",
@@ -1483,61 +1679,72 @@
     "level": 2.7
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「傘雨」聽成不同聲調",
    "語音辨識把「傘雨」聽成不同聲調",
    "聲調有疑慮：「傘」的音高走向是平的，應該是第三聲（低）"
-  ]
+  ],
+  "status": "done"
  },
  "r220": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「椰」；語音辨識把「椰椰」聽成不同聲調",
+  "reason": "Whisper 語音辨識聽不出「椰」；語音辨識把「椰椰」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r220.mp3",
   "asr_whisper": "也值得一言",
   "asr_breeze": "也值得耶",
   "tone_mismatch": [],
   "flags": [
-   "flat"
+   "flat",
+   "Freddy 本人錄音（第二批）"
   ],
   "coverage": 1.0,
   "all_reasons": [
    "Whisper 語音辨識聽不出「椰」",
    "語音辨識把「椰椰」聽成不同聲調",
    "整句音高起伏太小，聽起來可能很平板"
-  ]
+  ],
+  "status": "done"
  },
  "r221": {
   "verdict": "SUSPECT",
-  "reason": "Breeze 語音辨識聽不出「鵝」",
+  "reason": "Breeze 語音辨識聽不出「鵝」（Freddy 本人錄音（第二批））",
   "chosen": "review/r221.mp3",
   "asr_whisper": "那一個是鵝的",
   "asr_breeze": "那一個適合的",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.75,
   "all_reasons": [
    "Breeze 語音辨識聽不出「鵝」"
-  ]
+  ],
+  "status": "done"
  },
  "r222": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「傘」聽成不同聲調",
+  "reason": "語音辨識把「傘」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r222.mp3",
   "asr_whisper": "那一个是鱼3的",
   "asr_breeze": "那一個是餘三的",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「傘」聽成不同聲調",
    "語音辨識把「傘」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r223": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「嘻嘻出」；Breeze 語音辨識聽不出「嘻嘻」",
+  "reason": "Whisper 語音辨識聽不出「嘻嘻出」；Breeze 語音辨識聽不出「嘻嘻」（Freddy 本人錄音（第二批））",
   "chosen": "review/r223.mp3",
   "asr_whisper": "謝謝你忍得住我嗎 我是白狐琳的扁扁",
   "asr_breeze": "謝謝你忍得出我嗎我是白虎嶺的扁扁",
@@ -1566,17 +1773,20 @@
     "level": 3.4
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.71,
   "all_reasons": [
    "Whisper 語音辨識聽不出「嘻嘻出」",
    "Breeze 語音辨識聽不出「嘻嘻」",
    "聲調有疑慮：「是」的音高走向像第二聲（上升），應該是第四聲（下降）；「虎」的音高走向像第四聲（下降），應該是第二聲（上升）或第三聲（低）"
-  ]
+  ],
+  "status": "done"
  },
  "r224": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「你」；Breeze 語音辨識聽不出「你」",
+  "reason": "Whisper 語音辨識聽不出「你」；Breeze 語音辨識聽不出「你」（Freddy 本人錄音（第二批））",
   "chosen": "review/r224.mp3",
   "asr_whisper": "我人的呢?",
   "asr_breeze": "我人的呢",
@@ -1593,17 +1803,20 @@
     "level": -1.2
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "Whisper 語音辨識聽不出「你」",
    "Breeze 語音辨識聽不出「你」",
    "聲調有疑慮：「認」的音高走向像第二聲（上升），應該是第四聲（下降）"
-  ]
+  ],
+  "status": "done"
  },
  "r225": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「認」聽成不同聲調",
+  "reason": "語音辨識把「認」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r225.mp3",
   "asr_whisper": "快人出来了",
   "asr_breeze": "快人出來了",
@@ -1620,31 +1833,37 @@
     "level": 2.6
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「認」聽成不同聲調",
    "語音辨識把「認」聽成不同聲調",
    "聲調有疑慮：「出」的音高走向像第四聲（下降），應該是第一聲（高平）"
-  ]
+  ],
+  "status": "done"
  },
  "r226": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「嘻」；Breeze 語音辨識聽不出「嘻」",
+  "reason": "Whisper 語音辨識聽不出「嘻」；Breeze 語音辨識聽不出「嘻」（Freddy 本人錄音（第二批））",
   "chosen": "review/r226.mp3",
   "asr_whisper": "C,你忍不出来。",
   "asr_breeze": "C 你忍不出來",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.67,
   "all_reasons": [
    "Whisper 語音辨識聽不出「嘻」",
    "Breeze 語音辨識聽不出「嘻」"
-  ]
+  ],
+  "status": "done"
  },
  "r227": {
   "verdict": "BAD",
-  "reason": "多個字聲調不對：「被」的音高走向像第二聲（上升），應該是第四聲（下降）；「人」的音高走向像第四聲（下降），應該是第二聲（上升）",
+  "reason": "多個字聲調不對：「被」的音高走向像第二聲（上升），應該是第四聲（下降）；「人」的音高走向像第四聲（下降），應該是第二聲（上升）（Freddy 本人錄音（第二批））",
   "chosen": "review/r227.mp3",
   "asr_whisper": "啊 好多個悟空 我被砍穿了啦好啦 我不騙人了",
   "asr_breeze": "哇好多個悟空我被看穿了啦好啦我不騙人了",
@@ -1683,16 +1902,19 @@
     "level": -6.8
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.85,
   "all_reasons": [
    "Whisper 語音辨識聽不出「哇」",
    "多個字聲調不對：「被」的音高走向像第二聲（上升），應該是第四聲（下降）；「人」的音高走向像第四聲（下降），應該是第二聲（上升）"
-  ]
+  ],
+  "status": "done"
  },
  "r228": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「水」聽成不同聲調；聲調有疑慮：「去」的音高走向像第二聲（上升），應該是第四聲（下降）",
+  "reason": "語音辨識把「水」聽成不同聲調；聲調有疑慮：「去」的音高走向像第二聲（上升），應該是第四聲（下降）（Freddy 本人錄音（第二批））",
   "chosen": "review/r228.mp3",
   "asr_whisper": "謝謝你們陪我玩,我想去水蓮洞玩變裝",
   "asr_breeze": "謝謝你們陪我玩我想去雖聯動玩變裝",
@@ -1709,16 +1931,19 @@
     "level": -0.6
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.87,
   "all_reasons": [
    "語音辨識把「水」聽成不同聲調",
    "聲調有疑慮：「去」的音高走向像第二聲（上升），應該是第四聲（下降）"
-  ]
+  ],
+  "status": "done"
  },
  "r229": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「白虎嶺過」聽成不同聲調；語音辨識把「嶺過關」聽成不同聲調",
+  "reason": "語音辨識把「白虎嶺過」聽成不同聲調；語音辨識把「嶺過關」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r229.mp3",
   "asr_whisper": "百戶林國關",
   "asr_breeze": "白虎林果館",
@@ -1735,17 +1960,20 @@
     "level": -3.1
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「白虎嶺過」聽成不同聲調",
    "語音辨識把「嶺過關」聽成不同聲調",
    "聲調有疑慮：「關」的音高走向是平的，應該是第一聲（高平）"
-  ]
+  ],
+  "status": "done"
  },
  "r230": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「傘轉」聽成不同聲調；語音辨識把「傘」聽成不同聲調",
+  "reason": "語音辨識把「傘轉」聽成不同聲調；語音辨識把「傘」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r230.mp3",
   "asr_whisper": "嘶嘶嘶小三钻圈圈",
   "asr_breeze": "撕撕撕小三轉圈圈",
@@ -1762,17 +1990,20 @@
     "level": -2.3
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「傘轉」聽成不同聲調",
    "語音辨識把「傘」聽成不同聲調",
    "聲調有疑慮：「圈」的音高走向像第四聲（下降），應該是第一聲（高平）"
-  ]
+  ],
+  "status": "done"
  },
  "r231": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「小游游游」；語音辨識把「魚游游游」聽成不同聲調",
+  "reason": "Whisper 語音辨識聽不出「小游游游」；語音辨識把「魚游游游」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r231.mp3",
   "asr_whisper": "鱼 鱼 鱼笑语哟哟哟",
   "asr_breeze": "咦咦咦咦咦咦小雨又又有",
@@ -1789,103 +2020,124 @@
     "level": -8.6
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.6,
   "all_reasons": [
    "Whisper 語音辨識聽不出「小游游游」",
    "語音辨識把「魚游游游」聽成不同聲調",
    "聲調有疑慮：「游」的音高走向像第四聲（下降），應該是第二聲（上升）"
-  ]
+  ],
+  "status": "done"
  },
  "r232": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「游」聽成不同聲調",
+  "reason": "語音辨識把「游」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/r232.mp3",
   "asr_whisper": "鵝 鵝 鵝白鵝又過來",
   "asr_breeze": "呃白鵝又過來",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「游」聽成不同聲調",
    "語音辨識把「游」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "r233": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「椰」聽成不同聲調；Breeze 語音辨識聽不出「圓」",
+  "reason": "語音辨識把「椰」聽成不同聲調；Breeze 語音辨識聽不出「圓」（Freddy 本人錄音（第二批））",
   "chosen": "review/r233.mp3",
   "asr_whisper": "A A A 也自圆又圆",
   "asr_breeze": "欸欸欸也自圓有餘",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.5,
   "all_reasons": [
    "語音辨識把「椰」聽成不同聲調",
    "Breeze 語音辨識聽不出「圓」",
    "只有 2／4 個字能量到聲調，其餘切分不確定"
-  ]
+  ],
+  "status": "done"
  },
  "r234": {
   "verdict": "BAD",
-  "reason": "兩個語音辨識都聽不懂這句，可能念錯",
+  "reason": "兩個語音辨識都聽不懂這句，可能念錯（Freddy 本人錄音（第二批））",
   "chosen": "review/r234.mp3",
   "asr_whisper": "死挂",
   "asr_breeze": "死掛",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.5,
   "all_reasons": [
    "兩個語音辨識都聽不懂這句，可能念錯",
    "只有 1／2 個字能量到聲調，其餘切分不確定"
-  ]
+  ],
+  "status": "done"
  },
  "r236": {
   "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「魚」",
+  "reason": "兩個語音辨識都沒聽出「魚」（Freddy 本人錄音（第二批））",
   "chosen": "review/r236.mp3",
   "asr_whisper": "",
   "asr_breeze": "3",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.0,
   "all_reasons": [
    "兩個語音辨識都沒聽出「魚」",
    "切不出每個字的位置，聲調沒辦法檢查",
    "只有一個字，語音辨識和聲調都不夠可靠"
-  ]
+  ],
+  "status": "done"
  },
  "r238": {
   "verdict": "BAD",
-  "reason": "兩個語音辨識都沒聽出「蛾」",
+  "reason": "兩個語音辨識都沒聽出「蛾」（Freddy 本人錄音（第二批））",
   "chosen": "review/r238.mp3",
   "asr_whisper": "啊",
   "asr_breeze": "嗯",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "兩個語音辨識都沒聽出「蛾」",
    "只有一個字，語音辨識和聲調都不夠可靠"
-  ]
+  ],
+  "status": "done"
  },
  "r240": {
   "verdict": "SUSPECT",
-  "reason": "Whisper 語音辨識聽不出「葉」；Breeze 語音辨識聽不出「葉子」",
+  "reason": "Whisper 語音辨識聽不出「葉」；Breeze 語音辨識聽不出「葉子」（Freddy 本人錄音（第二批））",
   "chosen": "review/r240.mp3",
   "asr_whisper": "鞋子",
   "asr_breeze": "切 切 切",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "Whisper 語音辨識聽不出「葉」",
    "Breeze 語音辨識聽不出「葉子」"
-  ]
+  ],
+  "status": "done"
  },
  "r242": {
   "verdict": "BAD",
-  "reason": "開頭像被切掉了",
+  "reason": "開頭像被切掉了（Freddy 本人錄音（第二批））",
   "chosen": "review/r242.mp3",
   "asr_whisper": "素",
   "asr_breeze": "素",
@@ -1903,7 +2155,8 @@
    }
   ],
   "flags": [
-   "cut"
+   "cut",
+   "Freddy 本人錄音（第二批）"
   ],
   "coverage": 1.0,
   "all_reasons": [
@@ -1912,78 +2165,94 @@
    "聲調有疑慮：「蘇」的音高走向像第四聲（下降），應該是第一聲（高平）",
    "只有一個字，語音辨識和聲調都不夠可靠",
    "開頭像被切掉了"
-  ]
+  ],
+  "status": "done"
  },
  "r244": {
   "verdict": "BAD",
-  "reason": "兩個語音辨識都聽不懂這句，可能念錯",
+  "reason": "兩個語音辨識都聽不懂這句，可能念錯（Freddy 本人錄音（第二批））",
   "chosen": "review/r244.mp3",
   "asr_whisper": "啥",
   "asr_breeze": "sat",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "兩個語音辨識都聽不懂這句，可能念錯",
    "只有一個字，語音辨識和聲調都不夠可靠"
-  ]
+  ],
+  "status": "done"
  },
  "r246": {
   "verdict": "BAD",
-  "reason": "兩個語音辨識都聽不懂這句，可能念錯",
+  "reason": "兩個語音辨識都聽不懂這句，可能念錯（Freddy 本人錄音（第二批））",
   "chosen": "review/r246.mp3",
   "asr_whisper": "哥",
   "asr_breeze": "哥",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "兩個語音辨識都聽不懂這句，可能念錯"
-  ]
+  ],
+  "status": "done"
  },
  "r248": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識結果有疑慮",
+  "reason": "語音辨識結果有疑慮（Freddy 本人錄音（第二批））",
   "chosen": "review/r248.mp3",
   "asr_whisper": "和",
   "asr_breeze": "和",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識結果有疑慮"
-  ]
+  ],
+  "status": "done"
  },
  "r250": {
   "verdict": "BAD",
-  "reason": "音檔幾乎沒有聲音",
+  "reason": "音檔幾乎沒有聲音（Freddy 本人錄音（第二批））",
   "chosen": "review/r250.mp3",
   "asr_whisper": "哼",
   "asr_breeze": "Hm.",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": null,
   "all_reasons": [
    "音檔幾乎沒有聲音"
-  ]
+  ],
+  "status": "done"
  },
  "r252": {
   "verdict": "SUSPECT",
-  "reason": "Breeze 語音辨識聽不出「樂」；只有一個字，語音辨識和聲調都不夠可靠",
+  "reason": "Breeze 語音辨識聽不出「樂」；只有一個字，語音辨識和聲調都不夠可靠（Freddy 本人錄音（第二批））",
   "chosen": "review/r252.mp3",
   "asr_whisper": "了",
   "asr_breeze": "B",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "Breeze 語音辨識聽不出「樂」",
    "只有一個字，語音辨識和聲調都不夠可靠"
-  ]
+  ],
+  "status": "done"
  },
  "W39": {
   "verdict": "SUSPECT",
-  "reason": "聲調有疑慮：「變」的音高走向像第二聲（上升），應該是第四聲（下降）",
+  "reason": "聲調有疑慮：「變」的音高走向像第二聲（上升），應該是第四聲（下降）（Freddy 本人錄音（第二批））",
   "chosen": "audio/這一關，你和悟空一起認出變變。.mp3",
   "asr_whisper": "這一關 你和悟空一起認出辯辯",
   "asr_breeze": "這一關 你和悟空一起認出變變",
@@ -2000,11 +2269,14 @@
     "level": -1.5
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.92,
   "all_reasons": [
    "聲調有疑慮：「變」的音高走向像第二聲（上升），應該是第四聲（下降）"
-  ]
+  ],
+  "status": "done"
  },
  "W40": {
   "verdict": "OK",
@@ -2034,50 +2306,58 @@
  },
  "W42": {
   "verdict": "SUSPECT",
-  "reason": "開頭可能被切到",
+  "reason": "開頭可能被切到（Freddy 本人錄音（第二批））",
   "chosen": "audio/哎呀，被看穿了！.mp3",
   "asr_whisper": "哎呀,被看穿了",
   "asr_breeze": "哎呀 被看穿了",
   "tone_mismatch": [],
   "flags": [
-   "cut"
+   "cut",
+   "Freddy 本人錄音（第二批）"
   ],
   "coverage": 1.0,
   "all_reasons": [
    "開頭可能被切到"
-  ]
+  ],
+  "status": "done"
  },
  "L8-01": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「熄花」聽成不同聲調；語音辨識把「熄」聽成不同聲調",
+  "reason": "語音辨識把「熄花」聽成不同聲調；語音辨識把「熄」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/l8/L8-01.mp3",
   "asr_whisper": "這一關你和悟空一起洗火化",
   "asr_breeze": "這一關 你和 悟空一起洗火花",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.75,
   "all_reasons": [
    "語音辨識把「熄花」聽成不同聲調",
    "語音辨識把「熄」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "L8-02": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「號」聽成不同聲調",
+  "reason": "語音辨識把「號」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/l8/L8-02.mp3",
   "asr_whisper": "好山",
   "asr_breeze": "好山",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 1.0,
   "all_reasons": [
    "語音辨識把「號」聽成不同聲調",
    "語音辨識把「號」聽成不同聲調"
-  ]
+  ],
+  "status": "done"
  },
  "L8-03": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「號山」聽成不同聲調",
+  "reason": "語音辨識把「號山」聽成不同聲調（Freddy 本人錄音（第二批））",
   "chosen": "review/l8/L8-03.mp3",
   "asr_whisper": "點一點發亮的好閃",
   "asr_breeze": "點一點發亮的好善",
@@ -2094,13 +2374,16 @@
     "level": -4.5
    }
   ],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.86,
   "all_reasons": [
    "語音辨識把「號山」聽成不同聲調",
    "語音辨識把「號山」聽成不同聲調",
    "聲調有疑慮：「山」的音高走向像第四聲（下降），應該是第一聲（高平）"
-  ]
+  ],
+  "status": "done"
  },
  "L8-04": {
   "verdict": "OK",
@@ -2117,337 +2400,398 @@
  },
  "L8-05": {
   "verdict": "SUSPECT",
-  "reason": "語音辨識把「火火小杯桃」聽成不同聲調；Breeze 語音辨識聽不出「火火」",
+  "reason": "語音辨識把「火火小杯桃」聽成不同聲調；Breeze 語音辨識聽不出「火火」（Freddy 本人錄音（第二批））",
   "chosen": "review/l8/L8-05.mp3",
   "asr_whisper": "霍霍愛玩笑火花 貝茲和套子來看",
   "asr_breeze": "愛玩笑火花北子和桃子來看",
   "tone_mismatch": [],
-  "flags": [],
+  "flags": [
+   "Freddy 本人錄音（第二批）"
+  ],
   "coverage": 0.58,
   "all_reasons": [
    "語音辨識把「火火小杯桃」聽成不同聲調",
    "Breeze 語音辨識聽不出「火火」",
    "只有 7／12 個字能量到聲調，其餘切分不確定"
-  ]
+  ],
+  "status": "done"
  },
  "L8-06": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-07": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-08": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-09": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-10": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-11": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-12": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-13": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-14": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-15": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-16": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-17": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-18": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-19": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-20": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-21": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-22": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-23": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-24": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-25": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-26": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-27": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-28": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-29": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-30": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-31": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-32": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-33": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "L8-34": {
   "verdict": "BAD",
-  "reason": "還沒有 AI 錄音，遊戲目前用手機語音",
+  "reason": "還沒有 AI 錄音，遊戲目前用手機語音（Freddy 本人錄音（第二批））",
   "chosen": null,
   "asr_whisper": null,
   "asr_breeze": null,
   "tone_mismatch": [],
   "flags": [
-   "no_audio"
-  ]
+   "no_audio",
+   "Freddy 本人錄音（第二批）"
+  ],
+  "status": "done"
  },
  "W15": {
   "verdict": "BAD",
