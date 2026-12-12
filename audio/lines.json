@@ -1033,7 +1033,8 @@
       "used_as": "爬山第 4 格答對",
       "kind": "dialogue",
       "level": 2,
-      "voice": "Yui eleven_multilingual_v2 c4（pron-check PASS 勉強：爬 聽成 pa4，建議聽，v1.4.18）"
+      "voice": "Yui eleven_multilingual_v2 c4（pron-check PASS 勉強：爬 聽成 pa4，建議聽，v1.4.18）",
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "我看到符咒了！",
@@ -1041,7 +1042,8 @@
       "used_as": "爬山第 6 格答對",
       "kind": "dialogue",
       "level": 2,
-      "voice": "Yui eleven_multilingual_v2 c5（pron-check PASS 勉強：咒 聽成 zhou1，建議聽，v1.4.18）"
+      "voice": "Yui eleven_multilingual_v2 c5（pron-check PASS 勉強：咒 聽成 zhou1，建議聽，v1.4.18）",
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "到山頂了！",
@@ -1089,7 +1091,8 @@
       "used_as": "第3關：教學3",
       "kind": "sentence",
       "level": 3,
-      "voice": "Yui eleven_multilingual_v2 (pron-check PASS, v1.4.15)"
+      "voice": "Yui eleven_multilingual_v2 (pron-check PASS, v1.4.15)",
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "老虎在哪裡？",
@@ -1137,8 +1140,7 @@
       "used_as": "第3關：拼音 ㄉㄚ",
       "kind": "sentence",
       "level": 3,
-      "no_mp3": true,
-      "note": "v1.4.18 已有 6 個以上候選仍 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "兔",
@@ -1146,8 +1148,7 @@
       "used_as": "第3關：拼音 ㄊㄨ",
       "kind": "sentence",
       "level": 3,
-      "no_mp3": true,
-      "note": "v1.4.18 已有 6 個以上候選仍 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "梨",
@@ -1155,8 +1156,7 @@
       "used_as": "第3關：拼音 ㄌㄧ",
       "kind": "sentence",
       "level": 3,
-      "no_mp3": true,
-      "note": "v1.4.18 已有 6 個以上候選仍 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "拿",
@@ -1164,8 +1164,7 @@
       "used_as": "第3關：拼音 ㄋㄚ",
       "kind": "sentence",
       "level": 3,
-      "no_mp3": true,
-      "note": "v1.4.18 已有 6 個以上候選仍 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "泥",
@@ -1173,8 +1172,7 @@
       "used_as": "第3關：拼音 ㄋㄧ",
       "kind": "sentence",
       "level": 3,
-      "no_mp3": true,
-      "note": "v1.4.18 已有 6 個以上候選仍 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "路",
@@ -1190,7 +1188,8 @@
       "used_as": "第3關：兒歌",
       "kind": "sentence",
       "level": 3,
-      "voice": "Yui eleven_multilingual_v2 文本 c5 ＋ 教育部ㄉ×3 拼接（pron-check PASS 勉強，建議聽，v1.4.18）"
+      "voice": "Yui eleven_multilingual_v2 文本 c5 ＋ 教育部ㄉ×3 拼接（pron-check PASS 勉強，建議聽，v1.4.18）",
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "ㄊㄊㄊ，兔子跳跳跳",
@@ -1206,7 +1205,8 @@
       "used_as": "第3關：兒歌",
       "kind": "sentence",
       "level": 3,
-      "voice": "Yui eleven_multilingual_v2 文本 c5 ＋ 教育部ㄋ×3 拼接（pron-check PASS，v1.4.18）"
+      "voice": "Yui eleven_multilingual_v2 文本 c5 ＋ 教育部ㄋ×3 拼接（pron-check PASS，v1.4.18）",
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "ㄌㄌㄌ，老虎吼吼吼",
@@ -1214,8 +1214,7 @@
       "used_as": "第3關：兒歌",
       "kind": "sentence",
       "level": 3,
-      "no_mp3": true,
-      "note": "v1.4.18 已有 6 個以上候選仍 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "嘻嘻，我是鷹愁澗的水水！想過河？先陪我玩注音遊戲！",
@@ -1223,8 +1222,7 @@
       "used_as": "第3關：對戰開場",
       "kind": "sentence",
       "level": 3,
-      "no_mp3": true,
-      "note": "v1.4.18 已有 6 個以上候選仍 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "踩荷葉，跳過去！",
@@ -1232,8 +1230,7 @@
       "used_as": "第3關：過河第2格",
       "kind": "sentence",
       "level": 3,
-      "no_mp3": true,
-      "note": "v1.4.18 已有 6 個以上候選仍 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "嘻，我的水花好玩吧！",
@@ -1241,8 +1238,7 @@
       "used_as": "第3關：過河第4格",
       "kind": "sentence",
       "level": 3,
-      "no_mp3": true,
-      "note": "v1.4.18 已有 6 個以上候選仍 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "快到小島了！",
@@ -1250,8 +1246,7 @@
       "used_as": "第3關：過河第6格",
       "kind": "sentence",
       "level": 3,
-      "no_mp3": true,
-      "note": "v1.4.18 已有 6 個以上候選仍 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "到小島了！",
@@ -1259,8 +1254,7 @@
       "used_as": "第3關：過河第8格",
       "kind": "sentence",
       "level": 3,
-      "no_mp3": true,
-      "note": "v1.4.18 已有 6 個以上候選仍 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "哇，好多個悟空！水花都停了！好啦好啦，我認輸了！",
@@ -1268,7 +1262,8 @@
       "used_as": "第3關：結局",
       "kind": "sentence",
       "level": 3,
-      "voice": "Yui eleven_multilingual_v2 (pron-check PASS, v1.4.15)"
+      "voice": "Yui eleven_multilingual_v2 (pron-check PASS, v1.4.15)",
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "對不起，我來載你們。",
@@ -1292,7 +1287,8 @@
       "used_as": "第3關：過關",
       "kind": "sentence",
       "level": 3,
-      "voice": "Yui eleven_multilingual_v2 (pron-check PASS, c3, v1.4.16)"
+      "voice": "Yui eleven_multilingual_v2 (pron-check PASS, c3, v1.4.16)",
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "阿姨",
@@ -1300,7 +1296,8 @@
       "used_as": "第2關 ㄚ 例詞（目前遊戲不會念）",
       "kind": "word",
       "level": 2,
-      "voice": "Yui eleven_multilingual_v2 (pron-check PASS 勉強, c3, v1.4.17；短音節建議聽)"
+      "voice": "Yui eleven_multilingual_v2 (pron-check PASS 勉強, c3, v1.4.17；短音節建議聽)",
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "風箏",
@@ -1316,8 +1313,7 @@
       "used_as": "第2關 ㄛ 例詞（目前遊戲不會念）",
       "kind": "word",
       "level": 2,
-      "no_mp3": true,
-      "note": "v1.4.18 已有 6 個以上候選仍 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "ㄍㄍㄍ，狗狗汪汪汪",
@@ -1325,8 +1321,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "song",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "ㄎㄎㄎ，恐龍大聲吼",
@@ -1334,8 +1329,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "song",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "ㄏㄏㄏ，蝴蝶飛呀飛",
@@ -1343,7 +1337,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "song",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "ㄐㄐㄐ，雞蛋圓又圓",
@@ -1351,8 +1345,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "song",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "你看，呼嚕嚕在做什麼呀？",
@@ -1360,7 +1353,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "別跑！",
@@ -1368,8 +1361,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "別跑，我們玩注音！",
@@ -1377,8 +1369,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "卡",
@@ -1386,7 +1377,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "呼",
@@ -1394,8 +1385,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "呼——別吵我睡覺！",
@@ -1403,7 +1393,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.24 接入 c2（pron-check 兩家 ASR 吻合 PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "呼嚕嚕",
@@ -1411,8 +1401,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "呼嚕嚕在哪裡？",
@@ -1420,7 +1409,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "呼嚕嚕愛睡覺，狗狗叫他快來看。",
@@ -1428,7 +1417,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "呼嚕嚕的呼",
@@ -1436,8 +1425,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "呼嚕嚕跑不動了！好啦，有包子我就去。",
@@ -1445,7 +1433,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "呼嚕嚕，等一下！",
@@ -1453,7 +1441,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "哈",
@@ -1461,8 +1449,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "哪一個是狗狗的",
@@ -1470,7 +1457,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "哪一個是蝴蝶的",
@@ -1478,7 +1465,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.24 接入 c2（pron-check 兩家 ASR 吻合 PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "哭",
@@ -1486,8 +1473,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "差一點點！再聽一次，你可以的～",
@@ -1495,7 +1481,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "快追上了！",
@@ -1503,7 +1489,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "我是八戒，包子要給我喔。",
@@ -1511,8 +1497,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "我看到他的尾巴了！",
@@ -1520,7 +1505,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "找一找，狗狗在哪裡？",
@@ -1528,7 +1513,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.24 接入 c2（pron-check 兩家 ASR 吻合 PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "橘子",
@@ -1536,8 +1521,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "火車",
@@ -1545,7 +1529,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "狗狗的狗",
@@ -1553,7 +1537,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "菜園",
@@ -1561,8 +1545,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "褲子",
@@ -1570,7 +1553,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "追到了！",
@@ -1578,7 +1561,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "這一關，你和悟空一起追呼嚕嚕。",
@@ -1586,7 +1569,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "雞",
@@ -1594,8 +1577,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "高老莊",
@@ -1603,8 +1585,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "高老莊過關！",
@@ -1612,7 +1593,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "鴿子",
@@ -1620,8 +1601,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "點一點發亮的高老莊",
@@ -1629,7 +1609,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "note": "v1.4.23 接入 c1（pron-check PASS）"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "鼓",
@@ -1637,8 +1617,7 @@
       "used_as": "第4關（見 design/level4-voice-list.md）",
       "kind": "sentence",
       "level": 4,
-      "no_mp3": true,
-      "note": "v1.4.24：c1＋c2 皆 SUSPECT／FAIL，未接入，待 Freddy 在 review.html 聽；暫退回瀏覽器語音"
+      "note": "v1.4.33：Freddy 本人錄音"
     },
     {
       "key": "師父，我來幫忙挑東西。",

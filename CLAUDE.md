@@ -110,3 +110,7 @@
 - 熄火花：`L.river.kind==='spark'`（`sparkHTML`/`sparkDrop`/`sparkPoke`，沿用拆裝扮骨架）。8 顆小火花（`.sp-spark`，閃亮亮的假火，不燙）；答對沙僧潑水熄一顆（`.out`，山路變亮）；答錯當前這顆劈啪變大（`.wob`）、悟空「再潑一次。」，已熄不重新點燃。**實作對應：8 題熄火花＋2 題仙女棒越變越小（`#sparkler[data-left]` 2→0）＋念經＝11 題**（故事的「後 3 題」）。`#rwk[data-pos]`＝已熄顆數。
 - 結局 `huoEnding()`（phase `huo`）：「好啦，我不玩火花了。」→ 火火拿小燈 → 印章＋「小火花」貼紙＋「小水桶」貼紙（紀念品，存檔 id「小水桶」）；火火進水簾洞（`MON_IN_CAVE.huo`），隊伍不新增人。
 - 語音全是瀏覽器語音（`design/level8-voice-list.md`）；美術全是占位（`tools-l8/make_placeholders.py`），缺圖見 `design/level8-art-todo.md`。測試：`SHOT_DIR=… node tests/e2e-level8.mjs`；`e2e-level7.mjs` 末段改為第 8 站解鎖。
+
+## Freddy 自錄語音（v1.4.33-test）
+- Freddy 本人錄的第 2–4 關 58 條（record.html 錄、wav 在 `/workspace/recordings/freddy-l2-4-wav/`）已覆蓋／新增為 `audio/<key>.mp3`（含原本退回 TTS 的 噢、阿姨、到小島了！、菜園 等）；`audio/lines.json` 的 note 為「v1.4.33：Freddy 本人錄音」。真人聲，不因發音拒收，不要重生成。
+- 匯入腳本（可重跑）：`tools/pron-check/.venv/bin/python tools/import-freddy-recordings.py`（loudnorm 兩段式 −19 LUFS／TP −2；<0.6 秒用 RMS 增益；句尾補 0.1 秒；64 kbps 單聲道 44.1k；順便跑兩家 ASR）。報告 `/tmp/xiyouji-level3/record-l24-check.md`（＋`.json`）。原始 wav 不進 repo。
