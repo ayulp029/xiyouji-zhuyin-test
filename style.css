@@ -181,7 +181,7 @@ img.stamp.mini{width:96px;height:96px}div.stamp.mini{font-size:3rem}
 /* 減少動態：關掉待機/循環動畫，動作改成很短的淡入淡出 */
 @media (prefers-reduced-motion: reduce){
  .nudge{animation:none!important;outline:6px solid #f1b31c}
- .wk-sway,.wk-body,.lid,.mon-float,.clone img,.arena.spin .ring,.arena.spin .clone-spin,.choice.glow,.mapimg .station.open,.swoosh,.wind,.wk-hair{animation:none!important}
+ .wk-sway,.wk-body,.lid,.mon-float,.clone img,.arena.spin .ring,.arena.spin .clone-spin,.choice.glow,.mapimg .station.open,.stn.target .dot,.swoosh,.wind,.wk-hair{animation:none!important}
  .swoosh,.wind,.wk-hair{display:none}
  .wk-act.jump,.wk-act.confused,.wk-act.pluck,.wk-act.blow,.mon-act.roar,.mon-act.mock,.clone.new .clone-pop,.fly{animation:none}
  .fly{display:none}
@@ -518,3 +518,33 @@ body.spark-bg{background-color:#f1dfb8}
 @media (prefers-reduced-motion:reduce){ .sp-spark,.sp-spark.wob,.sp-wand{transition:none;animation:none}.sp-water.on{animation:none;opacity:1} }
 
 .testbanner{position:fixed;top:4px;left:50%;transform:translateX(-50%);z-index:5;background:#fff3b0;border:2px solid #e0a800;color:#5a3300;font-size:.8rem;padding:2px 10px;border-radius:12px;pointer-events:none}
+
+/* ===== v1.4.39 長卷捲動大地圖 ===== */
+body.map-bg{background:#e9c98a;background-image:none}
+body.map-bg #app{padding:0 0 env(safe-area-inset-bottom);gap:0;justify-content:flex-start;min-height:100vh;min-height:100dvh;display:block}
+body.map-bg #app>:first-child{margin-top:0}
+body.map-bg #app>:last-child{margin-bottom:0}
+.maptop{position:fixed;top:0;left:0;right:0;z-index:15;padding:calc(6px + env(safe-area-inset-top)) 8px 0;pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:2px}
+.maptop h1{font-size:1.25rem;background:rgba(255,246,224,.92);border:3px solid #c8a060;border-radius:16px;padding:2px 16px;text-shadow:none}
+.maptop .testbanner{position:static;transform:none}
+.scrollmap{position:relative;width:min(100vw,600px);margin:0 auto;background-size:100% 100%;background-repeat:no-repeat;box-shadow:0 0 18px rgba(80,40,0,.35);-webkit-overflow-scrolling:touch;touch-action:pan-y}
+.station.stn{position:absolute;transform:translate(-50%,-50%);padding:0;margin:0;min-height:0;width:44px;height:44px;background:none;border:none;box-shadow:none;border-radius:0;color:#5a3300;cursor:pointer;font-size:1rem;z-index:2}
+.stn .dot{position:absolute;inset:0;border-radius:50%;background:#f2b53a;border:4px solid #fff;box-shadow:0 3px 0 rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;font-size:1.1rem;overflow:hidden}
+.stn .dot b{font-size:1.2rem;color:#5a3300}
+.stn .st-ico{width:30px;height:30px;object-fit:contain;vertical-align:middle}
+.stn.locked{cursor:default}.stn.locked .dot{background:#b7b0a2;border-color:#e4ddd0;filter:grayscale(1);opacity:.9}
+.stn.target .dot{animation:glow 1.2s infinite}
+.stn .tag{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,246,224,.95);border:2px solid #c8a060;border-radius:12px;padding:1px 8px 2px;white-space:nowrap;line-height:1.15;font-weight:bold;font-size:.95rem}
+.stn.r .tag{left:52px}.stn.l .tag{right:52px}
+.stn.locked .tag{background:rgba(220,214,200,.92);color:#8a8478;border-color:#bdb6a6}
+.stn .tag small{font-size:.8rem;margin-left:3px}
+.stn .peaches{display:block;margin-top:0}.stn .peaches .pc{font-size:.8rem}
+.wktok{position:absolute;transform:translate(-50%,-100%);z-index:3;pointer-events:none;margin-top:-18px;display:flex;align-items:flex-end;flex-direction:row-reverse}
+.wktok.walking{filter:drop-shadow(0 4px 3px rgba(0,0,0,.3))}
+.wktok .party{position:static;display:flex;flex-direction:row-reverse;align-items:flex-end;pointer-events:none}
+.wktok .pm{position:static;transform:none;height:56px;aspect-ratio:auto;display:block}
+.wktok .party .pm,.wktok .party .pm.bajie,.wktok .party .pm.wujing,.wktok .party .pm.tang,.wktok .party .pm.tang.horse{height:44px;margin-right:-10px;aspect-ratio:auto;opacity:1}
+.wktok .party .pm:first-child{height:56px;margin-right:0}
+.wktok .pm>img{height:100%;width:auto}
+body.map-bg .cave-mouth{top:auto;bottom:calc(10px + env(safe-area-inset-bottom));right:8px;min-width:68px;min-height:68px;font-size:1.4rem;line-height:1.1;border-width:4px;padding:2px 6px;opacity:.95}
+body.map-bg .cave-mouth span{font-size:.85rem}body.map-bg .cave-mouth small{font-size:.75rem}

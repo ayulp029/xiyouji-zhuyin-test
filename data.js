@@ -48,7 +48,17 @@ const WK_EYES = { stand:[[42.4,26.0,13.8,7.8],[69.2,25.2,12.7,8.4]], point:[[32.
 // 吹毫毛的起點（%，cast 姿勢手指拿毫毛的位置）
 const WK_MOUTH = { cast:[60,38] };
 // 地圖站點位置（%，對應 map-10.svg；換地圖時調這裡）
-const MAP_POS=[[30,93],[68,83],[32,72],[66,62],[34,52],[66,42],[32,32],[68,22],[36,13],[56,5]]; // 對應 img/map-10.svg 的路線（tools-l3/make_placeholders.py 的 MAP_POS 要一致）
+// ===== 大地圖（v1.4.39 長卷捲動地圖）=====
+// 座標全是「相對地圖圖片」的百分比 [x, y]（0–100，左上為原點）。換毛毛的圖後只要調這裡，不必改程式。
+// MAP_CFG.bg：地圖底圖（比例 MAP_CFG.w×h）。占位＝img/map-scroll.svg（tools-map/make_map_scroll.py 讀本檔的 MAP_ROAD 畫路）；
+//   毛毛的圖到了：放 img/map-scroll.jpg，把 bg 改成 'img/map-scroll.jpg'，w/h 填實際像素（比例約 1:3）。
+// MAP_ROAD：道路路徑點，由下（花果山）往上（雷音寺）；悟空沿這條折線走。
+// MAP_STATIONS_AT：第 i 站在 MAP_ROAD 的第幾個點（站點座標＝該路徑點；標籤放左或右由 side 決定：1 右、-1 左）。
+const MAP_CFG={ bg:'img/map-scroll.svg', w:1080, h:3240 };
+const MAP_ROAD=[[28,94],[50,93],[72,90],[74,85],[60,81],[34,79],[26,75],[34,71],[60,69],[74,66],[66,62],[40,60],[26,57],[32,53],[58,51],[74,48],[66,44],[40,42],[26,39],[34,35],[60,33],[74,30],[66,25],[44,23],[30,20],[38,15],[60,12],[68,8]];
+const MAP_STATIONS_AT=[0,3,6,9,12,15,18,21,24,27];
+const MAP_SIDE=[1,-1,1,-1,1,-1,1,-1,1,-1];
+const MAP_POS=MAP_STATIONS_AT.map(k=>MAP_ROAD[k]); // 第 i 站座標（相對地圖圖片 %）
 const STATIONS = ['花果山','五指山','鷹愁澗','高老莊','流沙河','五莊觀','白虎嶺','號山','火焰山','雷音寺']; // 10 站（design/story-levels.md 已決定）
 const LEVEL1 = {
   id: 1, name: '花果山', syms: ['ㄧ','ㄨ','ㄅ','ㄇ'], bg: IMG.bg, bgBattle: IMG.bgBattle,

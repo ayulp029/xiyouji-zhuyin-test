@@ -125,3 +125,10 @@
 - **v1.4.37-test 美術貼合小修正**：第 7 關裝扮道具改放進 `.mon-float`（隨變變搖擺一起動；原本在搖擺層外，臉一晃就對不上）。量測 `bian-normal.png`（421×512）：兩眼中心 (143,153)、(243,156.7)→臉中線 x≈46%、眼線 y≈30.3%（身體中線 50%）。`DRESS_POS` 新值：hat 48,6／flower 72,9／glasses 46,30.3／moustache 45,40.5／scarf 49,56／bow 24,14（bag、gloves 不變）。第 6 關樹上參參 `scale(.62)`→`.82`。`bian-dress-girl/grandma/grandpa.png` 仍不接入。
 
 - **v1.4.38-test 測試版全關卡解鎖**：`game.js` 的 `TEST_UNLOCK_ALL = /-test$/.test(meta app-version)`；為真時 `isOpen` 對所有「有 LEVELS 資料」的站（第 1–8 關）回傳 true，第 9、10 站仍鎖。地圖頂端顯示「測試模式：全部關卡已解鎖」（`.testbanner`，pointer-events:none）；關卡選單的「對戰場」在測試模式也直接顯示。正式版（版本不以 -test 結尾）行為不變。不動存檔與錄音資料。合併正式版時版本號不帶 -test 即自動恢復鎖關。
+
+## 大地圖改版（v1.4.39-test）
+- 地圖畫面（`game.js mapScreen`）改成一張很高的長卷（`.scrollmap`，寬 min(100vw,600px)，比例 `MAP_CFG.w:h`＝1080:3240），整頁自然上下捲動（iOS 友善；用 dvh、safe-area）。站點是路上的小圓點（44px，`.station.stn`，保留 `.station/.open/.target/.st-ico/.peaches` 類名；鎖住＝灰＋🔒）＋名稱標籤（左右交替 `MAP_SIDE`）＋蟠桃星；`#wktok` 悟空標記（拿棒悟空＋後面跟著唐僧／八戒／沙悟淨，仍是 `.party .pm.*`）。固定頂列 `.maptop`（標題＋測試模式標籤）；水簾洞鈕在地圖畫面縮小並固定右下。
+- 行為：悟空站在「目前站」＝記憶體變數 `mapCur`（最後進入的關；不存檔），沒有則下一個該去的站，再沒有則最後一個開放站。點別站→悟空沿 `MAP_ROAD` 走（`walkRoad`，0.8–1.5 秒，reduced-motion 直接到）→開該關選單；點目前站直接進入。開地圖時自動捲到目前站（約在畫面 60% 處）。`body.dataset.cur`＝目前站 index（測試用）。測試版全解鎖、第 9／10 站（無 LEVELS）鎖住照舊。
+- **設定都在 `data.js`**：`MAP_CFG={bg,w,h}`（底圖路徑與像素）、`MAP_ROAD`（道路路徑點 [x,y]，相對地圖圖片 %，由下往上）、`MAP_STATIONS_AT`（第 i 站是 MAP_ROAD 第幾點）、`MAP_SIDE`（標籤放左／右）、`MAP_POS`（自動由前兩者推出）。
+- **換毛毛的美術**：把圖放 `img/map-scroll.jpg`（約 1080×3240，無文字，每個地標旁路上留空位）→ `MAP_CFG.bg` 改成 `'img/map-scroll.jpg'`、`w/h` 填實際像素 → 在手機尺寸看，微調 `MAP_ROAD` 的點（站點與悟空走的路都由它決定）和 `MAP_SIDE` → 版本號一起升。占位圖 `img/map-scroll.svg` 由 `python3 tools-map/make_map_scroll.py` 讀 `MAP_ROAD` 重畫（改座標後重跑，毛毛的圖到位後可不再用）。舊 `img/map-10.svg`、`IMG.map` 已不用。
+- 測試：`node tests/e2e-map.mjs`（手機 390×844、測試模式＋模擬正式版 1.1.0，截圖到 `SHOT_DIR`，預設 /tmp/xiyouji-level3；Chromium 路徑與 /tmp/pw 寫死）。舊 e2e-level2~7 裡「只有 N 站開」的檢查在測試版本來就因全解鎖而失敗（v1.4.38 起），非本次造成。

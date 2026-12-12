@@ -9,7 +9,7 @@ const pic = (src, alt, cls='pic')=>src?`<img class="${cls}" src="${src}" alt="${
 const exPic = w=>{ const x=L.examples.find(e=>e.w===w); return IMG.ex[w]?pic(IMG.ex[w],w):`<span class="emo">${x?x.e:''}</span>`; };
 const blPic = c=>{ const b=L.blends.find(x=>x.ch===c); return IMG.blend[c]?pic(IMG.blend[c],c):`<span class="emo">${b.e}</span>`; };
 const bgNow=()=>L.bg||IMG.bg;
-function setBg(src){ document.body.style.backgroundImage = src?`url(${src})`:''; document.body.classList.remove('climb-bg','river-bg','garden-bg','bridge-bg','catch-bg','dress-bg','spark-bg'); }
+function setBg(src){ document.body.style.backgroundImage = src?`url(${src})`:''; document.body.classList.remove('climb-bg','river-bg','garden-bg','bridge-bg','catch-bg','dress-bg','spark-bg','map-bg'); }
 if(IMG.bg) document.body.style.backgroundImage=`url(${IMG.bg})`;
 
 // ---- 畫面切換：換畫面時清掉上一個畫面排的計時器，避免舊動作跑到新畫面 ----
@@ -119,15 +119,51 @@ function startScreen(){
 // 測試版（app-version 以 -test 結尾）：有資料的關卡全部開放，方便直接試玩；正式版不變
 const TEST_UNLOCK_ALL = /-test$/.test((document.querySelector('meta[name="app-version"]')||{}).content||'');
 const isOpen=i=>!!LEVELS[i] && (TEST_UNLOCK_ALL || i===0 || levelState(LEVELS[i-1].id).cleared);
+let mapCur=null; // 這次最後進入的關卡（記憶體變數，不存檔）；沒有時用進度推算
+function mapCurrent(target){
+  if(mapCur!==null && isOpen(mapCur)) return mapCur;
+  if(target>=0) return target;
+  let k=0; STATIONS.forEach((n,i)=>{ if(isOpen(i)) k=i; }); return k;
+}
+// 沿 MAP_ROAD 把悟空從第 a 站走到第 b 站（a、b 是站的 index）；回傳 Promise
+function walkRoad(tok, a, b){
+  const ka=MAP_STATIONS_AT[a], kb=MAP_STATIONS_AT[b], dir=kb>=ka?1:-1;
+  const pts=[]; for(let k=ka; k!==kb+dir; k+=dir) pts.push(MAP_ROAD[k]);
+  const sc=MAP_CFG.h/MAP_CFG.w, seg=[0]; // 以「地圖像素」計長度（y 要乘高寬比）
+  for(let i=1;i<pts.length;i++) seg.push(seg[i-1]+Math.hypot((pts[i][0]-pts[i-1][0]), (pts[i][1]-pts[i-1][1])*sc));
+  const total=seg[seg.length-1]||1, dur=Math.max(800,Math.min(1500,total*28));
+  const put=(x,y)=>{ tok.style.left=x+'%'; tok.style.top=y+'%'; };
+  if(RM.matches||pts.length<2){ put(...pts[pts.length-1]); return Promise.resolve(); }
+  tok.classList.add('walking'); const t0=performance.now(), myScene=sceneId;
+  return new Promise(res=>{ const step=now=>{
+    if(sceneId!==myScene){ res(); return; }
+    const t=Math.min(1,(now-t0)/dur), e=t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2, d=e*total;
+    let i=1; while(i<seg.length-1 && seg[i]<d) i++;
+    const f=(d-seg[i-1])/((seg[i]-seg[i-1])||1), p=pts[i-1], q=pts[i];
+    put(p[0]+(q[0]-p[0])*f, p[1]+(q[1]-p[1])*f);
+    if(t<1) requestAnimationFrame(step); else { tok.classList.remove('walking'); res(); } };
+    requestAnimationFrame(step); });
+}
 function mapScreen(){
-  stopAll(); setBg(IMG.bg);
+  stopAll(); setBg(null); document.body.classList.add('map-bg');
   const target=LEVELS.findIndex((lv,i)=>isOpen(i) && !levelState(lv.id).cleared); // 下一個該去的站
-  const btns=STATIONS.map((n,i)=>{ const open=isOpen(i), st=open?levelState(LEVELS[i].id):{};
-    return `<button class="station ${open?'open':''} ${i===target?'target':''}" data-i="${i}" ${IMG.map?`style="left:${MAP_POS[i][0]}%;top:${MAP_POS[i][1]}%"`:''}>
-    ${IMG.mapStation&&IMG.mapStation[i]?`<img class="st-ico" src="${IMG.mapStation[i]}" alt="" draggable="false"><br>`:''}${open?'🐵':'🔒'} ${n}${open?`<br><small>${st.learned?'📖 已學':''}${st.cleared?' 🏅':''}</small><span class="peaches" data-n="${st.peaches||0}">${peachesHTML(st.peaches||0)}</span>`:''}</button>`; }).join('');
-  el(`<h1>取經地圖</h1>`+(TEST_UNLOCK_ALL?`<div class="testbanner">測試模式：全部關卡已解鎖</div>`:'')+(IMG.map?`<div class="mapimg" style="background-image:url(${IMG.map})">${btns}${mapExtras()}</div>`:`<div class="map">${btns}</div>`)+caveButton());
+  const cur=mapCurrent(target);
+  const btns=STATIONS.map((n,i)=>{ const open=isOpen(i), st=open?levelState(LEVELS[i].id):{}, side=MAP_SIDE[i]>0?'r':'l';
+    return `<button class="station stn ${open?'open':'locked'} ${i===target?'target':''} ${side}" data-i="${i}" aria-label="${n}${open?'':'（未解鎖）'}" style="left:${MAP_POS[i][0]}%;top:${MAP_POS[i][1]}%">
+    <span class="dot">${open?(IMG.mapStation&&IMG.mapStation[i]?`<img class="st-ico" src="${IMG.mapStation[i]}" alt="" draggable="false">`:`<b>${i+1}</b>`):'🔒'}</span>
+    <span class="tag"><span class="nm">${n}</span>${open?`<small>${st.learned?'📖':''}${st.cleared?'🏅':''}</small><span class="peaches" data-n="${st.peaches||0}">${peachesHTML(st.peaches||0)}</span>`:''}</span></button>`; }).join('');
+  const [cx,cy]=MAP_POS[cur];
+  el(`<div class="maptop"><h1>取經地圖</h1>${TEST_UNLOCK_ALL?`<div class="testbanner">測試模式：全部關卡已解鎖</div>`:''}</div>`+
+    `<div class="scrollmap" id="smap" style="background-image:url(${MAP_CFG.bg||IMG.map});aspect-ratio:${MAP_CFG.w}/${MAP_CFG.h}">${btns}<div class="wktok" id="wktok" style="left:${cx}%;top:${cy}%">${mapExtras()}</div></div>`+caveButton());
   setPhase('map'); wireImgFb(); wireCaveButton();
-  $$('.station.open').forEach(b=>b.onclick=()=>{ const lv=LEVELS[+b.dataset.i]; pickLevel(lv); say(lv.name); levelMenu(); });
+  const tok=$('#wktok'); document.body.dataset.cur=cur; let busy=false;
+  const sm=$('#smap'), r=sm.getBoundingClientRect(); // 開啟時把目前站捲到畫面中偏下
+  window.scrollTo(0, Math.max(0, r.top+window.scrollY+r.height*cy/100-window.innerHeight*0.6));
+  $$('.station.open').forEach(b=>b.onclick=()=>{ if(busy) return; const i=+b.dataset.i, lv=LEVELS[i]; busy=true;
+    const go=()=>{ mapCur=i; document.body.dataset.cur=i; pickLevel(lv); say(lv.name); levelMenu(); };
+    const from=+document.body.dataset.cur;
+    if(i===from){ go(); return; }
+    sfx.ding(); walkRoad(tok, from, i).then(()=>{ if(document.body.dataset.phase==='map') go(); }); });
   if(target>=0){ later(()=>say('點一點發亮的'+LEVELS[target].name), 500);
     later(()=>{ const o=$('.station.target'); if(o) o.classList.add('nudge'); }, target>0?600:5000); }
 }

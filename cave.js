@@ -24,17 +24,13 @@ function gearHTML(){
 const peachesHTML=n=>[0,1,2].map(k=>`<i class="pc ${k<n?'on':''}">🍑</i>`).join('');
 
 // ===== 大地圖：隊伍（悟空拿棒、唐僧跟在後面）＋ 水簾洞入口 =====
-function mapExtras(){
-  const staff=hasStaff(), monk=hasMonk(); let party='';
-  if(staff){
-    const cleared=LEVELS.filter(lv=>levelState(lv.id).cleared).length, p=Math.min(cleared, STATIONS.length-1);
-    const [,y]=MAP_POS[p], by=Math.max(32,Math.min(97,y+7)); // 隊伍站在地圖左邊的草地（地圖外），縱向排隊，不蓋住任何站點圖示
-    party=`<div class="party" id="party">`+
-      `<div class="pm wk-m gwk" style="left:-9%;top:${by}%"><img src="${MAPIMG.wukongStaff}" data-fb="${IMG.wukong.stand}" alt="悟空拿金箍棒" draggable="false">${gearHTML()}</div>`+
-      (monk?`<div class="pm tang${hasHorse()?' horse':''}" style="left:-9%;top:${by-10}%"><img src="${hasHorse()?MAPIMG.tangBaima:MAPIMG.tangFollow}" data-fb="${IMG.tangseng.rest}" alt="${hasHorse()?'唐僧騎白龍馬':'唐僧'}" draggable="false"></div>`:'')+
-      (monk&&hasBajie()?`<div class="pm bajie" style="left:-9%;top:${by-20}%"><img src="${MAPIMG.bajie}" alt="八戒" draggable="false"></div>`:'')+(monk&&hasWujing()?`<div class="pm wujing" style="left:-9%;top:${by-30}%"><img src="${MAPIMG.wujing}" alt="沙悟淨" draggable="false"></div>`:'')+`</div>`;
-  }
-  return party;
+function mapExtras(){ // 地圖上悟空標記：悟空（拿棒）＋ 後面跟著的隊伍（唐僧、八戒、沙悟淨），一起沿路走
+  const staff=hasStaff(), monk=hasMonk();
+  const wk=`<div class="pm wk-m gwk"><img src="${staff?MAPIMG.wukongStaff:IMG.wukong.stand}" data-fb="${IMG.wukong.stand}" alt="悟空" draggable="false"></div>`;
+  if(!staff) return wk;
+  return `<div class="party" id="party">${wk}`+
+    (monk?`<div class="pm tang${hasHorse()?' horse':''}"><img src="${hasHorse()?MAPIMG.tangBaima:MAPIMG.tangFollow}" data-fb="${IMG.tangseng.rest}" alt="${hasHorse()?'唐僧騎白龍馬':'唐僧'}" draggable="false"></div>`:'')+
+    (monk&&hasBajie()?`<div class="pm bajie"><img src="${MAPIMG.bajie}" alt="八戒" draggable="false"></div>`:'')+(monk&&hasWujing()?`<div class="pm wujing"><img src="${MAPIMG.wujing}" alt="沙悟淨" draggable="false"></div>`:'')+`</div>`;
 }
 function caveButton(cls=''){ return `<button class="cave-mouth ${cls}" id="cavego">🌊<span>水簾洞</span><small>🍑 ${peachWallet()}</small></button>`; }
 // 水簾洞專用音（audio/cave/<key>.mp3：裁靜音）。單音 atempo 1.8；飛機、車子、獅子、熱狗、傘、雨傘、燈的詞音只裁靜音、不加速（WORD_ATEMPO=1.0）。其餘詞仍是舊的 1.8。其餘台詞照舊。
