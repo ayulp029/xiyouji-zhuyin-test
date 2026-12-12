@@ -1,0 +1,80 @@
+{
+ "trim_frac": 0.1,
+ "min_voiced_frames": 5,
+ "seg_agree_sec": 0.22,
+ "shape_rise": 1.5,
+ "shape_fall": -2.0,
+ "mild": {
+  "1": {
+   "slope": [
+    -6.0,
+    4.5
+   ],
+   "level": [
+    -2.0,
+    99
+   ]
+  },
+  "2": {
+   "slope": [
+    -3.5,
+    99
+   ]
+  },
+  "3": {
+   "level": [
+    -99,
+    2.2
+   ]
+  },
+  "4": {
+   "slope": [
+    -99,
+    1.5
+   ]
+  }
+ },
+ "strong": {
+  "1": {
+   "slope": [
+    -8.0,
+    6.5
+   ],
+   "level": [
+    -3.5,
+    99
+   ]
+  },
+  "2": {
+   "slope": [
+    -5.5,
+    99
+   ]
+  },
+  "3": {
+   "level": [
+    -99,
+    3.5
+   ]
+  },
+  "4": {
+   "slope": [
+    -99,
+    3.0
+   ]
+  }
+ },
+ "flags": {
+  "range_min": 2.5,
+  "range_max": 13.0,
+  "rate_max": 7.5,
+  "rate_min": 1.0,
+  "gap_sec": 0.35,
+  "jump_max": 12.0,
+  "cut_db_suspect": -30,
+  "cut_db_bad": -20,
+  "min_coverage": 0.6,
+  "bad_ratio": 0.4,
+  "min_syl_for_global": 4
+ }
+}

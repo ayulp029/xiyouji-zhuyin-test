@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW" data-version="1.4.33-test"><head><meta charset="utf-8">
+<html lang="zh-Hant-TW" data-version="1.4.34-test"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>錄音頁｜西遊記注音遊戲</title>
 <style>
@@ -40,15 +40,25 @@ button.dl{background:#1f6f43;border-color:#1f6f43;color:#fff;min-width:200px}
 button.del{font-size:17px;min-height:48px;flex:0 1 120px}
 .msg{font-size:17px;margin-top:6px;min-height:1.2em}
 .msg.err{color:#c0392b;font-weight:700}
+.tag{font-size:14px;font-weight:800;border-radius:8px;padding:2px 8px;color:#fff}
+.tag.bad{background:#c0392b}.tag.sus{background:#d9822b}
+.why{font-size:16px;color:#7a3b00;margin:4px 0}
+.item.fin{border-color:#1f6f43;background:#f3fbef}
+.item.fin .btns button.rec,.item.fin .btns button.re{min-height:44px;font-size:16px;flex:0 1 100px}
+.finmsg{font-size:17px;font-weight:800;color:#1f6f43;margin:4px 0}
+.okmsg{font-size:16px;color:#1f6f43;margin:4px 0}
+.sub{font-size:15px;color:#555;margin-top:2px}
 .noai{font-size:15px;color:#888;align-self:center}
 #dlmsg{font-size:17px;margin-top:6px}
 a.lnk{font-size:18px}
 </style></head><body>
 <div class="top">
   <h1>錄音頁：請逐條錄音</h1>
-  <div class="prog" id="prog">已錄 0 / 共 0</div>
+  <div class="prog" id="prog">還需要錄 0 條，已錄 0 條</div>
+  <div class="sub">第 2–4 關共 58 條已完成並放進遊戲</div>
   <div class="bar"><i id="barfill"></i></div>
   <div class="tools">
+    <label><input type="checkbox" id="showall"> 顯示全部（含已完成與 OK）</label>
     <button class="dl" id="dlall">全部下載</button>
     <label><input type="checkbox" id="trim" checked> 自動去掉前後空白</label>
     <a class="lnk" href="review.html">回試聽頁</a>
@@ -56,12 +66,12 @@ a.lnk{font-size:18px}
   <div id="dlmsg"></div>
   <div class="jump" id="jump"></div>
 </div>
-<p class="intro">每一條按「錄音」開始，念完按「停止」。第一次錄音時，瀏覽器會問要不要使用麥克風，請按「允許」。可以按「播放我的錄音」檢查，不滿意就按「重錄」。錄好的聲音會存在這台裝置的瀏覽器裡，重新整理或關掉再開都不會不見（請用同一個瀏覽器）。全部錄完後按「全部下載」，會得到一個 zip 壓縮檔。</p>
+<p class="intro">每一條按「錄音」開始，念完按「停止」。第一次錄音時，瀏覽器會問要不要使用麥克風，請按「允許」。可以按「播放我的錄音」檢查，不滿意就按「重錄」。錄好的聲音會存在這台裝置的瀏覽器裡，重新整理或關掉再開都不會不見（請用同一個瀏覽器）。只需要錄下面列出來的句子（AI 版有疑慮的）。全部錄完後按「全部下載」，會得到一個 zip 壓縮檔。</p>
 <p class="intro" id="loaderr"></p>
 <div id="list"></div>
 
 <script>
-const PAGE_V='1.4.33-test';
+const PAGE_V='1.4.34-test';
 const DB_NAME='xiyou-record', STORE='recs';
 let LINES=[], recs={}, db=null;
 let curAudio=null, curBtn=null;
@@ -168,7 +178,9 @@ async function downloadAll(){
   msg.textContent='整理中… 0 / '+ids.length;
   const byId={};LINES.forEach(l=>byId[l.id]=l);
   for(const l of LINES){
-    const it={id:l.id,level:l.level,key:l.key,read:l.read,target:l.target,file:null,recorded:false,duration:null};
+    if(l.status==='done'&&!recs[l.id])continue; // 已完成的不重複輸出
+    if(l.status==='ok'&&!recs[l.id])continue; // OK 的不用錄，不列入
+    const it={id:l.id,level:l.level,key:l.key,read:l.read,target:l.target,status:l.status,verdict:l.verdict||null,file:null,recorded:false,duration:null};
     if(recs[l.id]){
       try{const ab=await decode(recs[l.id].blob);let data=toMono(ab);if(trim)data=trimSilence(data,ab.sampleRate);
         const fname=l.key+'.wav';files.push({name:fname,data:encodeWav(data,ab.sampleRate)});
@@ -177,7 +189,7 @@ async function downloadAll(){
       done++;msg.textContent='整理中… '+done+' / '+ids.length}
     items.push(it)}
   const manifest={version:PAGE_V,created:new Date().toISOString(),format:'WAV（16-bit PCM，單聲道）；放進遊戲前請轉成 mp3',
-    trimmed:trim,total:LINES.length,recorded:items.filter(i=>i.recorded).length,items};
+    trimmed:trim,total:items.length,recorded:items.filter(i=>i.recorded).length,items};
   files.push({name:'manifest.json',data:new TextEncoder().encode(JSON.stringify(manifest,null,1))});
   const zip=makeZip(files);const d=new Date();const p=n=>String(n).padStart(2,'0');
   const name='錄音-'+d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+'.zip';
@@ -186,23 +198,32 @@ async function downloadAll(){
 
 // ---------- render ----------
 const itemEls={};
+let showAll=false;
+const needL=()=>LINES.filter(l=>l.status==='need');
 function refreshItem(id){const it=itemEls[id];if(!it)return;const has=!!recs[id];
   it.root.classList.toggle('done',has);it.play.disabled=!has;it.re.disabled=!has;it.del.disabled=!has}
-function updateProgress(){const n=LINES.filter(l=>recs[l.id]).length;$('#prog').textContent='已錄 '+n+' / 共 '+LINES.length;
-  $('#barfill').style.width=(LINES.length?100*n/LINES.length:0)+'%';
+function updateProgress(){const need=needL(),got=need.filter(l=>recs[l.id]).length;
+  $('#prog').textContent='還需要錄 '+need.length+' 條，已錄 '+got+' 條';
+  $('#barfill').style.width=(need.length?100*got/need.length:0)+'%';
   const levels=[...new Set(LINES.map(l=>l.level))];
-  levels.forEach(lv=>{const ls=LINES.filter(l=>l.level===lv);const d=ls.filter(l=>recs[l.id]).length;
-    const h=document.getElementById('lv'+lv);if(h)h.textContent='第 '+lv+' 關 '+ls[0].levelName+'（已錄 '+d+' / '+ls.length+'）';
-    const j=document.getElementById('j'+lv);if(j)j.textContent='第 '+lv+' 關 '+d+'/'+ls.length})}
+  levels.forEach(lv=>{const ls=LINES.filter(l=>l.level===lv);const ne=ls.filter(l=>l.status==='need');
+    const d=ne.filter(l=>recs[l.id]).length;const h=document.getElementById('lv'+lv),j=document.getElementById('j'+lv);
+    const txt=ne.length?'第 '+lv+' 關 '+ls[0].levelName+'（需要錄 '+ne.length+' 條，已錄 '+d+'）':'第 '+lv+' 關 '+ls[0].levelName+'（已完成）';
+    if(h)h.textContent=txt;
+    if(j){j.textContent=ne.length?'第 '+lv+' 關 '+d+'/'+ne.length:'第 '+lv+' 關 ✓';j.style.display=(ne.length||showAll)?'':'none'}})}
 
 function renderRead(l){const r=el('div','read'+(l.big&&!l.song?' big':''));
   if(l.song){const m=l.read.match(/^([ㄅ-ㄩ]+)(，.*)$/);if(m){r.appendChild(el('span','sym',m[1]));r.appendChild(document.createTextNode(m[2]));return r}}
   r.textContent=l.read;return r}
 
-function renderItem(l){const root=el('div','item');root.id='item-'+l.id;root.dataset.id=l.id;
+function renderItem(l){const root=el('div','item'+(l.status==='done'?' fin':''));root.id='item-'+l.id;root.dataset.id=l.id;root.dataset.status=l.status;
   const meta=el('div','meta');meta.appendChild(el('span','id',l.id));meta.appendChild(el('span','ok','✓ 已錄'));
-  meta.appendChild(el('span','',l.state||''));root.appendChild(meta);
+  if(l.status==='need')meta.appendChild(l.verdict==='BAD'?el('span','tag bad','很可能不好'):el('span','tag sus','有疑慮'));
+  if(l.status!=='done')meta.appendChild(el('span','',l.state||''));root.appendChild(meta);
   root.appendChild(renderRead(l));
+  if(l.status==='need'&&l.reason)root.appendChild(el('div','why','為什麼要錄：'+l.reason));
+  if(l.status==='done')root.appendChild(el('div','finmsg','✓ 已錄完（已放進遊戲）'));
+  if(l.status==='ok')root.appendChild(el('div','okmsg','AI 版檢查沒問題，不用錄（想錄也可以）'));
   if(l.where)root.appendChild(el('div','where','用在：'+l.where));
   if(l.hint)root.appendChild(el('div','hint','提示：'+l.hint));
   root.appendChild(el('div','target','存檔位置：'+l.target));
@@ -219,20 +240,27 @@ function renderItem(l){const root=el('div','item');root.id='item-'+l.id;root.dat
   re.onclick=async()=>{if(recording)await stopRec();await startRec(l,rec,msg)};
   del.onclick=async()=>{if(!recs[l.id])return;if(!confirm('要刪除「'+l.read+'」的錄音嗎？'))return;stopPlay();delete recs[l.id];await dbDel(l.id);refreshItem(l.id);updateProgress();msg.textContent='已刪除。'};
   btns.append(rec,play,re);
-  if(l.ai&&l.ai.length){l.ai.forEach(a=>{const b=el('button','ai','聽原本 AI 版'+(l.ai.length>1?'：'+a.label:''));b.dataset.l=b.textContent;
-      b.onclick=async()=>{if(recording)return;playUrl(b,encPath(a.src),false)};btns.appendChild(b)})}
-  else btns.appendChild(el('span','noai','沒有 AI 版'));
+  if(l.status!=='done'){
+    if(l.ai&&l.ai.length){l.ai.forEach(a=>{const b=el('button','ai','聽原本 AI 版'+(l.ai.length>1?'：'+a.label:''));b.dataset.l=b.textContent;
+        b.onclick=async()=>{if(recording)return;playUrl(b,encPath(a.src),false)};btns.appendChild(b)})}
+    else btns.appendChild(el('span','noai','沒有 AI 版'))}
   btns.appendChild(del);
   root.appendChild(btns);root.appendChild(msg);
   itemEls[l.id]={root,rec,play,re,del,msg};
   return root}
+
+function applyFilter(){
+  LINES.forEach(l=>{const it=itemEls[l.id];if(it)it.root.style.display=(showAll||l.status==='need')?'':'none'});
+  const levels=[...new Set(LINES.map(l=>l.level))];
+  levels.forEach(lv=>{const h=document.getElementById('lv'+lv);if(h)h.style.display=(showAll||LINES.some(l=>l.level===lv&&l.status==='need'))?'':'none'});
+  updateProgress()}
 
 function render(){const list=$('#list'),jump=$('#jump');let cur=null;
   const levels=[...new Set(LINES.map(l=>l.level))];
   levels.forEach(lv=>{const a=el('a','','');a.href='#lv'+lv;a.id='j'+lv;jump.appendChild(a)});
   LINES.forEach(l=>{if(l.level!==cur){cur=l.level;const h=el('h2');h.id='lv'+l.level;list.appendChild(h)}
     list.appendChild(renderItem(l));refreshItem(l.id)});
-  updateProgress()}
+  applyFilter()}
 
 async function init(){
   try{const r=await fetch('record-lines.json?v='+PAGE_V);LINES=await r.json()}
@@ -240,6 +268,9 @@ async function init(){
   try{db=await openDB();recs=await dbGetAll()}catch(e){recs={};$('#loaderr').textContent='這個瀏覽器無法保存錄音，錄完請馬上按「全部下載」。'}
   try{const t=localStorage.getItem('xiyou-record-trim');if(t!=null)$('#trim').checked=t==='1'}catch(e){}
   $('#trim').onchange=e=>{try{localStorage.setItem('xiyou-record-trim',e.target.checked?'1':'0')}catch(x){}};
+  try{showAll=localStorage.getItem('xiyou-record-showall')==='1'}catch(e){}
+  $('#showall').checked=showAll;
+  $('#showall').onchange=e=>{showAll=e.target.checked;try{localStorage.setItem('xiyou-record-showall',showAll?'1':'0')}catch(x){};applyFilter()};
   $('#dlall').onclick=downloadAll;
   render();
   window.__recordReady=true;
