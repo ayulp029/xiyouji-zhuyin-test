@@ -454,7 +454,7 @@ body.catch-bg{background-color:#b9dc8a}
 .ct-leaves{position:absolute;left:0;top:0;width:100%;height:68%;border-radius:50%;background:radial-gradient(circle at 30% 30%,#7fcb62 0 22%,#5fb04a 23% 100%);border:4px solid #3b2a1d}
 .ct-tree.shake{animation:ctShake .7s}
 @keyframes ctShake{20%{transform:translateX(-50%) rotate(-2.5deg)}50%{transform:translateX(-50%) rotate(2.5deg)}80%{transform:translateX(-50%) rotate(-1deg)}}
-.catch .rv-mon.ct-mon{left:50%;top:16%;transform:translate(-50%,-50%) scale(.62);z-index:2;transition:none}
+.catch .rv-mon.ct-mon{left:50%;top:16%;transform:translate(-50%,-50%) scale(.82);z-index:2;transition:none}
 .catch .mon{--mon-h:clamp(92px,17vh,135px)}
 .cf-fruit{position:absolute;left:var(--hx);top:var(--hy);width:7%;aspect-ratio:3/4;transform:translate(-50%,-50%);border-radius:50% 50% 46% 46%;background:#f7e08a;border:3px solid #3b2a1d;z-index:3;pointer-events:none;
  transition:left .65s cubic-bezier(.4,0,.6,1),top .65s cubic-bezier(.5,0,1,.8)}
@@ -483,6 +483,7 @@ body.catch-bg{background-color:#b9dc8a}
 body.dress-bg{background-color:#cfe0c8}
 .dress .rv-mon.ds-mon{left:50%;top:42%;transform:translate(-50%,-50%) scale(1.15);z-index:2;transition:none}
 .dress .mon{--mon-h:clamp(110px,21vh,165px)}
+.ds-mon .mon-float{position:relative}
 .ds-item{position:absolute;height:auto;object-fit:contain;transform:translate(-50%,-50%);line-height:1;z-index:4;pointer-events:none;transition:top .8s cubic-bezier(.5,0,1,.8),opacity .8s .1s,transform .8s}
 .ds-item.off{top:100%!important;opacity:0;transform:translate(-50%,-50%) rotate(40deg)}
 .ds-item.wob{animation:dsWob .8s}

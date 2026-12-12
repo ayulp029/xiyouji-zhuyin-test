@@ -121,3 +121,5 @@
 - **v1.4.35-test 第 5–8 關角色美術**：沙沙 4 表情＋沙悟淨、參參 4 表情＋新 `sticker-level6.png`、變變 4 表情、火火 4 表情已接入 `img/`（變變三個裝扮圖 `bian-dress-*.png` 也已複製但遊戲未用）。`DRESS_POS` 改成相對「變變圖」的 %（`x/y/w`，道具放在 `.rv-mon.ds-mon` 裡，隨變變縮放；新頭約占身高 60%，眼 0.30、嘴 0.37–0.40、下巴 0.47、手 0.6）。火火收服畫面（`huoEnding`）不再放占位小燈（huo-tame 自己拿燈）。`.bridge .mon`、`.spark .rv-mon.ds-mon` 縮小並下移，避免沙沙／火火的頭超出場景框。
 
 - **v1.4.36-test 第二批 Freddy 自錄語音**：第 5–8 關 128 條（`/workspace/recordings/freddy-batch2-wav/`）已用 `tools/import-freddy-recordings.py --src … --report record-batch2-check` 轉成 `audio/<key>.mp3`（真人聲，不因發音拒收，不要重生成；報告 /tmp/xiyouji-level3/record-batch2-check.md）。record-lines 現況：done 185、ok 16、need 2（W15「追到了！」開頭被切掉、r171「你看，參參在做什麼呀？」還沒錄）。record.html 預設只顯示這 2 條；done 條目的按鈕「聽目前遊戲用的音（Freddy 錄的）」播的是遊戲現用檔。
+
+- **v1.4.37-test 美術貼合小修正**：第 7 關裝扮道具改放進 `.mon-float`（隨變變搖擺一起動；原本在搖擺層外，臉一晃就對不上）。量測 `bian-normal.png`（421×512）：兩眼中心 (143,153)、(243,156.7)→臉中線 x≈46%、眼線 y≈30.3%（身體中線 50%）。`DRESS_POS` 新值：hat 48,6／flower 72,9／glasses 46,30.3／moustache 45,40.5／scarf 49,56／bow 24,14（bag、gloves 不變）。第 6 關樹上參參 `scale(.62)`→`.82`。`bian-dress-girl/grandma/grandpa.png` 仍不接入。

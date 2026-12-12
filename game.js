@@ -408,12 +408,11 @@ async function catchBlock(){
 // ===== 第 7 關：拆裝扮（.climb.river.dress 沿用過河版型；裝扮用 emoji／CSS 占位；座標 % 相對 .climb）=====
 // 變變站中央，身上穿 8 件裝扮（.ds-item）；答對一題，一件掉下來（.off，不會再穿回去）；答錯變變笑「嘻，你認不出來！」、當前這件抖一下（.wob），再給一次機會。
 // 8 件掉完（pos 9）後 2 題＋念經：悟空用金箍棒戳戳棉球（#cthrow）。#rwk[data-pos]＝已掉幾件
-const DRESS_POS=[{p:'hat',x:50,y:5,w:64},{p:'flower',x:74,y:8,w:26},{p:'glasses',x:52,y:30,w:42},{p:'moustache',x:52,y:41,w:36},{p:'scarf',x:52,y:57,w:58},{p:'bow',x:26,y:13,w:32},{p:'bag',x:90,y:66,w:38},{p:'gloves',x:16,y:62,w:42}]; // 掉落順序；p＝img/prop-<p>.png（透底 512²）；x／y／w ＝ 相對「變變圖」的 %（w＝圖寬占變變寬的 %）。新圖：頭約占身高 60%、眼 0.30、嘴 0.37–0.40、下巴 0.47、手 0.6
+const DRESS_POS=[{p:'hat',x:48,y:6,w:64},{p:'flower',x:72,y:9,w:26},{p:'glasses',x:46,y:30.3,w:42},{p:'moustache',x:45,y:40.5,w:36},{p:'scarf',x:49,y:56,w:58},{p:'bow',x:24,y:14,w:32},{p:'bag',x:90,y:66,w:38},{p:'gloves',x:16,y:62,w:42}]; // 掉落順序（道具放在 .mon-float 內，隨變變搖擺一起動）；p＝img/prop-<p>.png（透底 512²）；x／y／w ＝ 相對「變變圖」的 %（w＝圖寬占變變寬的 %）。新圖（bian-normal 量測：臉中線 x≈46%、兩眼線 y≈30.3%，身體中線 50%）：頭約占身高 60%、眼 0.30、嘴 0.37–0.40、下巴 0.47、手 0.6
 function dressHTML(pos){
   const n=L.river.n, k=Math.min(pos,n)/n;
   return `<div class="climb river dress" id="climb" data-pos="${pos}" style="--k:${k};background-image:url(${L.bgBattle})">
-    <div class="rv-mon ds-mon">${monHTML('normal','cl-mon')}<i class="rv-spray br-whisper ct-say" id="taunt">${L.monster.catchme}</i>
-    ${DRESS_POS.map((d,j)=>{ const i=j+1; return `<img class="ds-item rv-p${i<=pos?' off':''}" data-i="${i}" src="img/prop-${d.p}.png" alt="" draggable="false" style="left:${d.x}%;top:${d.y}%;width:${d.w}%">`; }).join('')}</div>
+    <div class="rv-mon ds-mon">${monHTML('normal','cl-mon').replace(/(<\/div>)(<\/div><\/div>)$/,'$1'+DRESS_POS.map((d,j)=>{ const i=j+1; return `<img class="ds-item rv-p${i<=pos?' off':''}" data-i="${i}" src="img/prop-${d.p}.png" alt="" draggable="false" style="left:${d.x}%;top:${d.y}%;width:${d.w}%">`; }).join('')+'$2')}<i class="rv-spray br-whisper ct-say" id="taunt">${L.monster.catchme}</i></div>
     <i class="cf-throw ds-poke" id="cthrow"><b></b></i>
     <div class="rv-wk ct-wk" id="rwk" data-pos="${pos}">${wkHTML('stand','cl','wkq')}<i class="rv-spray br-whisper ct-say" id="spray">${L.river.oops}</i></div></div>`;
 }
