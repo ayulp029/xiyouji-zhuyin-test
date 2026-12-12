@@ -420,7 +420,8 @@ body.bridge-bg{background-color:#e9d29a}
 .br-plank.on b:first-child{left:6%}.br-plank.on b:last-child{right:6%}
 .br-plank.on.wob{animation:rvWob .6s}
 @keyframes brDrop{from{transform:translate(-50%,-260%) rotate(-14deg);opacity:0}70%{transform:translate(-50%,-45%) rotate(3deg);opacity:1}}
-.bridge .rv-mon{left:68%;top:27%}
+.bridge .rv-mon{left:68%;top:30%}
+.bridge .mon{--mon-h:clamp(70px,13vh,96px)}
 .br-mound{position:absolute;left:50%;bottom:-6%;width:118%;height:calc(62% * var(--cov,1));transform:translateX(-50%);border:4px solid #3b2a1d;border-bottom-width:0;
  border-radius:50% 50% 10% 10% / 90% 90% 10% 10%;background:radial-gradient(circle at 30% 25%,#f6e6b4 0 18%,#ecd08a 19% 70%,#d9b86a 71%);z-index:2;transition:height .7s ease;pointer-events:none}
 .br-mound[data-cover="0"]{border-width:0;opacity:0}
@@ -483,7 +484,7 @@ body.dress-bg{background-color:#cfe0c8}
 .dress .rv-mon.ds-mon{left:50%;top:42%;transform:translate(-50%,-50%) scale(1.15);z-index:2;transition:none}
 .dress .mon{--mon-h:clamp(110px,21vh,165px)}
 .ds-item{position:absolute;height:auto;object-fit:contain;transform:translate(-50%,-50%);line-height:1;z-index:4;pointer-events:none;transition:top .8s cubic-bezier(.5,0,1,.8),opacity .8s .1s,transform .8s}
-.ds-item.off{top:88%!important;opacity:0;transform:translate(-50%,-50%) rotate(40deg)}
+.ds-item.off{top:100%!important;opacity:0;transform:translate(-50%,-50%) rotate(40deg)}
 .ds-item.wob{animation:dsWob .8s}
 @keyframes dsWob{20%{transform:translate(-50%,-50%) rotate(-14deg)}50%{transform:translate(-50%,-50%) rotate(14deg)}80%{transform:translate(-50%,-50%) rotate(-6deg)}}
 .dress .ds-poke{left:28%;top:52%;width:5%;border-radius:10px;aspect-ratio:3/1;background:#f2c14e}
@@ -499,7 +500,7 @@ body.dress-bg{background-color:#cfe0c8}
 
 /* ===== 第 8 關：熄火花（.climb.river.dress.spark；火花是閃亮亮的假火：金黃星形亮片，不燙；座標 % 相對 .climb）===== */
 body.spark-bg{background-color:#f1dfb8}
-.spark .rv-mon.ds-mon{top:19%}
+.spark .rv-mon.ds-mon{top:31%;transform:translate(-50%,-50%) scale(.85)}
 .sp-spark{position:absolute;width:3.2rem;height:auto;transform:translate(-50%,-50%);z-index:4;pointer-events:none;filter:drop-shadow(0 0 6px #ffe066);animation:spTwinkle 1.2s ease-in-out infinite;transition:opacity .6s,transform .6s}
 .sp-spark.out{opacity:0;transform:translate(-50%,-50%) scale(.2);animation:none}
 .sp-spark.wob{animation:spCrackle .7s}

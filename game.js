@@ -408,13 +408,12 @@ async function catchBlock(){
 // ===== 第 7 關：拆裝扮（.climb.river.dress 沿用過河版型；裝扮用 emoji／CSS 占位；座標 % 相對 .climb）=====
 // 變變站中央，身上穿 8 件裝扮（.ds-item）；答對一題，一件掉下來（.off，不會再穿回去）；答錯變變笑「嘻，你認不出來！」、當前這件抖一下（.wob），再給一次機會。
 // 8 件掉完（pos 9）後 2 題＋念經：悟空用金箍棒戳戳棉球（#cthrow）。#rwk[data-pos]＝已掉幾件
-const DRESS_POS=[{p:'hat',x:50,y:17,s:3.2},{p:'flower',x:63,y:21,s:2.6},{p:'glasses',x:50,y:35,s:3},{p:'moustache',x:50,y:49,s:3},{p:'scarf',x:50,y:59,s:3.2},{p:'bow',x:37,y:22,s:2.6},{p:'bag',x:71,y:56,s:3},{p:'gloves',x:29,y:56,s:2.6}]; // 掉落順序；p＝img/prop-<p>.png（透底圖，寬＝s×DRESS_W rem，contain）
-const DRESS_W=1.7;
+const DRESS_POS=[{p:'hat',x:50,y:5,w:64},{p:'flower',x:74,y:8,w:26},{p:'glasses',x:52,y:30,w:42},{p:'moustache',x:52,y:41,w:36},{p:'scarf',x:52,y:57,w:58},{p:'bow',x:26,y:13,w:32},{p:'bag',x:90,y:66,w:38},{p:'gloves',x:16,y:62,w:42}]; // 掉落順序；p＝img/prop-<p>.png（透底 512²）；x／y／w ＝ 相對「變變圖」的 %（w＝圖寬占變變寬的 %）。新圖：頭約占身高 60%、眼 0.30、嘴 0.37–0.40、下巴 0.47、手 0.6
 function dressHTML(pos){
   const n=L.river.n, k=Math.min(pos,n)/n;
   return `<div class="climb river dress" id="climb" data-pos="${pos}" style="--k:${k};background-image:url(${L.bgBattle})">
-    <div class="rv-mon ds-mon">${monHTML('normal','cl-mon')}<i class="rv-spray br-whisper ct-say" id="taunt">${L.monster.catchme}</i></div>
-    ${DRESS_POS.map((d,j)=>{ const i=j+1; return `<img class="ds-item rv-p${i<=pos?' off':''}" data-i="${i}" src="img/prop-${d.p}.png" alt="" draggable="false" style="left:${d.x}%;top:${d.y}%;width:${(d.s*DRESS_W).toFixed(2)}rem">`; }).join('')}
+    <div class="rv-mon ds-mon">${monHTML('normal','cl-mon')}<i class="rv-spray br-whisper ct-say" id="taunt">${L.monster.catchme}</i>
+    ${DRESS_POS.map((d,j)=>{ const i=j+1; return `<img class="ds-item rv-p${i<=pos?' off':''}" data-i="${i}" src="img/prop-${d.p}.png" alt="" draggable="false" style="left:${d.x}%;top:${d.y}%;width:${d.w}%">`; }).join('')}</div>
     <i class="cf-throw ds-poke" id="cthrow"><b></b></i>
     <div class="rv-wk ct-wk" id="rwk" data-pos="${pos}">${wkHTML('stand','cl','wkq')}<i class="rv-spray br-whisper ct-say" id="spray">${L.river.oops}</i></div></div>`;
 }
@@ -687,7 +686,7 @@ async function huoEnding(sid){
   monFace(mon,'tame'); monAnim(mon,'tamein',700); $('#arena').classList.remove('spin'); sfx.win(); burst($('#arena'),'⭐',10);
   await wait(D(900)); if(!alive(sid)) return;
   el(`<h1 id="vt">號山</h1><div class="sd-scene" id="sds"><div class="sd-wk">${wkHTML('happy','sm','wkr')}</div>
-    <div class="sd-sasa" id="sdsasa">${pic(IMG.huo.tame,'火火','')}</div><img class="ds-hat" id="gift" src="${IMG.lamp}" alt="" draggable="false"></div>
+    <div class="sd-sasa" id="sdsasa">${pic(IMG.huo.tame,'火火','')}</div></div>
     <div class="say" id="say">火火：好啦，我不玩火花了。</div><div class="row" id="end"></div>`);
   setPhase('huo'); const s2=sceneId; wkAnim($('#wkr'),'jump',800); burst($('#sds'),'⭐',8);
   await wait(D(1200)); if(!alive(s2)) return;
