@@ -552,3 +552,16 @@ body.map-bg .cave-mouth span{font-size:.85rem}body.map-bg .cave-mouth small{font
 
 /* v1.4.41 寬 600–740px：水簾洞鈕在右側 72px 欄，地圖靠左縮小，不壓到右邊標籤 */
 @media (min-width:600px) and (max-width:740px){ body.map-bg .scrollmap{width:min(600px,calc(100vw - 72px));margin-left:0} }
+
+/* 唐僧念經挑戰：6 個選項排成 3×2，不再擠成一排（窄手機會被撐出畫面）；第 2–8 關共用 */
+.choices.mc{flex-wrap:wrap;justify-content:center;gap:10px;width:min(96vw,600px)}
+.choices.mc .choice{flex:0 0 calc((100% - 20px)/3);min-width:0;min-height:100px;font-size:3.2rem}
+.slots{flex-wrap:wrap;justify-content:center}
+@media (max-width:600px){ .slot{width:72px;height:72px;font-size:2.6rem}.monk .bubble{font-size:1.2rem}
+ #app:has(.choices.mc){gap:8px}
+ .monk .mon.mini{--mon-h:70px}.monk .pic.wukong,.monk>.pic{max-height:110px}}
+@media (max-height:720px) and (max-width:600px){ .choices.mc .choice{min-height:78px;font-size:2.6rem}.slot{width:60px;height:60px;font-size:2.2rem}.monk>.pic,.monk img.wukong{max-height:80px}
+ #rep{min-height:52px;font-size:1.4rem}.count{font-size:1.05rem}}
+/* 過關畫面的 🔊（點一下重念「○○過關！」）：固定在右下角，不佔版面、不用捲動就點得到 */
+#hear{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:20;min-width:0;width:64px;height:64px;min-height:0;padding:0;border-radius:50%;font-size:1.8rem;line-height:1}
+@media (max-width:600px){ .ride{height:clamp(170px,28vh,300px)} }

@@ -145,3 +145,9 @@
 - 頂端留白：`body.map-bg #app` 的 `padding-top: calc(74px + safe-area-top)`，捲到頂時地圖（雷音寺屋頂）完整在固定標題列下方；底部不變。
 - 寬 600–740px：`.scrollmap` 寬改 `min(600px, 100vw-72px)` 並靠左，右側留 72px 給固定水簾洞鈕（原本 650 寬鈕會壓到右邊標籤）；390 與 ≥741 行為不變。
 - 測試：`node tests/e2e-map-v4.mjs`（port 19003；截圖 map-v4*.png 到 /tmp/xiyouji-level3）。
+
+## 第 3 關最後階段版面＋過關語音（v1.4.42-test）
+- **版面根因**：唐僧念經挑戰（第 11 題，第 2–8 關共用 `cave.js monkChallenge`）有 6 個選項，`.choices` 是 `flex-wrap:nowrap`、`.choice` `min-width:120px`，6×120＋間距＝約 790px，在 390px 手機把頁面撐到 590px 寬，最左邊的選項跑到畫面外（left=-200）。修：該列加 `.mc`，改成 3×2 排列（`.choices.mc`），375×667／390×700 再縮小格子與唐僧圖，所有選項完整在畫面內（`style.css` 檔尾）。
+- **語音**：第 1–8 關所有結局台詞都有 mp3、也在 `AUDIO_FILES`；Chromium 實測（390×844）第 3 關結局 8 句全部播放，`sfx.win()` 不會停語音（只是 oscillator，沒呼叫 stopAll）。可疑點是 iOS 長時間沒點擊後 AudioContext 被暫停／interrupted（過關動畫約 20 秒無手勢），舊程式只 resume 一次、等 350ms，之後直接退回 TTS。修：`ensureRunning` 重試 3 次；context 不能用時有檔也改用 `<audio>`（`makeEl` 即時建）再退 TTS；過關畫面加固定右下角 🔊（`#hear`，點一下重念「○○過關！」，手勢內一定能出聲）。另修兩處語音被截短：勝利兒歌 `sayUpTo` 上限 7000→12000ms（第 3 關兒歌 8.2 秒會被切）、念經完成後「好棒！」等待 700→1000ms（0.88 秒會被「分身們，出來吧！」切掉）。iPhone Safari 無法真機測，只有 Chromium＋模擬 suspended 的 AudioContext。
+- **設計上只有字幕、沒有語音的句子**（沒有 `say`，沒有 mp3；若 Freddy 想念出來再錄）：各關過關畫面長字幕（「白龍馬加入隊伍了！蓋上印章，得到小水滴貼紙！」等）、「水水變成白龍馬了！」「呼嚕嚕變成八戒了！」「沙堆縮小了，沙沙要變身！」「分身們手牽手轉圈圈～」「石頭頭變成乖猴子了！蓋上印章！」「悟空得救了！蓋上印章，得到貼紙！」。
+- 舊 `tests/e2e-level3.mjs` 仍因地圖改版（找不到 `.mapimg`）失敗，非本次造成。

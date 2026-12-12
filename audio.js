@@ -55,7 +55,8 @@ function unlockAudio(){
 }
 async function ensureRunning(){
   const c = ctx(); if(!c) return false;
-  if(c.state !== 'running'){ try{ await Promise.race([c.resume(), wait(350)]); }catch(e){} }
+  // iOS：長時間沒有點擊（例如過關動畫）後 context 可能被暫停／interrupted，resume 要多試幾次
+  for(let i = 0; i < 3 && c.state !== 'running'; i++){ try{ await Promise.race([c.resume(), wait(300)]); }catch(e){} }
   return c.state === 'running';
 }
 document.addEventListener('visibilitychange', ()=>{ if(document.hidden) stopAll(); else resumeAudio(); });
@@ -128,7 +129,8 @@ async function speakOne(p, tk){
     if(tk !== sayToken) return;
     if(!missing[p] && bufCache[p] && await ensureRunning()){ if(tk !== sayToken) return; return playBuf(bufCache[p]); }
     if(tk !== sayToken) return;
-    if(!missing[p] && elCache[p]) try{ await playEl(elCache[p]); return; }catch(e){}
+    // WebAudio 不能用（暫停中）時，有檔也改用 <audio> 播（沒有現成的就即時建一個），最後才退回 TTS
+    if(!missing[p] && (elCache[p] || bufCache[p])) try{ await playEl(makeEl(p)); return; }catch(e){}
   }
   if(tk !== sayToken) return;
   return tts(TTS_FIX(TTS_ALT[p] || p), tk);

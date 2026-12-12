@@ -166,14 +166,14 @@ function monkChallenge(){
     <div class="slots" id="slots">${seq.map(()=>'<span class="slot"></span>').join('')}</div>
     <div class="say" id="say">唐僧在念經，聽仔細，照順序點！</div>
     <div class="row prompt"><button class="btn blue" id="rep">再聽一次 🔊</button></div>
-    <div class="row choices">${opts.map(o=>`<button class="choice" data-o="${o}">${o}</button>`).join('')}</div>`);
+    <div class="row choices mc">${opts.map(o=>`<button class="choice" data-o="${o}">${o}</button>`).join('')}</div>`);
   setPhase('monk-q'); document.body.dataset.qi=L.battle.length; const sid=sceneId, slots=$$('.slot'), chs=$$('.choice');
   const intro=['唐僧要念經了，聽仔細喔',...seq]; saySyms(intro); $('#rep').onclick=()=>saySyms(seq);
   const reset=()=>{ k=0; slots.forEach(s=>{ s.textContent=''; s.classList.remove('fill'); }); chs.forEach(c=>c.classList.remove('used')); };
   chs.forEach(b=>b.onclick=async()=>{ if(locked) return; const o=b.dataset.o;
     if(o===seq[k]){ slots[k].textContent=o; slots[k].classList.add('fill'); b.classList.add('used'); saySyms(o); k++;
       if(k>=seq.length){ locked=true; if(tries===0) monkOk=true; setPhase('monk-done'); sfx.win(); burst(b); $('#say').textContent='好棒！念對經了！';
-        await wait(D(1300)); if(alive(sid)) { say('好棒！'); await wait(D(700)); } if(alive(sid)) victory(); } }
+        await wait(D(1300)); if(alive(sid)) { say('好棒！'); await wait(D(1000)); } if(alive(sid)) victory(); } }
     else { tries++; sfx.boop(); b.classList.add('shake'); setTimeout(()=>b.classList.remove('shake'),500); reset();
       if(tries===1){ $('#say').textContent='差一點點！再聽一次，照順序點～'; saySyms(['差一點點！再聽一次',...seq]); }
       else { locked=true; setPhase('monk-reveal'); $('#say').textContent='看！發光的順序就是答案喔'; await wait(D(600));

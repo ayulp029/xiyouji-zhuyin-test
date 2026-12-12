@@ -16,7 +16,10 @@ if(IMG.bg) document.body.style.backgroundImage=`url(${IMG.bg})`;
 let sceneId=0, timers=[];
 const alive = id=>id===sceneId;
 function later(fn, ms){ const id=sceneId; const t=setTimeout(()=>{ if(id===sceneId) fn(); }, ms); timers.push(t); return t; }
-function setPhase(p){ document.body.dataset.phase=p; } // 給自動測試看目前進行到哪
+function setPhase(p){ document.body.dataset.phase=p;
+  // 過關畫面：加一顆 🔊（點一下重念「○○過關！」）——手指點下去一定能出聲，萬一自動播放被 iOS 擋掉也聽得到
+  if(p==='victory'){ const e=app.querySelector('#end'), t=app.querySelector('#vt'); if(e&&t&&!e.querySelector('#hear')){
+    const b=document.createElement('button'); b.className='btn sm gold'; b.id='hear'; b.setAttribute('aria-label','再聽一次'); b.textContent='🔊'; b.onclick=()=>say(t.textContent.trim()); e.appendChild(b); } } } // 給自動測試看目前進行到哪
 const el = (html)=>{ sceneId++; timers.forEach(clearTimeout); timers=[]; app.onclick=null; app.innerHTML = html; window.scrollTo(0,0); setPhase(''); };
 const $ = s=>app.querySelector(s);
 const $$ = s=>[...app.querySelectorAll(s)];
@@ -590,7 +593,7 @@ async function victory(){
   await wait(D(300)); await wkPluck(wkN, cs, i=>revealClone(cs[i]), 180); if(!alive(sid)) return;
   setPhase('clones');
   $('#arena').classList.add('spin'); $('#say').textContent='分身們手牽手轉圈圈～'; sfx.win();
-  monFace(mon,'cheeky'); await Promise.all([sayUpTo(say([L.song[0][1],L.song[1][1]]), D(7000)), wait(D(2500))]); if(!alive(sid)) return; // 語音失敗時畫面也至少停一下
+  monFace(mon,'cheeky'); await Promise.all([sayUpTo(say([L.song[0][1],L.song[1][1]]), D(12000)), wait(D(2500))]); if(!alive(sid)) return; // 語音失敗時畫面也至少停一下
   // 2) 妖怪投降
   monFace(mon,'laugh'); monAnim(mon,'mock',900); $('#say').textContent=L.monster.name+'：'+L.monster.surrender;
   await Promise.all([sayUpTo(say(L.monster.surrender), D(6000)), wait(D(2800))]); if(!alive(sid)) return;
