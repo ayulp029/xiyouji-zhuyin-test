@@ -132,3 +132,10 @@
 - **設定都在 `data.js`**：`MAP_CFG={bg,w,h}`（底圖路徑與像素）、`MAP_ROAD`（道路路徑點 [x,y]，相對地圖圖片 %，由下往上）、`MAP_STATIONS_AT`（第 i 站是 MAP_ROAD 第幾點）、`MAP_SIDE`（標籤放左／右）、`MAP_POS`（自動由前兩者推出）。
 - **換毛毛的美術**：把圖放 `img/map-scroll.jpg`（約 1080×3240，無文字，每個地標旁路上留空位）→ `MAP_CFG.bg` 改成 `'img/map-scroll.jpg'`、`w/h` 填實際像素 → 在手機尺寸看，微調 `MAP_ROAD` 的點（站點與悟空走的路都由它決定）和 `MAP_SIDE` → 版本號一起升。占位圖 `img/map-scroll.svg` 由 `python3 tools-map/make_map_scroll.py` 讀 `MAP_ROAD` 重畫（改座標後重跑，毛毛的圖到位後可不再用）。舊 `img/map-10.svg`、`IMG.map` 已不用。
 - 測試：`node tests/e2e-map.mjs`（手機 390×844、測試模式＋模擬正式版 1.1.0，截圖到 `SHOT_DIR`，預設 /tmp/xiyouji-level3；Chromium 路徑與 /tmp/pw 寫死）。舊 e2e-level2~7 裡「只有 N 站開」的檢查在測試版本來就因全解鎖而失敗（v1.4.38 起），非本次造成。
+
+## 大地圖正式美術（v1.4.40-test）
+- 已換毛毛正式圖 `img/map-scroll.jpg`（1080×3240，JPEG q72 progressive 4:2:0，約 765KB；原檔 `img/incoming/map/map-full.jpg` 不動）。`MAP_CFG={bg:'img/map-scroll.jpg',w:1080,h:3240}`；上面「換毛毛的美術」的步驟已完成，改圖時照同流程。
+- 站點＝圖上淡色空地中心（`img/incoming/map/raw/patch_centers.json` 像素 ÷ 1080/3240 → %）。`MAP_ROAD` 50 點是用影像分析（道路色遮罩＋距離變換，站與站之間 Dijkstra 最短路取中心線、smooth、約每 80px 取一點）描出的，每站中心都是路徑點（`MAP_STATIONS_AT=[0,5,12,18,23,29,36,39,45,49]`），悟空沿畫出的彎路走；流沙河一段是順河岸穿過橋附近。`MAP_SIDE` 前 9 站標籤放右、雷音寺放左（避開兩側山、廟、河）。
+- 圓點寬 11.8%（相對地圖寬，縮放後仍蓋住半徑 57px 的空地；390 寬約 46px、600 寬約 71px），白邊 3px；圖示 68%；標籤用 `calc(100% + 3px)` 貼在圓點旁；悟空標記腳底在圓點上緣（margin-top:-4.5%）。
+- 水簾洞鈕（地圖畫面）縮成 58px、固定右下；`tests/e2e-map-v3.mjs` 每 60px 掃捲動位置，確認它不蓋住任何站點圓點或標籤（390 寬與 820 寬皆 0）。視窗寬度介於 600–700px 時鈕可能壓到地圖右緣的標籤（未測）。
+- 測試：`node tests/e2e-map-v3.mjs`（port 預設 19001；截圖 `map-v3*.png` 到 `SHOT_DIR`）；舊 `e2e-map.mjs` 的「站點小於 60px」之類檢查已過時。
