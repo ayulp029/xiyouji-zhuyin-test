@@ -522,6 +522,7 @@ body.spark-bg{background-color:#f1dfb8}
 /* ===== v1.4.39 長卷捲動大地圖 ===== */
 body.map-bg{background:#e9c98a;background-image:none}
 body.map-bg #app{padding:0 0 env(safe-area-inset-bottom);gap:0;justify-content:flex-start;min-height:100vh;min-height:100dvh;display:block}
+body.map-bg #app{padding-top:calc(74px + env(safe-area-inset-top))}
 body.map-bg #app>:first-child{margin-top:0}
 body.map-bg #app>:last-child{margin-bottom:0}
 .maptop{position:fixed;top:0;left:0;right:0;z-index:15;padding:calc(6px + env(safe-area-inset-top)) 8px 0;pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:2px}
@@ -539,7 +540,7 @@ body.map-bg #app>:last-child{margin-bottom:0}
 .stn.locked .tag{background:rgba(220,214,200,.92);color:#8a8478;border-color:#bdb6a6}
 .stn .tag small{font-size:.8rem;margin-left:3px}
 .stn .peaches{display:block;margin-top:0}.stn .peaches .pc{font-size:.8rem}
-.wktok{position:absolute;transform:translate(-50%,-100%);z-index:3;pointer-events:none;margin-top:-4.5%;display:flex;align-items:flex-end;flex-direction:row-reverse}
+.wktok{position:absolute;transform:translate(-50%,-100%);z-index:3;pointer-events:none;margin-top:-6.8%;display:flex;align-items:flex-end;flex-direction:row-reverse}
 .wktok.walking{filter:drop-shadow(0 4px 3px rgba(0,0,0,.3))}
 .wktok .party{position:static;display:flex;flex-direction:row-reverse;align-items:flex-end;pointer-events:none}
 .wktok .pm{position:static;transform:none;height:56px;aspect-ratio:auto;display:block}
@@ -548,3 +549,6 @@ body.map-bg #app>:last-child{margin-bottom:0}
 .wktok .pm>img{height:100%;width:auto}
 body.map-bg .cave-mouth{top:auto;bottom:calc(8px + env(safe-area-inset-bottom));right:6px;min-width:58px;min-height:58px;font-size:1.4rem;line-height:1.1;border-width:4px;padding:2px 6px;opacity:.95}
 body.map-bg .cave-mouth span{font-size:.85rem}body.map-bg .cave-mouth small{font-size:.75rem}
+
+/* v1.4.41 寬 600–740px：水簾洞鈕在右側 72px 欄，地圖靠左縮小，不壓到右邊標籤 */
+@media (min-width:600px) and (max-width:740px){ body.map-bg .scrollmap{width:min(600px,calc(100vw - 72px));margin-left:0} }
