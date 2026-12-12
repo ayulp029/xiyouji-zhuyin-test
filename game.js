@@ -593,7 +593,8 @@ async function victory(){
   await wait(D(300)); await wkPluck(wkN, cs, i=>revealClone(cs[i]), 180); if(!alive(sid)) return;
   setPhase('clones');
   $('#arena').classList.add('spin'); $('#say').textContent='分身們手牽手轉圈圈～'; sfx.win();
-  monFace(mon,'cheeky'); await Promise.all([sayUpTo(say([L.song[0][1],L.song[1][1]]), D(12000)), wait(D(2500))]); if(!alive(sid)) return; // 語音失敗時畫面也至少停一下
+  monFace(mon,'cheeky'); await sayUpTo(sayFile('分身們手牽手轉圈圈～'), D(6000)); if(!alive(sid)) return; // 旁白：有 mp3 才播
+  await Promise.all([sayUpTo(say([L.song[0][1],L.song[1][1]]), D(12000)), wait(D(2500))]); if(!alive(sid)) return; // 語音失敗時畫面也至少停一下
   // 2) 妖怪投降
   monFace(mon,'laugh'); monAnim(mon,'mock',900); $('#say').textContent=L.monster.name+'：'+L.monster.surrender;
   await Promise.all([sayUpTo(say(L.monster.surrender), D(6000)), wait(D(2800))]); if(!alive(sid)) return;
@@ -619,6 +620,7 @@ async function victory(){
   $('#end').innerHTML=`${IMG.stamp?`<img class="stamp mini" src="${IMG.stamp}" alt="印章">`:'<div class="stamp mini">🏮🐵</div>'}${peachRowHTML()}<button class="btn red" id="again">🔁 再玩一次</button><button class="btn blue" id="map">🗺️ 地圖</button>`;
   $('#again').onclick=battleStart; $('#map').onclick=mapScreen;
   setPhase('victory');
+  await sayUpTo(sayFile('石頭頭變成乖猴子了！蓋上印章！'), D(7000)); if(!alive(sid)) return;
   say('花果山過關！');
 }
 // ===== 第 2 關結局：唐僧揭開山頂符咒，把悟空從五指山下救出來 =====
@@ -646,6 +648,7 @@ async function rescue(prevSid){
   $('#end').innerHTML=`${L.stamp?`<img class="stamp mini" src="${L.stamp}" alt="印章">`:'<div class="stamp mini">🏮⛰️</div>'}${L.sticker?`<img class="stamp mini" src="${L.sticker}" alt="貼紙">`:'<div class="stamp mini">🏵️</div>'}${peachRowHTML()}<button class="btn red" id="again">🔁 再玩一次</button><button class="btn blue" id="map">🗺️ 地圖</button>`;
   $('#again').onclick=battleStart; $('#map').onclick=mapScreen;
   setPhase('victory');
+  await sayUpTo(sayFile('悟空得救了！蓋上印章，得到貼紙！'), D(7000)); if(!alive(sid)) return;
   say('五指山過關！');
 }
 // ===== 第 3 關結局：水水認輸 → 變成白龍馬 → 唐僧騎上去說謝謝 → 印章＋貼紙 =====
@@ -659,13 +662,13 @@ async function baimaEnding(sid){
     <div class="rd-ts" id="rdts">${pic(IMG.tangseng.talk,'唐僧','')}</div><div class="rd-wk">${wkHTML('happy','sm','wkr')}</div></div>
     <div class="say" id="say">水水變成白龍馬了！</div><div class="row" id="end"></div>`);
   setPhase('baima'); const s2=sceneId, hc=center($('#rdh')); poofAt(hc.x, hc.y, 220); sfx.poof(); burst($('#rdh'),'⭐',8); wkAnim($('#wkr'),'jump',800);
-  await wait(D(1400)); if(!alive(s2)) return;
+  await Promise.all([sayUpTo(sayFile('水水變成白龍馬了！'), D(5000)), wait(D(1400))]); if(!alive(s2)) return; // 旁白：有 mp3 才播
   $('#rdts').classList.add('up'); $('#rdts img').src=IMG.tangseng.praise; $('#say').textContent='唐僧：'+L.monster.thanks; // 唐僧騎上白龍馬
   await Promise.all([sayUpTo(say(L.monster.thanks), D(5000)), wait(D(2200))]); if(!alive(s2)) return;
   $('#vt').textContent='鷹愁澗過關！'; $('#say').textContent='白龍馬加入隊伍了！蓋上印章，得到小水滴貼紙！'; sfx.win();
   $('#end').innerHTML=`${L.stamp?`<img class="stamp mini" src="${L.stamp}" alt="印章">`:'<div class="stamp mini">🏮🌊</div>'}${L.sticker?`<img class="stamp mini" src="${L.sticker}" alt="貼紙">`:'<div class="stamp mini">💧</div>'}${peachRowHTML()}<button class="btn red" id="again">🔁 再玩一次</button><button class="btn blue" id="map">🗺️ 地圖</button>`;
   $('#again').onclick=battleStart; $('#map').onclick=mapScreen;
-  setPhase('victory'); say('鷹愁澗過關！');
+  setPhase('victory'); await sayUpTo(sayFile('白龍馬加入隊伍了！蓋上印章，得到小水滴貼紙！'), D(8000)); if(!alive(s2)) return; say('鷹愁澗過關！');
 }
 // ===== 第 4 關結局：呼嚕嚕認輸 → 八戒扛釘耙走進來、跟悟空要包子 → 印章＋貼紙 =====
 async function bajieEnding(sid){
@@ -676,13 +679,13 @@ async function bajieEnding(sid){
     <div class="bj-pig" id="bjp">${pic(IMG.bajie,'八戒','')}</div><div class="bj-bun">${pic(IMG.baozi,'大包子','')}</div></div>
     <div class="say" id="say">呼嚕嚕變成八戒了！</div><div class="row" id="end"></div>`);
   setPhase('bajie'); const s2=sceneId; wkAnim($('#wkr'),'jump',800);
-  await wait(D(300)); $('#bjp').classList.add('in'); sfx.whoosh(); await wait(D(1500)); if(!alive(s2)) return;
+  const nv=sayFile('呼嚕嚕變成八戒了！'); await wait(D(300)); $('#bjp').classList.add('in'); sfx.whoosh(); await Promise.all([sayUpTo(nv, D(5000)), wait(D(1500))]); if(!alive(s2)) return;
   $('#say').textContent='八戒：'+L.monster.hello; sfx.poof(); burst($('#bjs'),'🥟',6);
   await Promise.all([sayUpTo(say(L.monster.hello), D(5000)), wait(D(2200))]); if(!alive(s2)) return;
   $('#vt').textContent='高老莊過關！'; $('#say').textContent='八戒加入隊伍了！蓋上印章，得到菜園小蘿蔔貼紙！'; sfx.win();
   $('#end').innerHTML=`${L.stamp?`<img class="stamp mini" src="${L.stamp}" alt="印章">`:'<div class="stamp mini">🏮🐷</div>'}${L.sticker?`<img class="stamp mini" src="${L.sticker}" alt="貼紙">`:'<div class="stamp mini">🥕</div>'}${peachRowHTML()}<button class="btn red" id="again">🔁 再玩一次</button><button class="btn blue" id="map">🗺️ 地圖</button>`;
   $('#again').onclick=battleStart; $('#map').onclick=mapScreen;
-  setPhase('victory'); say('高老莊過關！');
+  setPhase('victory'); await sayUpTo(sayFile('八戒加入隊伍了！蓋上印章，得到菜園小蘿蔔貼紙！'), D(8000)); if(!alive(s2)) return; say('高老莊過關！');
 }
 // ===== 第 5 關結局：沙沙認輸 → 沙堆變成沙悟淨「師父，我來幫忙挑東西。」→ 印章＋貼紙（五人到齊）=====
 async function sandEnding(sid){
@@ -693,15 +696,15 @@ async function sandEnding(sid){
     <div class="sd-sasa" id="sdsasa">${pic(IMG.sand.tame,'沙沙','')}</div><div class="sd-wj" id="sdwj">${pic(IMG.wujing,'沙悟淨','')}</div></div>
     <div class="say" id="say">沙堆縮小了，沙沙要變身！</div><div class="row" id="end"></div>`);
   setPhase('sand'); const s2=sceneId; wkAnim($('#wkr'),'jump',800);
-  await wait(D(1200)); if(!alive(s2)) return;
+  const nv=sayFile('沙堆縮小了，沙沙要變身！'); await wait(D(1200)); if(!alive(s2)) return;
   $('#sds').classList.add('morph'); sfx.poof(); const c0=center($('#sds')); poofAt(c0.x, c0.y, 200); burst($('#sds'),'⭐',8);
-  await wait(D(900)); if(!alive(s2)) return;
+  await Promise.all([sayUpTo(nv, D(5000)), wait(D(900))]); if(!alive(s2)) return;
   $('#say').textContent='沙悟淨：'+L.monster.hello;
   await Promise.all([sayUpTo(say(L.monster.hello), D(5000)), wait(D(2200))]); if(!alive(s2)) return;
   $('#vt').textContent='流沙河過關！'; $('#say').textContent='沙悟淨加入隊伍了，五人到齊！蓋上印章，得到小沙堡貼紙！'; sfx.win();
   $('#end').innerHTML=`${L.stamp?`<img class="stamp mini" src="${L.stamp}" alt="印章">`:'<div class="stamp mini">🏮🏖️</div>'}${L.sticker?`<img class="stamp mini" src="${L.sticker}" alt="貼紙">`:'<div class="stamp mini">🏰</div>'}${peachRowHTML()}<button class="btn red" id="again">🔁 再玩一次</button><button class="btn blue" id="map">🗺️ 地圖</button>`;
   $('#again').onclick=battleStart; $('#map').onclick=mapScreen;
-  setPhase('victory'); say('流沙河過關！');
+  setPhase('victory'); await sayUpTo(sayFile('沙悟淨加入隊伍了，五人到齊！蓋上印章，得到小沙堡貼紙！'), D(8000)); if(!alive(s2)) return; say('流沙河過關！');
 }
 // ===== 第 6 關結局：參參認輸 → 送上人參果「請你們吃」→ 印章＋人參果貼紙，參參搬進水簾洞 =====
 async function ginsengEnding(sid){
@@ -718,7 +721,7 @@ async function ginsengEnding(sid){
   $('#vt').textContent='五莊觀過關！'; $('#say').textContent='參參要搬進水簾洞了！蓋上印章，得到人參果貼紙！'; sfx.win();
   $('#end').innerHTML=`${L.stamp?`<img class="stamp mini" src="${L.stamp}" alt="印章">`:'<div class="stamp mini">🏮🌳</div>'}${L.sticker?`<img class="stamp mini" src="${L.sticker}" alt="貼紙">`:'<div class="stamp mini">🧒</div>'}${peachRowHTML()}<button class="btn red" id="again">🔁 再玩一次</button><button class="btn blue" id="map">🗺️ 地圖</button>`;
   $('#again').onclick=battleStart; $('#map').onclick=mapScreen;
-  setPhase('victory'); say('五莊觀過關！');
+  setPhase('victory'); await sayUpTo(sayFile('參參要搬進水簾洞了！蓋上印章，得到人參果貼紙！'), D(8000)); if(!alive(s2)) return; say('五莊觀過關！');
 }
 // ===== 第 8 關結局：火火認輸 → 放下仙女棒，拿著小燈搬進水簾洞 → 印章＋小火花貼紙＋小水桶貼紙 =====
 async function huoEnding(sid){
@@ -735,7 +738,7 @@ async function huoEnding(sid){
   $('#vt').textContent='號山過關！'; $('#say').textContent='火火要搬進水簾洞了！蓋上印章，得到小火花貼紙和小水桶貼紙！'; sfx.win();
   $('#end').innerHTML=`${L.stamp?`<img class="stamp mini" src="${L.stamp}" alt="印章">`:'<div class="stamp mini">🏮🔥</div>'}${L.sticker?`<img class="stamp mini" src="${L.sticker}" alt="貼紙">`:'<div class="stamp mini">✨</div>'}<img class="stamp mini" src="${IMG.bucketSticker}" alt="小水桶" data-fb="🪣">${peachRowHTML()}<button class="btn red" id="again">🔁 再玩一次</button><button class="btn blue" id="map">🗺️ 地圖</button>`;
   $('#again').onclick=battleStart; $('#map').onclick=mapScreen;
-  setPhase('victory'); say('號山過關！');
+  setPhase('victory'); await sayUpTo(sayFile('火火要搬進水簾洞了！蓋上印章，得到小火花貼紙和小水桶貼紙！'), D(8000)); if(!alive(s2)) return; say('號山過關！');
 }
 // ===== 第 7 關結局：變變認輸 → 變回圓圓棉球，開心滾進水簾洞 → 印章＋小花帽貼紙 =====
 async function bianEnding(sid){
@@ -752,7 +755,7 @@ async function bianEnding(sid){
   $('#vt').textContent='白虎嶺過關！'; $('#say').textContent='變變要滾進水簾洞了！蓋上印章，得到小花帽貼紙！'; sfx.win();
   $('#end').innerHTML=`${L.stamp?`<img class="stamp mini" src="${L.stamp}" alt="印章">`:'<div class="stamp mini">🏮⛰️</div>'}${L.sticker?`<img class="stamp mini" src="${L.sticker}" alt="貼紙">`:'<div class="stamp mini">🌸</div>'}${peachRowHTML()}<button class="btn red" id="again">🔁 再玩一次</button><button class="btn blue" id="map">🗺️ 地圖</button>`;
   $('#again').onclick=battleStart; $('#map').onclick=mapScreen;
-  setPhase('victory'); say('白虎嶺過關！');
+  setPhase('victory'); await sayUpTo(sayFile('變變要滾進水簾洞了！蓋上印章，得到小花帽貼紙！'), D(8000)); if(!alive(s2)) return; say('白虎嶺過關！');
 }
 // 蟠桃：只看對戰場第一輪答對題數（有唐僧念經挑戰就是 11 題）；寫入該關 peaches，只升不降
 function awardPeaches(){ const total=L.battle.length+(monkOn?1:0), first=firstOk+(monkOk?1:0), n=peachTier(first,total);

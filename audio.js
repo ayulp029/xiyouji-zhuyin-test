@@ -165,6 +165,17 @@ function say(parts, gap = 400){ // gap：段與段之間的停頓（ms）；水�
   })().catch(()=>false).finally(()=>{ if(tk === sayToken) speaking = false; });
   return lastPromise;
 }
+// 旁白句：只有 audio/<句子>.mp3 存在才播；沒有檔就回傳 false（只留字幕，不退回裝置 TTS）
+async function sayFile(p){
+  try{
+    if(!missing[p] && !bufCache[p] && !elCache[p]) await Promise.race([loadOne(p), wait(1500)]);
+    let ok = !missing[p] && !!bufCache[p];
+    if(!ok && !missing[p] && elCache[p]){ // WebAudio 不能用時 loadOne 不會標 missing，改用 HEAD 確認檔在
+      try{ const r = await fetch(audioUrl(p), {method:'HEAD'}); ok = r.ok; if(!ok) missing[p] = true; }catch(e){ ok = false; }
+    }
+    return ok ? await say(p) : false;
+  }catch(e){ return false; }
+}
 // 等語音念完，但最多等 ms（畫面流程不會被語音卡住）
 const sayUpTo = (p, ms)=>Promise.race([p, wait(ms)]);
 
